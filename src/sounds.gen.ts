@@ -222,6 +222,108 @@ export const powerDown: Sound = {"layers":[{"wave":"square","duty":0.5,"freq":78
 export const unlock: Sound = {"verb":[0.4,0.22],"layers":[{"wave":"metal","freq":900,"bp":3000,"a":0.001,"d":0.06,"gain":0.5},{"wave":"triangle","freq":659,"arp":[0,7,12,19],"arpRate":0.07,"at":0.05,"a":0.002,"h":0.2,"d":0.4,"shape":2},{"wave":"sine","freq":2637,"fm":[2,1,0.2],"at":0.26,"a":0.002,"d":0.5,"shape":3,"gain":0.3}],"gain":0.267};
 /** Invincibility: looping bright arpeggio */
 export const invincible: Sound = {"layers":[{"wave":"square","duty":0.25,"freq":784,"arp":[0,4,7,12],"arpRate":0.035,"loop":true,"a":0.002,"h":0.6,"d":0.3,"shape":1.5,"lp":6000},{"wave":"triangle","freq":392,"arp":[0,7],"arpRate":0.07,"loop":true,"a":0.002,"h":0.6,"d":0.3,"gain":0.5}],"gain":0.159};
+/** Tactical Pistol / Tight amber snap */
+export const tacticalPistolFire: Sound = {"rate":22050,"bits":12,"vary":0.35,"varyF":1.4,"layers":[{"wave":"noise","bp":3800,"bpTo":860,"q":1.1,"a":0.002,"d":0.076,"at":0,"shape":-3,"drive":2},{"wave":"sine","freq":285,"to":86,"d":0.115,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"modal","freq":970,"modes":[1,2.38,3.91],"a":0.002,"d":0.052,"at":0.018,"shape":-4,"gain":0.65}],"gain":0.392};
+/** Tactical Pistol / Slide and ready chirp */
+export const tacticalPistolEquip: Sound = {"rate":22050,"bits":12,"vary":0.35,"varyF":1.4,"layers":[{"wave":"noise","bp":800,"bpTo":3400,"q":1.1,"a":0.002,"d":0.092,"at":0,"shape":-3,"drive":2},{"wave":"modal","freq":510,"modes":[1,2.38,3.91],"a":0.002,"d":0.09,"at":0.08,"shape":-4,"gain":0.65},{"wave":"triangle","freq":870,"to":1220,"d":0.082,"at":0.12,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800}],"gain":0.828};
+/** Tactical Pistol / Sharp contact */
+export const tacticalPistolImpact: Sound = {"rate":22050,"bits":12,"vary":0.35,"varyF":1.4,"layers":[{"wave":"noise","bp":4900,"bpTo":1900,"q":1.1,"a":0.002,"d":0.07,"at":0,"shape":-3,"drive":2},{"wave":"triangle","freq":760,"to":165,"d":0.087,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800}],"gain":0.391};
+/** Short Shotgun / Wide industrial boom */
+export const shortShotgunFire: Sound = {"rate":22050,"bits":11,"vary":0.35,"varyF":1.4,"layers":[{"wave":"sine","freq":162,"to":39,"d":0.38,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"noise","bp":2450,"bpTo":210,"q":1.1,"a":0.002,"d":0.39,"at":0,"shape":-3,"drive":2},{"wave":"noise","bp":910,"bpTo":120,"q":1.1,"a":0.002,"d":0.32,"at":0.023,"shape":-3,"drive":2},{"wave":"modal","freq":148,"modes":[1,2.38,3.91],"a":0.002,"d":0.19,"at":0,"shape":-4,"gain":0.65}],"gain":0.298};
+/** Short Shotgun / Rusty double clack */
+export const shortShotgunCycle: Sound = {"rate":22050,"bits":11,"vary":0.35,"varyF":1.4,"layers":[{"wave":"noise","bp":2700,"bpTo":620,"q":1.1,"a":0.002,"d":0.16,"at":0,"shape":-3,"drive":2},{"wave":"modal","freq":280,"modes":[1,2.38,3.91],"a":0.002,"d":0.12,"at":0,"shape":-4,"gain":0.65},{"wave":"noise","bp":740,"bpTo":3800,"q":1.1,"a":0.002,"d":0.12,"at":0.19,"shape":-3,"drive":2},{"wave":"triangle","freq":195,"to":87,"d":0.11,"at":0.26,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800}],"gain":0.443};
+/** Short Shotgun / Scattered debris */
+export const shortShotgunImpact: Sound = {"rate":22050,"bits":11,"vary":0.35,"varyF":1.4,"layers":[{"wave":"noise","bp":3100,"bpTo":420,"q":1.1,"a":0.002,"d":0.14,"at":0,"shape":-3,"drive":2},{"wave":"noise","bp":2480,"bpTo":420,"q":1.1,"a":0.002,"d":0.14,"at":0.021,"shape":-3,"drive":2},{"wave":"noise","bp":1860,"bpTo":420,"q":1.1,"a":0.002,"d":0.14,"at":0.043,"shape":-3,"drive":2},{"wave":"noise","bp":1240,"bpTo":420,"q":1.1,"a":0.002,"d":0.14,"at":0.09,"shape":-3,"drive":2},{"wave":"sine","freq":132,"to":55,"d":0.19,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800}],"gain":0.37};
+/** Arc Pulse SMG / Short cyan pulse */
+export const arcPulseSmgFire: Sound = {"rate":24000,"bits":10,"vary":0.35,"varyF":1.4,"layers":[{"wave":"square","freq":1550,"to":315,"d":0.069,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"sine","freq":311,"to":93,"d":0.078,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"noise","bp":5300,"bpTo":2100,"q":1.1,"a":0.002,"d":0.044,"at":0,"shape":-3,"drive":2}],"gain":0.248};
+/** Arc Pulse SMG / Circuit wake */
+export const arcPulseSmgEquip: Sound = {"rate":24000,"bits":10,"vary":0.35,"varyF":1.4,"layers":[{"wave":"triangle","freq":330,"to":336.6,"d":0.088,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"triangle","freq":660,"to":673.2,"d":0.088,"at":0.048,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"triangle","freq":990,"to":1009.8000000000001,"d":0.088,"at":0.096,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800}],"gain":0.589};
+/** Arc Pulse SMG / Static splinter */
+export const arcPulseSmgImpact: Sound = {"rate":24000,"bits":10,"vary":0.35,"varyF":1.4,"layers":[{"wave":"crunch","freq":3900,"to":760,"d":0.085,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"noise","bp":4400,"bpTo":1200,"q":1.1,"a":0.002,"d":0.094,"at":0,"shape":-3,"drive":2}],"gain":0.391};
+/** Tower Railgun / Twin rails converge */
+export const towerRailgunCharge: Sound = {"rate":22050,"bits":13,"vary":0.35,"varyF":1.4,"layers":[{"wave":"triangle","freq":110,"to":1320,"a":0.72,"d":0.045,"vib":[14,0.23],"lp":4200},{"wave":"triangle","freq":224,"to":1324,"a":0.72,"d":0.045,"vib":[14,0.23],"lp":4200},{"wave":"noise","bp":330,"bpTo":3100,"q":1.1,"a":0.002,"d":0.69,"at":0,"shape":-3,"drive":2}],"gain":0.28};
+/** Tower Railgun / Magenta rupture */
+export const towerRailgunFire: Sound = {"rate":22050,"bits":13,"vary":0.35,"varyF":1.4,"layers":[{"wave":"saw","freq":3700,"to":105,"d":0.34,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"sine","freq":125,"to":37,"d":0.59,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"noise","bp":5800,"bpTo":370,"q":1.1,"a":0.002,"d":0.28,"at":0,"shape":-3,"drive":2},{"wave":"modal","freq":670,"modes":[1,2.38,3.91],"a":0.002,"d":0.53,"at":0.065,"shape":-4,"gain":0.65}],"gain":0.252};
+/** Tower Railgun / Piercing overtone */
+export const towerRailgunPierce: Sound = {"rate":22050,"bits":13,"vary":0.35,"varyF":1.4,"layers":[{"wave":"modal","freq":1640,"modes":[1,2.38,3.91],"a":0.002,"d":0.31,"at":0,"shape":-4,"gain":0.65},{"wave":"triangle","freq":2600,"to":510,"d":0.18,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"noise","bp":3800,"bpTo":1250,"q":1.1,"a":0.002,"d":0.16,"at":0,"shape":-3,"drive":2}],"gain":0.258};
+/** Arc-Tether Coil / Electric latch */
+export const arcTetherCoilAttach: Sound = {"rate":18000,"bits":10,"vary":0.35,"varyF":1.4,"layers":[{"wave":"saw","freq":460,"to":1870,"d":0.13,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"noise","bp":3100,"bpTo":780,"q":1.1,"a":0.002,"d":0.15,"at":0,"shape":-3,"drive":2},{"wave":"modal","freq":930,"modes":[1,2.38,3.91],"a":0.002,"d":0.19,"at":0.08,"shape":-4,"gain":0.65}],"gain":0.394};
+/** Arc-Tether Coil / Linked current */
+export const arcTetherCoilTick: Sound = {"rate":18000,"bits":10,"vary":0.35,"varyF":1.4,"layers":[{"wave":"crunch","freq":4400,"to":880,"d":0.103,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"square","freq":119,"to":108,"d":0.115,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800}],"gain":0.326};
+/** Arc-Tether Coil / Spark decay */
+export const arcTetherCoilRelease: Sound = {"rate":18000,"bits":10,"vary":0.35,"varyF":1.4,"layers":[{"wave":"crunch","freq":5200,"to":320,"d":0.12,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"crunch","freq":3700,"to":320,"d":0.12,"at":0.065,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"crunch","freq":2200,"to":320,"d":0.12,"at":0.16,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"triangle","freq":540,"to":88,"d":0.28,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800}],"gain":0.383};
+/** Sawblade Cannon / Motor windup */
+export const sawbladeCannonSpin: Sound = {"rate":20000,"bits":11,"vary":0.35,"varyF":1.4,"layers":[{"wave":"triangle","freq":64,"to":491,"a":0.42,"d":0.045,"vib":[14,0.23],"lp":4200},{"wave":"saw","freq":129,"to":988,"a":0.42,"d":0.045,"vib":[14,0.23],"lp":4200},{"wave":"noise","bp":710,"bpTo":3900,"q":1.1,"a":0.002,"d":0.48,"at":0,"shape":-3,"drive":2}],"gain":0.344};
+/** Sawblade Cannon / Piston and spinning disc */
+export const sawbladeCannonFire: Sound = {"rate":20000,"bits":11,"vary":0.35,"varyF":1.4,"layers":[{"wave":"sine","freq":187,"to":49,"d":0.21,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"noise","bp":660,"bpTo":3300,"q":1.1,"a":0.002,"d":0.18,"at":0,"shape":-3,"drive":2},{"wave":"saw","freq":810,"to":350,"d":0.52,"at":0.04,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800,"vib":[52,1.1]}],"gain":0.337};
+/** Sawblade Cannon / Metal skip */
+export const sawbladeCannonBounce: Sound = {"rate":20000,"bits":11,"vary":0.35,"varyF":1.4,"layers":[{"wave":"modal","freq":1170,"modes":[1,2.38,3.91],"a":0.002,"d":0.27,"at":0,"shape":-4,"gain":0.65},{"wave":"modal","freq":730,"modes":[1,2.38,3.91],"a":0.002,"d":0.18,"at":0.033,"shape":-4,"gain":0.65},{"wave":"saw","freq":960,"to":490,"d":0.21,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800}],"gain":0.404};
+/** Vortex Launcher / Orb release */
+export const vortexLauncherFire: Sound = {"rate":16000,"bits":12,"vary":0.35,"varyF":1.4,"layers":[{"wave":"triangle","freq":85,"to":418,"d":0.38,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"sine","freq":225,"to":53,"d":0.39,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"noise","bp":580,"bpTo":2500,"q":1.1,"a":0.002,"d":0.3,"at":0,"shape":-3,"drive":2}],"limit":1,"gain":0.375};
+/** Vortex Launcher / Gravitational swell */
+export const vortexLauncherPull: Sound = {"rate":16000,"bits":12,"vary":0.35,"varyF":1.4,"layers":[{"wave":"triangle","freq":420,"to":55,"a":0.64,"d":0.045,"vib":[14,0.23],"lp":4200},{"wave":"triangle","freq":632,"to":83,"a":0.64,"d":0.045,"vib":[14,0.23],"lp":4200},{"wave":"noise","bp":3200,"bpTo":165,"q":1.1,"a":0.52,"d":0.19,"at":0,"shape":-3,"drive":2}],"gain":0.31};
+/** Vortex Launcher / Singularity implosion */
+export const vortexLauncherCollapse: Sound = {"rate":16000,"bits":12,"vary":0.35,"varyF":1.4,"layers":[{"wave":"triangle","freq":610,"to":96,"a":0.16,"d":0.045,"vib":[14,0.23],"lp":4200},{"wave":"sine","freq":108,"to":31,"d":0.65,"at":0.16,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"noise","bp":1900,"bpTo":90,"q":1.1,"a":0.002,"d":0.45,"at":0.16,"shape":-3,"drive":2}],"gain":0.345};
+/** Orbital Drone / Orbit startup */
+export const orbitalDroneOnline: Sound = {"rate":24000,"bits":12,"vary":0.35,"varyF":1.4,"layers":[{"wave":"modal","freq":1100,"modes":[1,2.38,3.91],"a":0.002,"d":0.18,"at":0,"shape":-4,"gain":0.65},{"wave":"modal","freq":1650,"modes":[1,2.38,3.91],"a":0.002,"d":0.24,"at":0.09,"shape":-4,"gain":0.65},{"wave":"triangle","freq":160,"to":340,"a":0.18,"d":0.045,"vib":[14,0.23],"lp":4200}],"gain":0.541};
+/** Orbital Drone / Gyro pass */
+export const orbitalDroneHover: Sound = {"rate":24000,"bits":12,"vary":0.35,"varyF":1.4,"layers":[{"wave":"triangle","freq":192,"to":145,"d":0.45,"at":0,"a":0.19,"curve":2,"shape":-4,"drive":1.2,"lp":6800,"vib":[25,0.6]},{"wave":"noise","bp":1350,"bpTo":650,"q":1.1,"a":0.14,"d":0.37,"at":0,"shape":-3,"drive":2,"gain":0.25}],"gain":0.35};
+/** Orbital Drone / Light companion chirp */
+export const orbitalDroneFire: Sound = {"rate":24000,"bits":12,"vary":0.35,"varyF":1.4,"layers":[{"wave":"triangle","freq":1860,"to":670,"d":0.098,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"sine","freq":930,"to":335,"d":0.073,"at":0,"a":0.002,"curve":2,"shape":-4,"drive":1.2,"lp":6800},{"wave":"noise","bp":4800,"bpTo":2300,"q":1.1,"a":0.002,"d":0.043,"at":0,"shape":-3,"drive":2}],"gain":0.285};
+/** Sword swing: a fast blade whoosh */
+export const swordSwing: Sound = {"layers":[{"wave":"noise","bp":900,"bpTo":4200,"q":1,"a":0.015,"d":0.2,"shape":-3},{"wave":"sine","freq":850,"to":300,"a":0.01,"d":0.14,"gain":0.2}],"limit":1,"gain":2.14};
+/** Sword parry: bright metallic impact */
+export const bladeParry: Sound = {"verb":[0.25,0.15],"layers":[{"wave":"metal","freq":1400,"hp":1000,"a":0.001,"d":0.3,"shape":-4},{"wave":"noise","bp":3500,"a":0.001,"d":0.025,"gain":0.5}],"gain":0.75};
+/** Sniper shot: sharp crack and deep tail */
+export const sniperShot: Sound = {"verb":[0.4,0.2],"layers":[{"wave":"noise","hp":1800,"a":0.001,"d":0.035,"drive":2},{"wave":"brown","lp":700,"a":0.001,"d":0.4,"gain":0.8},{"wave":"sine","freq":160,"to":45,"a":0.001,"d":0.18,"gain":0.6}],"gain":0.361};
+/** Compact pistol crack */
+export const pistolCompact: Sound = {"varyF":1.5,"varyG":1,"verb":[0.13,0.15],"layers":[{"wave":"noise","bp":2300,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":1380,"lpTo":250,"a":0.002,"d":0.12,"shape":-4,"gain":0.7},{"wave":"sine","freq":155,"to":62,"a":0.001,"d":0.12,"shape":-4,"gain":0.55}],"limit":1,"gain":0.967};
+/** Heavy handgun blast */
+export const pistolHeavy: Sound = {"varyF":1.5,"varyG":1,"verb":[0.2,0.15],"layers":[{"wave":"noise","bp":1400,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":840,"lpTo":250,"a":0.002,"d":0.23,"shape":-4,"gain":0.7},{"wave":"sine","freq":115,"to":46,"a":0.001,"d":0.23,"shape":-4,"gain":0.55}],"limit":1,"gain":0.929};
+/** Revolver report with metallic snap */
+export const revolverShot: Sound = {"varyF":1.5,"varyG":1,"verb":[0.19,0.15],"layers":[{"wave":"noise","bp":1900,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":1140,"lpTo":250,"a":0.002,"d":0.18,"shape":-4,"gain":0.7},{"wave":"sine","freq":135,"to":54,"a":0.001,"d":0.18,"shape":-4,"gain":0.55}],"limit":1,"gain":0.953};
+/** Rifle shot with a sharp crack */
+export const rifleShot: Sound = {"varyF":1.5,"varyG":1,"verb":[0.2,0.15],"layers":[{"wave":"noise","bp":3000,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":1800,"lpTo":250,"a":0.002,"d":0.22,"shape":-4,"gain":0.7},{"wave":"sine","freq":130,"to":52,"a":0.001,"d":0.22,"shape":-4,"gain":0.55}],"limit":1,"gain":0.886};
+/** Distant rifle report */
+export const rifleDistant: Sound = {"varyF":1.5,"varyG":1,"verb":[0.3,0.15],"layers":[{"wave":"noise","bp":700,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":420,"lpTo":250,"a":0.002,"d":0.4,"shape":-4,"gain":0.7},{"wave":"sine","freq":95,"to":38,"a":0.001,"d":0.25,"shape":-4,"gain":0.55}],"limit":1,"gain":1.06};
+/** Short submachine gun shot */
+export const smgShot: Sound = {"varyF":1.5,"varyG":1,"verb":[0.1,0.15],"layers":[{"wave":"noise","bp":2500,"q":0.8,"a":0.001,"d":0.09,"shape":-5,"drive":1.5},{"wave":"brown","lp":1500,"lpTo":250,"a":0.002,"d":0.09,"shape":-4,"gain":0.7},{"wave":"sine","freq":180,"to":72,"a":0.001,"d":0.09,"shape":-4,"gain":0.55}],"limit":1,"gain":0.943};
+/** Short close shotgun blast */
+export const shotgunShort: Sound = {"varyF":1.5,"varyG":1,"verb":[0.19,0.15],"layers":[{"wave":"noise","bp":1250,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":750,"lpTo":250,"a":0.002,"d":0.24,"shape":-4,"gain":0.7},{"wave":"sine","freq":95,"to":38,"a":0.001,"d":0.24,"shape":-4,"gain":0.55}],"limit":1,"gain":1.03};
+/** Distant shotgun boom */
+export const shotgunDistant: Sound = {"varyF":1.5,"varyG":1,"verb":[0.3,0.15],"layers":[{"wave":"noise","bp":550,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":330,"lpTo":250,"a":0.002,"d":0.42,"shape":-4,"gain":0.7},{"wave":"sine","freq":75,"to":30,"a":0.001,"d":0.25,"shape":-4,"gain":0.55}],"limit":1,"gain":1.17};
+/** Suppressed pistol pop */
+export const suppressedPistol: Sound = {"varyF":1.5,"varyG":1,"verb":[0.06,0.15],"layers":[{"wave":"noise","bp":1100,"q":0.8,"a":0.001,"d":0.09,"shape":-5,"drive":1.5},{"wave":"brown","lp":660,"lpTo":250,"a":0.002,"d":0.09,"shape":-4,"gain":0.7},{"wave":"sine","freq":240,"to":96,"a":0.001,"d":0.09,"shape":-4,"gain":0.55}],"limit":1,"gain":0.957};
+/** Suppressed rifle snap */
+export const suppressedRifle: Sound = {"varyF":1.5,"varyG":1,"verb":[0.08,0.15],"layers":[{"wave":"noise","bp":1700,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":1020,"lpTo":250,"a":0.002,"d":0.12,"shape":-4,"gain":0.7},{"wave":"sine","freq":175,"to":70,"a":0.001,"d":0.12,"shape":-4,"gain":0.55}],"limit":1,"gain":0.962};
+/** Heavy anti-materiel rifle report */
+export const antiMaterielShot: Sound = {"varyF":1.5,"varyG":1,"verb":[0.35,0.15],"layers":[{"wave":"noise","bp":2100,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":1260,"lpTo":250,"a":0.002,"d":0.5,"shape":-4,"gain":0.7},{"wave":"sine","freq":75,"to":30,"a":0.001,"d":0.25,"shape":-4,"gain":0.55}],"gain":0.625};
+/** Mechanical turret shot */
+export const turretShot: Sound = {"varyF":1.5,"varyG":1,"verb":[0.12,0.15],"layers":[{"wave":"noise","bp":2100,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":1260,"lpTo":250,"a":0.002,"d":0.16,"shape":-4,"gain":0.7},{"wave":"sine","freq":160,"to":64,"a":0.001,"d":0.16,"shape":-4,"gain":0.55}],"limit":1,"gain":0.959};
+/** Black powder musket blast */
+export const musketShot: Sound = {"varyF":1.5,"varyG":1,"verb":[0.3,0.15],"layers":[{"wave":"noise","bp":1100,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":660,"lpTo":250,"a":0.002,"d":0.4,"shape":-4,"gain":0.7},{"wave":"sine","freq":100,"to":40,"a":0.001,"d":0.25,"shape":-4,"gain":0.55}],"limit":1,"gain":0.991};
+/** Energy pistol pulse */
+export const energyPistol: Sound = {"varyF":1.5,"varyG":1,"verb":[0.08,0.15],"layers":[{"wave":"noise","bp":4000,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":2400,"lpTo":250,"a":0.002,"d":0.14,"shape":-4,"gain":0.7},{"wave":"sine","freq":400,"to":160,"a":0.001,"d":0.14,"shape":-4,"gain":0.55}],"limit":1,"gain":0.571};
+/** Plasma rifle pulse */
+export const plasmaRifleShot: Sound = {"varyF":1.5,"varyG":1,"verb":[0.15,0.15],"layers":[{"wave":"noise","bp":2600,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":1560,"lpTo":250,"a":0.002,"d":0.22,"shape":-4,"gain":0.7},{"wave":"sine","freq":200,"to":80,"a":0.001,"d":0.22,"shape":-4,"gain":0.55}],"limit":1,"gain":0.892};
+/** Double-barrel shotgun blast */
+export const shotgunDouble: Sound = {"varyF":1.5,"varyG":1,"verb":[0.25,0.15],"layers":[{"wave":"noise","bp":1600,"q":0.8,"a":0.001,"d":0.1,"shape":-5,"drive":1.5},{"wave":"brown","lp":960,"lpTo":250,"a":0.002,"d":0.35,"shape":-4,"gain":0.7},{"wave":"sine","freq":90,"to":36,"a":0.001,"d":0.25,"shape":-4,"gain":0.55}],"limit":1,"gain":0.994};
+/** Magazine dropped on floor */
+export const magazineDrop: Sound = {"varyF":1,"layers":[{"wave":"metal","freq":750,"bp":1500,"q":1.5,"a":0.001,"d":0.08,"shape":-4},{"wave":"noise","bp":750,"at":0,"a":0.001,"d":0.05,"gain":0.4},{"wave":"metal","freq":563,"at":0,"a":0.001,"d":0.07,"gain":0.5}],"limit":1,"gain":1.45};
+/** Magazine inserted into weapon */
+export const magazineInsert: Sound = {"varyF":1,"layers":[{"wave":"metal","freq":1050,"bp":2100,"q":1.5,"a":0.001,"d":0.08,"shape":-4},{"wave":"noise","bp":1050,"at":0.12,"a":0.001,"d":0.05,"gain":0.4},{"wave":"metal","freq":788,"at":0.12,"a":0.001,"d":0.07,"gain":0.5}],"limit":1,"gain":1.98};
+/** Bolt action cycled */
+export const boltAction: Sound = {"varyF":1,"layers":[{"wave":"metal","freq":1300,"bp":2600,"q":1.5,"a":0.001,"d":0.08,"shape":-4},{"wave":"noise","bp":1300,"at":0.18,"a":0.001,"d":0.05,"gain":0.4},{"wave":"metal","freq":975,"at":0.18,"a":0.001,"d":0.07,"gain":0.5}],"limit":1,"gain":1.98};
+/** Shotgun pump action */
+export const pumpAction: Sound = {"varyF":1,"layers":[{"wave":"metal","freq":850,"bp":1700,"q":1.5,"a":0.001,"d":0.08,"shape":-4},{"wave":"noise","bp":850,"at":0.22,"a":0.001,"d":0.05,"gain":0.4},{"wave":"metal","freq":638,"at":0.22,"a":0.001,"d":0.07,"gain":0.5}],"limit":1,"gain":2};
+/** Weapon equipped and readied */
+export const weaponEquip: Sound = {"varyF":1,"layers":[{"wave":"metal","freq":1200,"bp":2400,"q":1.5,"a":0.001,"d":0.08,"shape":-4},{"wave":"noise","bp":1200,"at":0.1,"a":0.001,"d":0.05,"gain":0.4},{"wave":"metal","freq":900,"at":0.1,"a":0.001,"d":0.07,"gain":0.5}],"gain":1.25};
+/** Grenade pin pulled */
+export const grenadePin: Sound = {"varyF":1,"layers":[{"wave":"metal","freq":1800,"bp":3600,"q":1.5,"a":0.001,"d":0.08,"shape":-4},{"wave":"noise","bp":1800,"at":0.14,"a":0.001,"d":0.05,"gain":0.4},{"wave":"metal","freq":1350,"at":0.14,"a":0.001,"d":0.07,"gain":0.5}],"limit":1,"gain":1.98};
+/** Bullet impact on metal */
+export const bulletImpactMetal: Sound = {"varyF":1,"layers":[{"wave":"metal","freq":2800,"bp":5600,"q":1.5,"a":0.001,"d":0.08,"shape":-4},{"wave":"noise","bp":2800,"at":0.04,"a":0.001,"d":0.05,"gain":0.4},{"wave":"metal","freq":2100,"at":0.04,"a":0.001,"d":0.07,"gain":0.5}],"gain":1.17};
+/** Bullet impact on stone */
+export const bulletImpactStone: Sound = {"varyF":1,"layers":[{"wave":"metal","freq":1500,"bp":3000,"q":1.5,"a":0.001,"d":0.08,"shape":-4},{"wave":"noise","bp":1500,"at":0.035,"a":0.001,"d":0.05,"gain":0.4},{"wave":"metal","freq":1125,"at":0.035,"a":0.001,"d":0.07,"gain":0.5}],"limit":1,"gain":1.77};
 /** Classic laser: fast square sweep down */
 export const laser: Sound = {"vary":0.8,"varyF":2,"varyG":1.5,"layers":[{"wave":"square","duty":0.5,"freq":1500,"to":220,"curve":3,"a":0.001,"d":0.2,"shape":1.8,"lp":7500,"kt":1},{"wave":"saw","freq":750,"to":110,"curve":3,"a":0.001,"d":0.17,"lp":3500,"kt":1,"gain":0.4}],"gain":0.497};
 /** Rounder laser for cute shooters */
@@ -458,6 +560,72 @@ export const snakeHiss: Sound = {"varyF":2,"layers":[{"wave":"noise","hp":2800,"
 export const wolfHowl: Sound = {"vary":0.45,"verb":[0.5,0.22],"layers":[{"wave":"saw","freq":260,"to":420,"sweep":0.4,"formant":[500,1400,2500],"lp":2400,"a":0.1,"h":0.45,"d":0.65,"shape":-3,"gain":0.7},{"wave":"sine","freq":260,"to":420,"sweep":0.4,"a":0.1,"h":0.45,"d":0.55,"shape":-3,"gain":0.35},{"wave":"noise","bp":1100,"q":1.5,"a":0.15,"h":0.35,"d":0.35,"gain":0.1}],"gain":0.594};
 /** Cat meows */
 export const catMeow: Sound = {"vary":1.5,"layers":[{"wave":"saw","freq":600,"to":900,"sweep":0.2,"curve":0.8,"vib":[5,0.3],"formant":[270,2290,3010],"kt":1,"a":0.04,"h":0.1,"d":0.3,"shape":-3},{"wave":"saw","freq":900,"to":550,"at":0.25,"sweep":0.3,"formant":[300,870,2240],"kt":1,"a":0.04,"d":0.3,"shape":-3,"gain":0.7}],"gain":0.867};
+/** Tower Slime / Elastic bounce */
+export const towerSlimeHop: Sound = {"layers":[{"wave":"sine","freq":145,"to":520,"at":0,"a":0.003,"d":0.14,"shape":-3,"lp":5200},{"wave":"sine","freq":360,"to":190,"at":0.075,"a":0.003,"d":0.09,"shape":-3,"lp":5200}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.731};
+/** Tower Slime / Wet squish */
+export const towerSlimeHit: Sound = {"layers":[{"wave":"noise","bp":1300,"bpTo":320,"q":1.8,"at":0,"a":0.006,"d":0.12,"gain":0.65},{"wave":"sine","freq":480,"to":75,"at":0,"a":0.003,"d":0.13,"shape":-3,"lp":5200}],"varyF":1,"vary":0.25,"rate":22050,"limit":1,"gain":0.991};
+/** Tower Slime / Burst into droplets */
+export const towerSlimePop: Sound = {"layers":[{"wave":"sine","freq":490,"to":931,"at":0,"a":0.003,"d":0.075,"shape":-3,"lp":5200},{"wave":"sine","freq":285,"to":541.5,"at":0.054,"a":0.003,"d":0.075,"shape":-3,"lp":5200},{"wave":"sine","freq":680,"to":1292,"at":0.108,"a":0.003,"d":0.075,"shape":-3,"lp":5200},{"wave":"sine","freq":330,"to":627,"at":0.162,"a":0.003,"d":0.075,"shape":-3,"lp":5200}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.609};
+/** Bone Runner / Dry bone clatter */
+export const boneRunnerStep: Sound = {"layers":[{"wave":"modal","modes":[1,2.71,4.16],"freq":670,"at":0,"a":0.001,"d":0.055,"shape":-4},{"wave":"modal","modes":[1,2.71,4.16],"freq":460,"at":0.036,"a":0.001,"d":0.065,"shape":-4},{"wave":"noise","bp":1800,"bpTo":700,"q":1.8,"at":0,"a":0.006,"d":0.06,"gain":0.65}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.531};
+/** Bone Runner / Contact slash */
+export const boneRunnerSlash: Sound = {"layers":[{"wave":"noise","bp":650,"bpTo":5100,"q":1.8,"at":0,"a":0.006,"d":0.16,"gain":0.65},{"wave":"modal","modes":[1,2.71,4.16],"freq":1380,"at":0.085,"a":0.001,"d":0.12,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.484};
+/** Bone Runner / Scattered bones */
+export const boneRunnerCollapse: Sound = {"layers":[{"wave":"modal","modes":[1,2.71,4.16],"freq":820,"at":0,"a":0.001,"d":0.12,"shape":-4},{"wave":"modal","modes":[1,2.71,4.16],"freq":510,"at":0.026,"a":0.001,"d":0.12,"shape":-4},{"wave":"modal","modes":[1,2.71,4.16],"freq":680,"at":0.104,"a":0.001,"d":0.12,"shape":-4},{"wave":"modal","modes":[1,2.71,4.16],"freq":390,"at":0.23399999999999999,"a":0.001,"d":0.12,"shape":-4},{"wave":"modal","modes":[1,2.71,4.16],"freq":280,"at":0.416,"a":0.001,"d":0.12,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.449};
+/** Rift Oculus / Beam warning, 1.15 s */
+export const riftOculusFocus: Sound = {"layers":[{"wave":"triangle","freq":295,"to":1550,"a":1.12,"d":0.03,"vib":[9,0.35]},{"wave":"triangle","freq":300,"to":1560,"a":1.12,"d":0.03,"vib":[9,0.35]}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.203};
+/** Rift Oculus / Beam release */
+export const riftOculusBeam: Sound = {"layers":[{"wave":"saw","freq":2400,"to":190,"at":0,"a":0.003,"d":0.29,"shape":-3,"lp":5200},{"wave":"noise","bp":5200,"bpTo":950,"q":1.8,"at":0,"a":0.006,"d":0.22,"gain":0.65}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.621};
+/** Rift Oculus / Pupil flinch */
+export const riftOculusRecoil: Sound = {"layers":[{"wave":"triangle","freq":940,"to":450,"at":0,"a":0.003,"d":0.095,"shape":-3,"lp":5200},{"wave":"sine","freq":530,"to":310,"at":0.045,"a":0.003,"d":0.08,"shape":-3,"lp":5200}],"varyF":1,"vary":0.25,"rate":22050,"limit":1,"gain":0.866};
+/** Shield Brute / Heavy armored step */
+export const shieldBruteStep: Sound = {"layers":[{"wave":"sine","freq":125,"to":48,"at":0,"a":0.003,"d":0.19,"shape":-3,"lp":5200},{"wave":"modal","modes":[1,2.71,4.16],"freq":265,"at":0.025,"a":0.001,"d":0.1,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"limit":1,"gain":0.661};
+/** Shield Brute / Frontal shield block */
+export const shieldBruteBlock: Sound = {"layers":[{"wave":"modal","modes":[1,2.71,4.16],"freq":440,"at":0,"a":0.001,"d":0.35,"shape":-4},{"wave":"modal","modes":[1,2.71,4.16],"freq":625,"at":0,"a":0.001,"d":0.18,"shape":-4},{"wave":"noise","bp":3500,"bpTo":780,"q":1.8,"at":0,"a":0.006,"d":0.09,"gain":0.65}],"varyF":1,"vary":0.25,"rate":22050,"limit":1,"gain":0.482};
+/** Shield Brute / Shield slam */
+export const shieldBruteBash: Sound = {"layers":[{"wave":"noise","bp":450,"bpTo":2100,"q":1.8,"at":0,"a":0.006,"d":0.19,"gain":0.65},{"wave":"sine","freq":205,"to":58,"at":0.11,"a":0.003,"d":0.21,"shape":-3,"lp":5200},{"wave":"modal","modes":[1,2.71,4.16],"freq":190,"at":0.12,"a":0.001,"d":0.32,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"limit":1,"gain":0.55};
+/** Explosive Imp / Frantic squeals */
+export const explosiveImpSprint: Sound = {"layers":[{"wave":"triangle","freq":610,"to":920,"at":0,"a":0.003,"d":0.08,"shape":-3,"lp":5200},{"wave":"triangle","freq":710,"to":1180,"at":0.09,"a":0.003,"d":0.11,"shape":-3,"lp":5200}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.889};
+/** Explosive Imp / Accelerating fuse */
+export const explosiveImpWarning: Sound = {"layers":[{"wave":"triangle","freq":220,"to":880,"a":0.56,"d":0.03,"vib":[9,0.35]},{"wave":"square","freq":1250,"to":890,"at":0,"a":0.003,"d":0.055,"shape":-3,"lp":5200},{"wave":"square","freq":1250,"to":890,"at":0.17,"a":0.003,"d":0.055,"shape":-3,"lp":5200},{"wave":"square","freq":1250,"to":890,"at":0.3,"a":0.003,"d":0.055,"shape":-3,"lp":5200},{"wave":"square","freq":1250,"to":890,"at":0.4,"a":0.003,"d":0.055,"shape":-3,"lp":5200},{"wave":"square","freq":1250,"to":890,"at":0.47,"a":0.003,"d":0.055,"shape":-3,"lp":5200},{"wave":"square","freq":1250,"to":890,"at":0.52,"a":0.003,"d":0.055,"shape":-3,"lp":5200}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.318};
+/** Explosive Imp / Volatile burst */
+export const explosiveImpBurst: Sound = {"layers":[{"wave":"noise","bp":3900,"bpTo":160,"q":1.8,"at":0,"a":0.006,"d":0.49,"gain":0.65},{"wave":"sine","freq":210,"to":39,"at":0,"a":0.003,"d":0.37,"shape":-3,"lp":5200},{"wave":"noise","bp":670,"bpTo":90,"q":1.8,"at":0,"a":0.006,"d":0.58,"gain":0.65}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.578};
+/** Iron Monolith / Grinding stone */
+export const ironMonolithMarch: Sound = {"layers":[{"wave":"noise","bp":290,"bpTo":720,"q":1.8,"at":0,"a":0.006,"d":0.43,"gain":0.65},{"wave":"saw","freq":83,"to":54,"at":0,"a":0.003,"d":0.45,"shape":-3,"lp":5200}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.631};
+/** Iron Monolith / Exposed core heartbeat */
+export const ironMonolithPulse: Sound = {"layers":[{"wave":"sine","freq":149,"to":78,"at":0,"a":0.003,"d":0.23,"shape":-3,"lp":5200},{"wave":"sine","freq":126,"to":62,"at":0.18,"a":0.003,"d":0.25,"shape":-3,"lp":5200},{"wave":"modal","modes":[1,2.71,4.16],"freq":760,"at":0.19,"a":0.001,"d":0.42,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"limit":1,"gain":0.436};
+/** Iron Monolith / Plates falling apart */
+export const ironMonolithBreak: Sound = {"layers":[{"wave":"modal","modes":[1,2.71,4.16],"freq":122,"at":0,"a":0.001,"d":0.56,"shape":-4},{"wave":"noise","bp":1750,"bpTo":180,"q":1.8,"at":0,"a":0.006,"d":0.48,"gain":0.65},{"wave":"modal","modes":[1,2.71,4.16],"freq":212,"at":0.21,"a":0.001,"d":0.32,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"limit":1,"gain":0.563};
+/** Frost Weaver / Twin ice bolts */
+export const frostWeaverCast: Sound = {"layers":[{"wave":"modal","modes":[1,2.71,4.16],"freq":1240,"at":0,"a":0.001,"d":0.32,"shape":-4},{"wave":"noise","bp":5100,"bpTo":1700,"q":1.8,"at":0,"a":0.006,"d":0.17,"gain":0.65},{"wave":"modal","modes":[1,2.71,4.16],"freq":1860,"at":0.13,"a":0.001,"d":0.33,"shape":-4},{"wave":"noise","bp":4900,"bpTo":1400,"q":1.8,"at":0.13,"a":0.006,"d":0.16,"gain":0.65}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.424};
+/** Frost Weaver / Crystal collapse */
+export const frostWeaverBlink: Sound = {"layers":[{"wave":"triangle","freq":1520,"to":360,"a":0.19,"d":0.03,"vib":[9,0.35]},{"wave":"modal","modes":[1,2.71,4.16],"freq":2100,"at":0.19,"a":0.001,"d":0.14,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.34};
+/** Frost Weaver / Ice fragments */
+export const frostWeaverShatter: Sound = {"layers":[{"wave":"noise","bp":6200,"bpTo":2400,"q":1.8,"at":0,"a":0.006,"d":0.32,"gain":0.65},{"wave":"modal","modes":[1,2.71,4.16],"freq":1760,"at":0,"a":0.001,"d":0.26,"shape":-4},{"wave":"modal","modes":[1,2.71,4.16],"freq":2420,"at":0.043,"a":0.001,"d":0.26,"shape":-4},{"wave":"modal","modes":[1,2.71,4.16],"freq":1320,"at":0.086,"a":0.001,"d":0.26,"shape":-4},{"wave":"modal","modes":[1,2.71,4.16],"freq":2880,"at":0.129,"a":0.001,"d":0.26,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"gain":0.343};
+/** Cylinder Warden / Stomp windup */
+export const cylinderWardenWarning: Sound = {"layers":[{"wave":"triangle","freq":72,"to":244,"a":0.57,"d":0.03,"vib":[9,0.35]},{"wave":"modal","modes":[1,2.71,4.16],"freq":198,"at":0,"a":0.001,"d":0.39,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"verb":[0.36,0.14],"gain":0.4};
+/** Cylinder Warden / Shockwave ring */
+export const cylinderWardenStomp: Sound = {"layers":[{"wave":"sine","freq":132,"to":36,"at":0,"a":0.003,"d":0.53,"shape":-3,"lp":5200},{"wave":"noise","bp":760,"bpTo":100,"q":1.8,"at":0,"a":0.006,"d":0.5,"gain":0.65},{"wave":"modal","modes":[1,2.71,4.16],"freq":103,"at":0,"a":0.001,"d":0.41,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"verb":[0.36,0.14],"limit":1,"gain":0.458};
+/** Cylinder Warden / Double shockwave */
+export const cylinderWardenFury: Sound = {"layers":[{"wave":"sine","freq":132,"to":36,"at":0,"a":0.003,"d":0.53,"shape":-3,"lp":5200},{"wave":"noise","bp":760,"bpTo":100,"q":1.8,"at":0,"a":0.006,"d":0.5,"gain":0.65},{"wave":"modal","modes":[1,2.71,4.16],"freq":103,"at":0,"a":0.001,"d":0.41,"shape":-4},{"wave":"sine","freq":132,"to":36,"at":0.39,"a":0.003,"d":0.53,"shape":-3,"lp":5200},{"wave":"noise","bp":760,"bpTo":100,"q":1.8,"at":0.39,"a":0.006,"d":0.5,"gain":0.65},{"wave":"modal","modes":[1,2.71,4.16],"freq":103,"at":0.39,"a":0.001,"d":0.41,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"verb":[0.36,0.14],"limit":1,"gain":0.436};
+/** Cylinder Warden / Ricocheting fan */
+export const cylinderWardenFan: Sound = {"layers":[{"wave":"triangle","freq":790,"to":180,"at":0,"a":0.003,"d":0.2,"shape":-3,"lp":5200},{"wave":"triangle","freq":940,"to":180,"at":0.045,"a":0.003,"d":0.2,"shape":-3,"lp":5200},{"wave":"triangle","freq":1120,"to":180,"at":0.09,"a":0.003,"d":0.2,"shape":-3,"lp":5200}],"varyF":1,"vary":0.25,"rate":22050,"verb":[0.36,0.14],"gain":0.506};
+/** Forge Colossus / Rush warning */
+export const forgeColossusCharge: Sound = {"layers":[{"wave":"triangle","freq":112,"to":490,"a":0.48,"d":0.03,"vib":[9,0.35]},{"wave":"noise","bp":410,"bpTo":3100,"q":1.8,"at":0,"a":0.006,"d":0.53,"gain":0.65},{"wave":"modal","modes":[1,2.71,4.16],"freq":143,"at":0,"a":0.001,"d":0.44,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"verb":[0.36,0.14],"gain":0.405};
+/** Forge Colossus / Wall collision */
+export const forgeColossusCrash: Sound = {"layers":[{"wave":"modal","modes":[1,2.71,4.16],"freq":157,"at":0,"a":0.001,"d":0.68,"shape":-4},{"wave":"sine","freq":194,"to":43,"at":0,"a":0.003,"d":0.4,"shape":-3,"lp":5200},{"wave":"noise","bp":3200,"bpTo":240,"q":1.8,"at":0,"a":0.006,"d":0.47,"gain":0.65}],"varyF":1,"vary":0.25,"rate":22050,"verb":[0.36,0.14],"limit":1,"gain":0.424};
+/** Forge Colossus / Staggered gears */
+export const forgeColossusStun: Sound = {"layers":[{"wave":"modal","modes":[1,2.71,4.16],"freq":580,"at":0,"a":0.001,"d":0.39,"shape":-4},{"wave":"modal","modes":[1,2.71,4.16],"freq":415,"at":0.19,"a":0.001,"d":0.47,"shape":-4},{"wave":"modal","modes":[1,2.71,4.16],"freq":277,"at":0.42,"a":0.001,"d":0.56,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"verb":[0.36,0.14],"gain":0.474};
+/** Forge Colossus / Dense volley */
+export const forgeColossusVolley: Sound = {"layers":[{"wave":"saw","freq":215,"to":81,"at":0,"a":0.003,"d":0.13,"shape":-3,"lp":5200},{"wave":"saw","freq":257,"to":81,"at":0.041,"a":0.003,"d":0.13,"shape":-3,"lp":5200},{"wave":"saw","freq":299,"to":81,"at":0.082,"a":0.003,"d":0.13,"shape":-3,"lp":5200},{"wave":"saw","freq":341,"to":81,"at":0.123,"a":0.003,"d":0.13,"shape":-3,"lp":5200},{"wave":"saw","freq":383,"to":81,"at":0.164,"a":0.003,"d":0.13,"shape":-3,"lp":5200},{"wave":"saw","freq":425,"to":81,"at":0.20500000000000002,"a":0.003,"d":0.13,"shape":-3,"lp":5200},{"wave":"saw","freq":467,"to":81,"at":0.246,"a":0.003,"d":0.13,"shape":-3,"lp":5200}],"varyF":1,"vary":0.25,"rate":22050,"verb":[0.36,0.14],"gain":0.417};
+/** Abyss Sovereign / Orbiting spiral */
+export const abyssSovereignSpiral: Sound = {"layers":[{"wave":"sine","freq":330,"to":196,"at":0,"a":0.003,"d":0.21,"shape":-3,"lp":5200},{"wave":"sine","freq":364.34953951235804,"to":196,"at":0.075,"a":0.003,"d":0.21,"shape":-3,"lp":5200},{"wave":"sine","freq":402.2745058874769,"to":196,"at":0.15,"a":0.003,"d":0.21,"shape":-3,"lp":5200},{"wave":"sine","freq":444.14706356867754,"to":196,"at":0.22499999999999998,"a":0.003,"d":0.21,"shape":-3,"lp":5200},{"wave":"sine","freq":490.37811541519295,"to":196,"at":0.3,"a":0.003,"d":0.21,"shape":-3,"lp":5200},{"wave":"sine","freq":541.4213349650411,"to":196,"at":0.375,"a":0.003,"d":0.21,"shape":-3,"lp":5200},{"wave":"sine","freq":597.7776184141784,"to":196,"at":0.44999999999999996,"a":0.003,"d":0.21,"shape":-3,"lp":5200},{"wave":"sine","freq":660,"to":196,"at":0.525,"a":0.003,"d":0.21,"shape":-3,"lp":5200}],"varyF":1,"vary":0.25,"rate":22050,"verb":[0.36,0.14],"gain":0.312};
+/** Abyss Sovereign / Void teleport */
+export const abyssSovereignWarp: Sound = {"layers":[{"wave":"triangle","freq":810,"to":68,"a":0.24,"d":0.03,"vib":[9,0.35]},{"wave":"noise","bp":2300,"bpTo":180,"q":1.8,"at":0,"a":0.006,"d":0.28,"gain":0.65},{"wave":"sine","freq":84,"to":970,"at":0.31,"a":0.003,"d":0.35,"shape":-3,"lp":5200}],"varyF":1,"vary":0.25,"rate":22050,"verb":[0.36,0.14],"gain":0.459};
+/** Abyss Sovereign / Twin Oculus summons */
+export const abyssSovereignSummon: Sound = {"layers":[{"wave":"triangle","freq":148,"to":588,"a":0.45,"d":0.03,"vib":[9,0.35]},{"wave":"modal","modes":[1,2.71,4.16],"freq":880,"at":0.45,"a":0.001,"d":0.6,"shape":-4},{"wave":"modal","modes":[1,2.71,4.16],"freq":1320,"at":0.62,"a":0.001,"d":0.6,"shape":-4}],"varyF":1,"vary":0.25,"rate":22050,"verb":[0.36,0.14],"gain":0.305};
+/** Abyss Sovereign / Double spiral awakening */
+export const abyssSovereignFury: Sound = {"layers":[{"wave":"triangle","freq":93,"to":372,"a":0.68,"d":0.03,"vib":[9,0.35]},{"wave":"triangle","freq":558,"to":139,"a":0.68,"d":0.03,"vib":[9,0.35]},{"wave":"saw","freq":110,"to":45,"at":0.68,"a":0.003,"d":0.48,"shape":-3,"lp":5200}],"varyF":1,"vary":0.25,"rate":22050,"verb":[0.36,0.14],"gain":0.253};
 /** Steady rain, seamless loop */
 export const rainLoop: Sound = {"loop":true,"vary":0.6,"varyF":2,"layers":[{"wave":"pink","hp":500,"lp":7000,"a":0.02,"h":3.48,"d":0,"gain":0.7},{"wave":"noise","bp":4200,"q":0.7,"a":0.02,"h":3.48,"d":0,"gain":0.22},{"wave":"brown","lp":350,"a":0.02,"h":3.48,"d":0,"gain":0.35},{"wave":"noise","bp":2600,"q":1.5,"at":0.07,"a":0.001,"d":0.012,"shape":-5,"gain":0.55},{"wave":"noise","bp":3200,"q":1.5,"at":0.31,"a":0.001,"d":0.012,"shape":-5,"gain":0.7000000000000001},{"wave":"noise","bp":3800,"q":1.5,"at":0.46,"a":0.001,"d":0.012,"shape":-5,"gain":0.8500000000000001},{"wave":"noise","bp":4400,"q":1.5,"at":0.62,"a":0.001,"d":0.012,"shape":-5,"gain":0.55},{"wave":"noise","bp":2600,"q":1.5,"at":0.9,"a":0.001,"d":0.012,"shape":-5,"gain":0.7000000000000001},{"wave":"noise","bp":3200,"q":1.5,"at":1.13,"a":0.001,"d":0.012,"shape":-5,"gain":0.8500000000000001},{"wave":"noise","bp":3800,"q":1.5,"at":1.27,"a":0.001,"d":0.012,"shape":-5,"gain":0.55},{"wave":"noise","bp":4400,"q":1.5,"at":1.55,"a":0.001,"d":0.012,"shape":-5,"gain":0.7000000000000001},{"wave":"noise","bp":2600,"q":1.5,"at":1.71,"a":0.001,"d":0.012,"shape":-5,"gain":0.8500000000000001},{"wave":"noise","bp":3200,"q":1.5,"at":1.98,"a":0.001,"d":0.012,"shape":-5,"gain":0.55},{"wave":"noise","bp":3800,"q":1.5,"at":2.2,"a":0.001,"d":0.012,"shape":-5,"gain":0.7000000000000001},{"wave":"noise","bp":4400,"q":1.5,"at":2.36,"a":0.001,"d":0.012,"shape":-5,"gain":0.8500000000000001},{"wave":"noise","bp":2600,"q":1.5,"at":2.61,"a":0.001,"d":0.012,"shape":-5,"gain":0.55},{"wave":"noise","bp":3200,"q":1.5,"at":2.83,"a":0.001,"d":0.012,"shape":-5,"gain":0.7000000000000001},{"wave":"noise","bp":3800,"q":1.5,"at":3.05,"a":0.001,"d":0.012,"shape":-5,"gain":0.8500000000000001}],"gain":0.53};
 /** Wind blowing with slow gusts, seamless loop */
@@ -721,6 +889,57 @@ export type Name =
   | "power-down"
   | "unlock"
   | "invincible"
+  | "tactical-pistol-fire"
+  | "tactical-pistol-equip"
+  | "tactical-pistol-impact"
+  | "short-shotgun-fire"
+  | "short-shotgun-cycle"
+  | "short-shotgun-impact"
+  | "arc-pulse-smg-fire"
+  | "arc-pulse-smg-equip"
+  | "arc-pulse-smg-impact"
+  | "tower-railgun-charge"
+  | "tower-railgun-fire"
+  | "tower-railgun-pierce"
+  | "arc-tether-coil-attach"
+  | "arc-tether-coil-tick"
+  | "arc-tether-coil-release"
+  | "sawblade-cannon-spin"
+  | "sawblade-cannon-fire"
+  | "sawblade-cannon-bounce"
+  | "vortex-launcher-fire"
+  | "vortex-launcher-pull"
+  | "vortex-launcher-collapse"
+  | "orbital-drone-online"
+  | "orbital-drone-hover"
+  | "orbital-drone-fire"
+  | "sword-swing"
+  | "blade-parry"
+  | "sniper-shot"
+  | "pistol-compact"
+  | "pistol-heavy"
+  | "revolver-shot"
+  | "rifle-shot"
+  | "rifle-distant"
+  | "smg-shot"
+  | "shotgun-short"
+  | "shotgun-distant"
+  | "suppressed-pistol"
+  | "suppressed-rifle"
+  | "anti-materiel-shot"
+  | "turret-shot"
+  | "musket-shot"
+  | "energy-pistol"
+  | "plasma-rifle-shot"
+  | "shotgun-double"
+  | "magazine-drop"
+  | "magazine-insert"
+  | "bolt-action"
+  | "pump-action"
+  | "weapon-equip"
+  | "grenade-pin"
+  | "bullet-impact-metal"
+  | "bullet-impact-stone"
   | "laser"
   | "laser-soft"
   | "laser-heavy"
@@ -839,6 +1058,39 @@ export type Name =
   | "snake-hiss"
   | "wolf-howl"
   | "cat-meow"
+  | "tower-slime-hop"
+  | "tower-slime-hit"
+  | "tower-slime-pop"
+  | "bone-runner-step"
+  | "bone-runner-slash"
+  | "bone-runner-collapse"
+  | "rift-oculus-focus"
+  | "rift-oculus-beam"
+  | "rift-oculus-recoil"
+  | "shield-brute-step"
+  | "shield-brute-block"
+  | "shield-brute-bash"
+  | "explosive-imp-sprint"
+  | "explosive-imp-warning"
+  | "explosive-imp-burst"
+  | "iron-monolith-march"
+  | "iron-monolith-pulse"
+  | "iron-monolith-break"
+  | "frost-weaver-cast"
+  | "frost-weaver-blink"
+  | "frost-weaver-shatter"
+  | "cylinder-warden-warning"
+  | "cylinder-warden-stomp"
+  | "cylinder-warden-fury"
+  | "cylinder-warden-fan"
+  | "forge-colossus-charge"
+  | "forge-colossus-crash"
+  | "forge-colossus-stun"
+  | "forge-colossus-volley"
+  | "abyss-sovereign-spiral"
+  | "abyss-sovereign-warp"
+  | "abyss-sovereign-summon"
+  | "abyss-sovereign-fury"
   | "rain-loop"
   | "wind-loop"
   | "cricket-loop"

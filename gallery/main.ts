@@ -1,6 +1,9 @@
+import {t,lang,categories as labels} from "./i18n.ts";
+/// <reference types="vite/client" />
+import { zip } from "./zip.ts";
 import { buffer, context, get, render, wav, type Sound } from "../src/index.ts";
 import { formatZzfx, translateZzfx } from "../src/zzfx.ts";
-import catalog from "../library/catalog.gen.json";
+import catalog from "../library/catalog.gen.json" with {type:"json"};
 import { edit, isNeutral, NEUTRAL, type Knobs } from "./edit.ts";
 import "./style.css";
 
@@ -13,19 +16,19 @@ const byName = new Map(items.map((s) => [s.name, s]));
 // ---------- state ----------
 // The URL carries the whole state, so a tweak can be shared: #coin?p=3&l=1.2&t=-0.3&s=0.2&c=8&v=1234
 const KEYS: [keyof Knobs, string][] = [["pitch", "p"], ["length", "l"], ["tone", "t"], ["space", "s"], ["crush", "c"]];
-function readHash() {
-  const [name, query = ""] = decodeURIComponent(location.hash.slice(1)).split("?"),
+function readHash(hash = location.hash) {
+  const [name, query = ""] = decodeURIComponent(hash.slice(1)).split("?"),
     q = new URLSearchParams(query),
     k: Knobs = { ...NEUTRAL };
   for (const [key, short] of KEYS) {
     const v = Number(q.get(short));
     if (q.has(short) && Number.isFinite(v)) k[key] = v;
   }
-  k.pitch = Math.max(-12, Math.min(12, Math.round(k.pitch)));
+  k.pitch = Math.max(-48, Math.min(48, k.pitch));
   k.length = Math.max(0.5, Math.min(2, k.length));
   k.tone = Math.max(-1, Math.min(1, k.tone));
   k.space = Math.max(0, Math.min(0.6, k.space));
-  k.crush = Math.max(3, Math.min(16, Math.round(k.crush)));
+  k.crush = Math.max(1, Math.min(16, Math.round(k.crush)));
   const v = Math.max(0, Math.floor(Number(q.get("v")) || 0));
   return { it: byName.get(name), knobs: k, seed: v };
 }
@@ -37,12 +40,13 @@ const stateHash = () => {
 // A shared link points at the sound's own page (s/<name>/, built by scripts/sound-pages.ts) so chats show its card;
 // that page forwards the query back into the hash: s/coin/?p=3&v=42 -> #coin?p=3&v=42.
 const shareUrl = () => {
+  if (import.meta.env.DEV) return new URL(stateHash(), location.href).href;
   const h = stateHash(),
     i = h.indexOf("?");
-  return new URL(`s/${current.name}/${i >= 0 ? h.slice(i) : ""}`, location.href.split("#")[0]).href;
+  return new URL(`./s/${current.name}/${i >= 0 ? h.slice(i) : ""}`, new URL(".",location.href)).href;
 };
 // "Suggest a sound": a prefilled GitHub issue form (its text fields fill from the query by id). It only opens a link.
-const ISSUE = "https://github.com/maximilianfeix/plinkfx/issues/new";
+const ISSUE = "https://github.com/lenase0077/onemaker-wave/issues/new";
 function suggestUrl(from?: { query: string }) {
   const p = new URLSearchParams({ template: "new-sound.yml" });
   if (from) {
@@ -62,32 +66,14 @@ let knobs: Knobs = initial.it ? initial.knobs : { ...NEUTRAL };
 let seed = initial.it ? initial.seed : 0;
 const shared = !!initial.it && (seed > 0 || !isNeutral(knobs));
 let filter: { cat: Cat | "all"; q: string } = { cat: "all", q: "" };
-let hoverPlay = matchMedia("(hover: hover) and (pointer: fine)").matches;
+let hoverPlay = false;
 let tab: "name" | "shake" | "json" | "zzfx" = "name";
 // One line under a category heading. The heading itself is the title; this says what you come here for.
-const BLURB: Record<string, string> = {
-  ui: "clicks, menus, pause, save",
-  pickup: "coins, loot, food",
-  jump: "hops, landings, springs",
-  hit: "blows, blocks, a whip",
-  explosion: "blasts and their tails",
-  powerup: "rewards and level-ups",
-  shoot: "lasers, guns, a cannon",
-  footstep: "one step, per surface",
-  magic: "spells and sparkle",
-  alert: "alarms, timers, pings",
-  jingle: "short stingers, not music",
-  mechanic: "doors, locks, machines",
-  world: "whooshes, water, fire",
-  creature: "monsters, animals, voices",
-  nature: "weather and the outdoors",
-  card: "cards, chips, slots",
-  vehicle: "engines, horns, tyres",
-  horror: "stings and dread",
-  farm: "tools, crops, wood",
-  scifi: "doors, scans, computers",
-  puzzle: "swaps, matches, clears",
-  sports: "whistles, balls, a cheer",
+
+const BLURB:Record<string,string>={
+  ui:"clics, menús, pausa", pickup:"monedas, comida, botín", jump:"saltos y aterrizajes",
+  hit:"impactos y bloqueos", shoot:"armas y proyectiles", creature:"enemigos, animales y voces",
+  mechanic:"puertas y máquinas", world:"agua, fuego y viento", magic:"hechizos y destellos"
 };
 const sheetMQ = matchMedia("(max-width: 900px)");
 
@@ -101,24 +87,42 @@ const editCache = () => {
 
 // ---------- audio + playheads ----------
 const playing = new Map<string, { start: number; dur: number; loop?: boolean }>();
-// Loop sounds (rain-loop, engine-idle, ...) run until clicked again.
-const loops = new Map<string, AudioBufferSourceNode>();
-function stopLoop(name: string) {
-  const src = loops.get(name);
+let knobTimer = 0, hoverTimer = 0;
+let output: GainNode | undefined;
+function updateTransport(active: boolean) {
+  $(".panel").classList.toggle("playing",active);
+  $("#p-play").setAttribute("aria-label",t(active ? "Detener" : "Reproducir")+" (P)");
+  $("#p-play path").setAttribute("d",active ? "M1 1h8v8H1z" : "M2 1v8l7-4z");
+  if(!active) $("#playhead").textContent="0.00 s";
+}
+function silence(){
+  clearTimeout(knobTimer);
+  clearTimeout(hoverTimer);
+  for(const name of sources.keys()) stopSound(name);
+}
+function cancelTour(){
+  clearTimeout(touring);
+  $("#tour").setAttribute("aria-pressed","false");
+}
+const sources = new Map<string, AudioBufferSourceNode>();
+function stopSound(name: string) {
+  const src = sources.get(name);
   if (!src) return false;
+  src.onended=null;
   src.stop();
-  loops.delete(name);
+  sources.delete(name);
   playing.delete(name);
   for (const el of viewsOf(name)) el.classList.remove("playing"), drawView(el, -1);
-  if (name == current.name) $(".panel").classList.remove("playing");
+  updateTransport(false);
+  drawWave($<HTMLCanvasElement>("#wave"), waveOf(edited(), seed, 180));
   return true;
 }
-/** A click: plays a one-shot, starts a loop sound, or stops it when it is already running. */
-const toggleItem = (it: Item, take?: number) => stopLoop(it.name) || playItem(it, take);
+const toggleItem = (it: Item, take?: number) => (it.loop && stopSound(it.name)) || playItem(it, take);
 let raf = 0;
 // Everything on the page that shows this sound: its grid tile and, for the favourites, its pad.
 const viewsOf = (name: string) => document.querySelectorAll<HTMLElement>(`.tile[data-name="${name}"], .pad[data-pad="${name}"]`);
 function playItem(it: Item, take = it == current ? seed : undefined, sound = it == current ? edited() : get(it.name)) {
+  silence();
   const ctx = context();
   if (ctx.state != "running") {
     ctx.resume();
@@ -130,11 +134,16 @@ function playItem(it: Item, take = it == current ? seed : undefined, sound = it 
     b = buffer(sound, v),
     src = ctx.createBufferSource(),
     loop = !!it.loop;
-  // A tweak or another take restarts a running loop.
-  if (loop) stopLoop(it.name), loops.set(it.name, src);
+  sources.set(it.name,src);
+  src.onended=()=>{if(sources.get(it.name)===src) stopSound(it.name)};
+  if(!output){
+    output=ctx.createGain();
+    output.gain.value=Number($<HTMLInputElement>("#gain").value)/100;
+    output.connect(ctx.destination);
+  }
   src.buffer = b;
   src.loop = loop;
-  src.connect(ctx.destination);
+  src.connect(output);
   src.start();
   playing.set(it.name, { start: ctx.currentTime, dur: b.duration, loop });
   for (const el of viewsOf(it.name)) {
@@ -143,7 +152,7 @@ function playItem(it: Item, take = it == current ? seed : undefined, sound = it 
     void el.offsetWidth;
     el.classList.add("playing");
   }
-  if (it == current) $(".panel").classList.add("playing");
+  updateTransport(true);
   if (demo) caption(it.name);
   if (!raf) raf = requestAnimationFrame(tick);
 }
@@ -165,10 +174,11 @@ function tick() {
       views = viewsOf(name);
     for (const el of views) drawView(el, k < 1 ? k : -1);
     if (name == current.name) drawWave($<HTMLCanvasElement>("#wave"), waveOf(edited(), seed, 180), k < 1 ? k : -1);
+    $("#playhead").textContent=(k*p.dur).toFixed(2)+" / "+p.dur.toFixed(2)+" s";
     if (k >= 1) {
       playing.delete(name);
       for (const el of views) el.classList.remove("playing");
-      if (name == current.name) $(".panel").classList.remove("playing");
+      updateTransport(false);
     }
   }
   raf = playing.size ? requestAnimationFrame(tick) : 0;
@@ -232,6 +242,16 @@ const redrawAll = () => {
 // ---------- grid ----------
 const grid = $("#grid");
 const lenOf = (it: Item) => (it.loop ? "loop" : `${it.m.duration < 10 ? it.m.duration.toFixed(2) : it.m.duration.toFixed(1)}s`);
+const foldKey="onemaker.folded";
+let folded=new Set<string>();
+try {folded=new Set(JSON.parse(localStorage.getItem(foldKey)||"[]"))}catch{}
+const foldAll=$<HTMLButtonElement>("#fold-all");
+function setFold(keys:string[],collapse:boolean){
+  for(const k of keys) collapse ? folded.add(k) : folded.delete(k);
+  try{localStorage.setItem(foldKey,JSON.stringify([...folded]))}catch{}
+  applyFilter();
+}
+foldAll.onclick=()=>setFold(Object.keys(labels),!Object.keys(labels).every(k=>folded.has(k)));
 function buildGrid() {
   const frag = document.createDocumentFragment();
   let cat = "";
@@ -242,7 +262,8 @@ function buildGrid() {
       h.className = "section-h";
       h.dataset.cat = it.cat;
       const n = items.filter((s) => s.cat == it.cat).length;
-      h.innerHTML = `<i></i><span>${catalog.categories[it.cat as Cat].title}</span> <b>${n}</b><span class="blurb">${BLURB[it.cat] ?? ""}</span>`;
+      h.innerHTML = `<button type="button" class="fold"><i></i><span>${labels[it.cat as Cat]}</span> <b>${n}</b><span class="blurb">${lang==="es" ? BLURB[it.cat] ?? "" : ""}</span></button>`;
+      $("button",h).onclick=()=>setFold([it.cat],!folded.has(it.cat));
       frag.append(h);
     }
     const b = document.createElement("button");
@@ -260,19 +281,29 @@ function buildGrid() {
   }, { rootMargin: "200px" });
   grid.querySelectorAll(".tile").forEach((t) => io.observe(t));
 }
+let bank = current.pack ? "tower" : "all";
+let pack = "all";
+const inBank = (it: Item) => bank === "all" || (bank === "tower" ? !!it.pack : !it.pack);
 function applyFilter() {
   const q = filter.q.toLowerCase();
+  const sections=filter.cat==="all" && !q && bank!=="tower";
+  foldAll.hidden=!sections;
+  foldAll.textContent=t(Object.keys(labels).every(k=>folded.has(k))?"Desplegar todo":"Plegar todo");
   let n = 0;
   grid.querySelectorAll<HTMLElement>(".tile").forEach((t) => {
     const it = byName.get(t.dataset.name!)!,
-      show = (filter.cat == "all" || it.cat == filter.cat) && (!q || it.name.includes(q) || it.desc.toLowerCase().includes(q) || it.cat.includes(q));
-    t.hidden = !show;
+      show = inBank(it) && (pack === "all" || it.pack === pack) && (filter.cat == "all" || it.cat == filter.cat) && (!q || it.name.includes(q) || it.desc.toLowerCase().includes(q) || it.cat.includes(q) || labels[it.cat as Cat].toLowerCase().includes(q));
+    t.hidden = !show || (sections && folded.has(it.cat));
     if (show) n++;
   });
-  $("#count").textContent = `${n} sound${n == 1 ? "" : "s"}`;
+  $("#count").textContent = `${n} ${t(n===1?"sonido":"sonidos")}`;
   // Headings group the whole library. A search or a single category is one flat list.
   const grouped = filter.cat == "all" && !q;
-  grid.querySelectorAll<HTMLElement>(".section-h").forEach((h) => (h.hidden = !grouped));
+  grid.querySelectorAll<HTMLElement>(".section-h").forEach((h) => {
+    h.hidden = !grouped || bank === "tower";
+    $("button",h).setAttribute("aria-expanded",String(!folded.has(h.dataset.cat!)));
+    if (!h.hidden) $("b", h).textContent = String(items.filter(it => inBank(it) && it.cat === h.dataset.cat).length);
+  });
   $("#empty").hidden = n > 0;
   if (!n) $<HTMLAnchorElement>("#empty-suggest").href = suggestUrl({ query: filter.q });
   $("#empty-q").textContent = filter.q || catalog.categories[filter.cat as Cat]?.title.toLowerCase() || "";
@@ -282,11 +313,14 @@ function applyFilter() {
 const fmt = (x: number, d = 1) => (Number.isFinite(x) ? x.toFixed(d).replace("-", "−") : "−∞");
 function select(it: Item, opts: { scroll?: boolean } = {}) {
   if (it != current) {
+    silence();
     current = it;
+    panel.scrollTop=0;
     knobs = { ...NEUTRAL };
     seed = 0;
   }
   grid.querySelectorAll(".tile[aria-current]").forEach((t) => t.removeAttribute("aria-current"));
+  if(opts.scroll && folded.has(it.cat) && bank!=="tower")setFold([it.cat],false);
   const tile = grid.querySelector<HTMLElement>(`[data-name="${it.name}"]`);
   tile?.setAttribute("aria-current", "true");
   if (opts.scroll) tile?.scrollIntoView({ block: "center" });
@@ -297,18 +331,19 @@ function renderPanel() {
     p = $(".panel");
   if (location.hash != stateHash()) history.replaceState(null, "", stateHash());
   p.dataset.cat = it.cat;
+  $<HTMLAnchorElement>("#send-studio").href="studio.html"+stateHash();
   $("#p-name").textContent = it.name;
-  $("#p-cat").innerHTML = `<i></i>${catalog.categories[it.cat as Cat].title}`;
+  $("#p-cat").innerHTML = `<i></i>${labels[it.cat as Cat]}`;
   $("#p-desc").textContent = it.desc;
   $("#p-meter").innerHTML = [`${fmt(it.m.lufsMax)} LUFS`, `peak ${fmt(it.m.truePeak)} dBTP`, `${fmt(it.m.duration, 2)} s`, `${(it.m.centroid / 1000).toFixed(1)} kHz`].map((x) => `<span>${x}</span>`).join("");
   for (const b of p.querySelectorAll<HTMLButtonElement>("[data-take]")) b.setAttribute("aria-pressed", String(+b.dataset.take! == seed));
-  $("#p-seed").textContent = seed > 3 ? `take #${seed}` : `take ${seed + 1} of 4`;
-  for (const inp of p.querySelectorAll<HTMLInputElement>("input[type=range]")) {
+  $("#p-seed").textContent = t("Toma")+" "+(seed>3?"#"+seed:(seed+1)+" / 4");
+  for (const inp of p.querySelectorAll<HTMLInputElement>(".knobs input[type=range]")) {
     const k = inp.name as keyof Knobs;
     inp.value = String(knobs[k]);
     inp.style.setProperty("--fill", `${((knobs[k] - +inp.min) / (+inp.max - +inp.min)) * 100}%`);
     inp.classList.toggle("moved", knobs[k] != NEUTRAL[k]);
-    $(`#v-${k}`).textContent = label(k, knobs[k]);
+    $<HTMLInputElement>(`[data-knob="${k}"]`, p).value = String(knobs[k]);
   }
   $("#p-reset").toggleAttribute("disabled", isNeutral(knobs));
   for (const b of p.querySelectorAll<HTMLButtonElement>("[data-tab]")) b.setAttribute("aria-selected", String(b.dataset.tab == tab));
@@ -330,7 +365,7 @@ function code() {
     opt = seed ? `, { variant: ${seed} }` : "";
   if (tab == "zzfx") return zzfxCode(edited());
   // An edited sound, or the params tab: show the full parameter object, ready to paste.
-  if (!isNeutral(knobs) || tab == "json") return `import { play } from "plinkfx/core";\n\nconst ${id} = ${pretty(edited())};\n\nplay(${id}${opt});`;
+  if (current.pack || !isNeutral(knobs) || tab == "json") return `import { play } from "plinkfx/core";\n\nconst ${id} = ${pretty(edited())};\n\nplay(${id}${opt});`;
   if (tab == "shake") return `import { play } from "plinkfx/core";\nimport { ${id} } from "plinkfx/sounds";\n\nplay(${id}${opt});`;
   return `import { play } from "plinkfx";\n\nplay("${current.name}"${opt});`;
 }
@@ -353,7 +388,7 @@ const status = (msg: string) => {
   s.textContent = "";
   requestAnimationFrame(() => (s.textContent = msg));
 };
-async function copy(text: string, btn: HTMLElement, done = "copied") {
+async function copy(text: string, btn: HTMLElement, done = t("Copiado")) {
   try {
     await navigator.clipboard.writeText(text);
     flash(btn, done, true);
@@ -379,7 +414,7 @@ function flash(btn: HTMLElement, msg: string, ok: boolean) {
   );
 }
 function download() {
-  const sr = 48000,
+  const sr = Number($<HTMLSelectElement>("#sample-rate").value),
     data = wav(render(edited(), { sampleRate: sr, seed }), sr),
     a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([data as Uint8Array<ArrayBuffer>], { type: "audio/wav" }));
@@ -390,7 +425,7 @@ function download() {
 }
 
 // ---------- signature: plink on the first tap that is not a sound ----------
-let greeted = false;
+
 function plink() {
   const brand = $(".brand");
   brand.classList.remove("ping");
@@ -471,6 +506,8 @@ function sheetGestures() {
 
 // ---------- wire up ----------
 function init() {
+  if(lang!=="es")document.title="OneMaker Wave · "+t("Galería")+" FX · CC0";
+  $("#p-play").setAttribute("aria-label",t("Reproducir")+" (P)");
   if (demo) {
     hoverPlay = false; // recordings click; hover would fire on tiles scrolling under the pointer
     document.documentElement.classList.add("demo");
@@ -483,7 +520,16 @@ function init() {
   $("#cats-n").textContent = String(Object.keys(catalog.categories).length);
   // The chips are written into the HTML at build time (vite.config.ts) so the layout does not shift.
   const chips = $("#chips");
+  const picker=$<HTMLSelectElement>("#categories");
+  picker.add(new Option(t("Todas las categorías"),"all"));
+  for(const [id,title] of Object.entries(labels)){
+    picker.add(new Option(title,id));
+    const chip=$<HTMLButtonElement>(`[data-cat="${id}"]`,chips);
+    chip.childNodes[1].textContent=title+" ";
+  }
+  picker.onchange=()=>setCat(picker.value as Cat|"all");
   const setCat = (cat: Cat | "all") => {
+    picker.value=cat;
     filter.cat = cat;
     chips.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.cat == cat)));
     applyFilter();
@@ -502,13 +548,40 @@ function init() {
   $("#empty").addEventListener("click", (e) => {
     const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button");
     if (!b) return;
-    if (b.dataset.try) setCat("all"), setQuery(b.dataset.try);
+    if (b.dataset.try) chooseBank('all'), setCat("all"), setQuery(b.dataset.try);
     else setCat("all"), setQuery("");
     const first = grid.querySelector<HTMLElement>(".tile:not([hidden])");
     first?.focus();
   });
 
+  function chooseBank(next: string, subset = "all") {
+    bank = next;
+    pack = subset;
+    search.value = filter.q = "";
+    picker.hidden = chips.hidden = bank === "tower";
+    $("#packs").hidden = !chips.hidden;
+    for (const b of document.querySelectorAll<HTMLButtonElement>("[data-bank]")) {
+      b.setAttribute("aria-pressed", String(b.dataset.bank === bank));
+    }
+    for (const b of document.querySelectorAll<HTMLButtonElement>("#packs button")) {
+      b.setAttribute("aria-pressed", String(b.dataset.pack === pack));
+    }
+    for (const b of chips.querySelectorAll<HTMLButtonElement>("button")) {
+      $("b", b).textContent = String(items.filter(it => inBank(it) && (b.dataset.cat === "all" || it.cat === b.dataset.cat)).length);
+    }
+    setCat("all");
+  }
+  $("#banks b").textContent = String(items.filter(it => it.pack).length);
+  for (const b of document.querySelectorAll<HTMLButtonElement>("[data-bank], #packs button")) {
+    if (b.dataset.pack) $("b", b).textContent = String(items.filter(it => it.pack && (b.dataset.pack === "all" || it.pack === b.dataset.pack)).length);
+    b.onclick = () => {
+      chooseBank(b.dataset.bank || "tower", b.dataset.pack);
+      const first = grid.querySelector<HTMLElement>(".tile:not([hidden])");
+      if (first && grid.querySelector(".tile[aria-current][hidden]")) select(byName.get(first.dataset.name!)!);
+    };
+  }
   buildGrid();
+  chooseBank(bank);
   applyFilter();
 
   // favourites row
@@ -517,28 +590,28 @@ function init() {
   pads.addEventListener("click", (e) => {
     const p = (e.target as HTMLElement).closest<HTMLElement>(".pad");
     if (!p) return;
-    greeted = true;
+
     const it = byName.get(p.dataset.pad!)!;
     select(it);
     toggleItem(it);
   });
 
-  let hoverTimer = 0;
+
   grid.addEventListener("pointerover", (e) => {
     const t = (e.target as HTMLElement).closest<HTMLElement>(".tile");
-    if (!t || e.pointerType != "mouse" || !hoverPlay) return;
+    if (!t || e.pointerType != "mouse" || !hoverPlay || t.contains(e.relatedTarget as Node|null)) return;
     clearTimeout(hoverTimer);
     hoverTimer = window.setTimeout(() => {
       const it = byName.get(t.dataset.name!)!;
       select(it);
-      if (!it.loop) playItem(it, 0);
+      if (!it.loop) playItem(it, seed);
     }, 110);
   });
-  grid.addEventListener("pointerout", () => clearTimeout(hoverTimer));
+  grid.addEventListener("pointerout", e => {if(!(e.target as Element).closest(".tile")?.contains(e.relatedTarget as Node|null)) clearTimeout(hoverTimer)});
   grid.addEventListener("click", (e) => {
     const t = (e.target as HTMLElement).closest<HTMLElement>(".tile");
     if (!t) return;
-    greeted = true;
+
     const it = byName.get(t.dataset.name!)!;
     select(it);
     toggleItem(it);
@@ -572,7 +645,7 @@ function init() {
     next.focus();
     const it = byName.get(next.dataset.name!)!;
     select(it);
-    if (!it.loop) playItem(it, 0);
+    if (!it.loop) playItem(it, seed);
   });
 
   panel.addEventListener("click", (e) => {
@@ -585,7 +658,7 @@ function init() {
     } else if (b.dataset.tab) {
       tab = b.dataset.tab as typeof tab;
       renderPanel();
-    } else if (b.id == "p-play") toggleItem(current, seed);
+    } else if (b.id == "p-play") { if(sources.size) silence(); else playItem(current,seed); }
     else if (b.id == "p-roll") roll();
     else if (b.id == "p-reset") {
       knobs = { ...NEUTRAL };
@@ -593,51 +666,129 @@ function init() {
       playItem(current, seed);
     } else if (b.id == "p-copy") copy($("#p-code").textContent!, b);
     else if (b.id == "p-wav") download();
-    else if (b.id == "p-link") copy(shareUrl(), b, isNeutral(knobs) && !seed ? "link copied" : "link copied, it plays your tweak");
+    else if (b.id == "p-link") copy(shareUrl(), b, t("Copiado"));
     else if (b.id == "p-more") setSheet(!panel.classList.contains("open"));
   });
-  let knobTimer = 0;
-  panel.addEventListener("input", (e) => {
-    const inp = e.target as HTMLInputElement;
-    if (inp.type != "range") return;
-    knobs = { ...knobs, [inp.name]: Number(inp.value) };
+
+  const updateKnob = (inp: HTMLInputElement) => {
+    if (inp.value === "" || !Number.isFinite(Number(inp.value))) return renderPanel();
+    const key = (inp.dataset.knob || inp.name) as keyof Knobs;
+    let value = Math.max(Number(inp.min), Math.min(Number(inp.max), Number(inp.value)));
+    const step=Number(inp.step);
+    value=+(Math.round(value/step)*step).toFixed(2);
+    knobs = { ...knobs, [key]: value };
     renderPanel();
     clearTimeout(knobTimer);
     knobTimer = window.setTimeout(() => playItem(current, seed), 140);
+  };
+  panel.addEventListener("input", (e) => {
+    const inp = e.target as HTMLInputElement;
+    if (inp.id==="gain") { if(output) output.gain.setTargetAtTime(+inp.value/100,output.context.currentTime,0.01); }
+    else if (inp.type === "range") updateKnob(inp);
+  });
+  panel.addEventListener("change", (e) => {
+    const inp = e.target as HTMLInputElement;
+    if (inp.type === "number" && inp.dataset.knob) updateKnob(inp);
   });
   sheetGestures();
   setSheet(false);
   const hp = $<HTMLInputElement>("#hoverplay");
   hp.checked = hoverPlay;
   hp.addEventListener("change", () => (hoverPlay = hp.checked));
-  $("#install-copy").addEventListener("click", (e) => copy("npm i plinkfx", e.currentTarget as HTMLElement));
+  $("#open-tower").onclick = () => {
+    $<HTMLButtonElement>('[data-bank="tower"]').click();
+    $("#banks").scrollIntoView();
+  };
+  let reference: { item: Item; sound: Sound; take: number } | undefined;
+  $("#capture").onclick = () => {
+    reference = { item: current, sound: edited(), take: seed };
+    $("#reference").textContent = "A · " + current.name +  " / "+t("Toma")+" " + (seed+1);
+    $("#audition").removeAttribute("disabled");
+  };
+  function compare(item: Item, sound: Sound, take: number) {
+    clearTimeout(knobTimer);
+    silence();
+    playItem(item,take,sound);
+  }
+  $("#audition").onclick = () => reference && compare(reference.item, reference.sound, reference.take);
+  $("#live").onclick = () => compare(current,edited(),seed);
+
+  const list = $<HTMLSelectElement>("#presets");
+  const title = $<HTMLInputElement>("#preset-name");
+  const storageKey = "onemaker.sfx.v1";
+  const presets = new Map<string,string>();
+  try {
+    for (const [name, hash] of JSON.parse(localStorage.getItem(storageKey) || "[]")) {
+      if (typeof name === "string" && typeof hash === "string" && readHash(hash).it) presets.set(name, hash);
+    }
+  } catch { status("Local presets unavailable"); }
+  function refreshPresets() {
+    list.replaceChildren(...Array.from(presets.keys(), name => new Option(name,name)));
+    if (!presets.size) list.add(new Option(t("Sin presets"),""));
+    for (const el of [list,$("#load-preset"),$("#delete-preset")]) el.toggleAttribute("disabled",!presets.size);
+  }
+  function persist() {
+    refreshPresets();
+    try { localStorage.setItem(storageKey,JSON.stringify([...presets])); }
+    catch { status("Browser storage unavailable. Session only."); }
+  }
+  refreshPresets();
+  $("#save-preset").onclick = () => {
+    const base = title.value.trim() || current.name;
+    let name = base;
+    for (let i=2;presets.has(name);i++) name = base + " " + i;
+    presets.set(name,stateHash());
+    persist();
+    list.value = name;
+    title.value = "";
+  };
+  $("#delete-preset").onclick = () => { presets.delete(list.value); persist(); };
+  $("#load-preset").onclick = () => {
+    const h = readHash(presets.get(list.value));
+    if (!h.it) return;
+    chooseBank(h.it.pack ? "tower" : "original");
+    select(h.it,{scroll:true});
+    knobs = h.knobs;
+    seed = h.seed;
+    renderPanel();
+    compare(current,edited(),seed);
+  };
+  $("#multi").onclick = () => {
+    const sr = Number($<HTMLSelectElement>("#sample-rate").value);
+    const sound = edited();
+    const files: [string,Uint8Array][] = [];
+    for (let i=0;i<4;i++) files.push([current.name+"-"+(i+1)+".wav",wav(render(sound,{sampleRate:sr,seed:i}),sr)]);
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(zip(files));
+    link.download = current.name+"-"+sr+".zip";
+    link.click();
+    setTimeout(()=>URL.revokeObjectURL(link.href),5000);
+  };
+
   $("#any").addEventListener("click", () => {
     const visible = [...grid.querySelectorAll<HTMLElement>(".tile:not([hidden])")]
       .map((el) => byName.get(el.dataset.name!)!)
       .filter((it) => it && !it.loop);
-    const pool = visible.length ? visible : items.filter((s) => !s.loop);
+    const pool = visible.length ? visible : items.filter(it=>inBank(it)&&!it.loop&&!foldAll.hidden);
     const it = pool[Math.floor(Math.random() * pool.length)];
     if (!it) return;
-    greeted = true;
+
     select(it, { scroll: true });
     playItem(it, 0);
   });
   $(".brand").addEventListener("click", (e) => {
     e.preventDefault();
-    greeted = true;
+
     plink();
   });
-  addEventListener(
-    "pointerdown",
-    (e) => {
-      if (greeted || (e.target as HTMLElement).closest(".tile, .pad, .panel, input, a, #tour, .shared")) return;
-      greeted = true;
-      plink();
-    },
-    { passive: true },
-  );
+  document.addEventListener("pointerdown", e=>{
+    if(!(e.target as Element).closest("#tour")) cancelTour();
+    clearTimeout(hoverTimer);
+  });
+  window.addEventListener("pagehide",()=>{cancelTour();silence()});
   addEventListener("keydown", (e) => {
-    const typing = (e.target as HTMLElement).matches("input[type=search], textarea");
+    if(e.key==="Escape"){cancelTour();silence()}
+    const typing = (e.target as HTMLElement).matches("input, textarea, select");
     if (e.key == "/" && !typing) {
       e.preventDefault();
       search.focus();
@@ -655,13 +806,14 @@ function init() {
         playItem(current, seed);
       } else if (e.key == "c") copy($("#p-code").textContent!, $("#p-copy"));
       else if (e.key == "d") download();
-      else if (e.key == "p") toggleItem(current, seed);
+      else if (e.key == "p") $("#p-play").click();
     }
   });
   addEventListener("hashchange", () => {
     if (location.hash == stateHash()) return;
     const h = readHash();
     if (!h.it) return;
+    if (!inBank(h.it) || pack !== "all") chooseBank(h.it.pack ? "tower" : "original");
     if (h.it != current) select(h.it, { scroll: true });
     knobs = h.knobs;
     seed = h.seed;
@@ -691,7 +843,7 @@ const TOUR = ["coin", "jump", "land", "laser", "hit", "explosion", "powerup", "s
 let touring = 0;
 function tour(btn: HTMLElement) {
   clearTimeout(touring);
-  if (btn.getAttribute("aria-pressed") == "true") return btn.setAttribute("aria-pressed", "false");
+  if (btn.getAttribute("aria-pressed") == "true") {silence();return cancelTour()}
   btn.setAttribute("aria-pressed", "true");
   const step = (i: number) => {
     if (i >= TOUR.length || btn.getAttribute("aria-pressed") != "true") return btn.setAttribute("aria-pressed", "false");

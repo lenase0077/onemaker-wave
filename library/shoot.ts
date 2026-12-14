@@ -1,5 +1,131 @@
 import { def } from "./def.ts";
 
+export const extras = def("shoot", {
+  "sword-swing": ["Sword swing: a fast blade whoosh", { layers: [{ wave: "noise", bp: 900, bpTo: 4200, q: 1, a: 0.015, d: 0.2, shape: -3 }, { wave: "sine", freq: 850, to: 300, a: 0.01, d: 0.14, gain: 0.2 }] }],
+  "blade-parry": ["Sword parry: bright metallic impact", { verb: [0.25, 0.15], layers: [{ wave: "metal", freq: 1400, hp: 1000, a: 0.001, d: 0.3, shape: -4 }, { wave: "noise", bp: 3500, a: 0.001, d: 0.025, gain: 0.5 }] }],
+  "sniper-shot": ["Sniper shot: sharp crack and deep tail", { verb: [0.4, 0.2], layers: [{ wave: "noise", hp: 1800, a: 0.001, d: 0.035, drive: 2 }, { wave: "brown", lp: 700, a: 0.001, d: 0.4, gain: 0.8 }, { wave: "sine", freq: 160, to: 45, a: 0.001, d: 0.18, gain: 0.6 }] }],
+  "pistol-compact": ["Compact pistol crack", { varyF: 1.5, varyG: 1, verb: [0.13, 0.15], layers: [
+    { wave: "noise", bp: 2300, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 1380, lpTo: 250, a: 0.002, d: 0.12, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 155, to: 62, a: 0.001, d: 0.12, shape: -4, gain: 0.55 }
+  ] }],
+  "pistol-heavy": ["Heavy handgun blast", { varyF: 1.5, varyG: 1, verb: [0.2, 0.15], layers: [
+    { wave: "noise", bp: 1400, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 840, lpTo: 250, a: 0.002, d: 0.23, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 115, to: 46, a: 0.001, d: 0.23, shape: -4, gain: 0.55 }
+  ] }],
+  "revolver-shot": ["Revolver report with metallic snap", { varyF: 1.5, varyG: 1, verb: [0.19, 0.15], layers: [
+    { wave: "noise", bp: 1900, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 1140, lpTo: 250, a: 0.002, d: 0.18, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 135, to: 54, a: 0.001, d: 0.18, shape: -4, gain: 0.55 }
+  ] }],
+  "rifle-shot": ["Rifle shot with a sharp crack", { varyF: 1.5, varyG: 1, verb: [0.2, 0.15], layers: [
+    { wave: "noise", bp: 3000, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 1800, lpTo: 250, a: 0.002, d: 0.22, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 130, to: 52, a: 0.001, d: 0.22, shape: -4, gain: 0.55 }
+  ] }],
+  "rifle-distant": ["Distant rifle report", { varyF: 1.5, varyG: 1, verb: [0.3, 0.15], layers: [
+    { wave: "noise", bp: 700, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 420, lpTo: 250, a: 0.002, d: 0.4, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 95, to: 38, a: 0.001, d: 0.25, shape: -4, gain: 0.55 }
+  ] }],
+  "smg-shot": ["Short submachine gun shot", { varyF: 1.5, varyG: 1, verb: [0.1, 0.15], layers: [
+    { wave: "noise", bp: 2500, q: 0.8, a: 0.001, d: 0.09, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 1500, lpTo: 250, a: 0.002, d: 0.09, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 180, to: 72, a: 0.001, d: 0.09, shape: -4, gain: 0.55 }
+  ] }],
+  "shotgun-short": ["Short close shotgun blast", { varyF: 1.5, varyG: 1, verb: [0.19, 0.15], layers: [
+    { wave: "noise", bp: 1250, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 750, lpTo: 250, a: 0.002, d: 0.24, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 95, to: 38, a: 0.001, d: 0.24, shape: -4, gain: 0.55 }
+  ] }],
+  "shotgun-distant": ["Distant shotgun boom", { varyF: 1.5, varyG: 1, verb: [0.3, 0.15], layers: [
+    { wave: "noise", bp: 550, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 330, lpTo: 250, a: 0.002, d: 0.42, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 75, to: 30, a: 0.001, d: 0.25, shape: -4, gain: 0.55 }
+  ] }],
+  "suppressed-pistol": ["Suppressed pistol pop", { varyF: 1.5, varyG: 1, verb: [0.06, 0.15], layers: [
+    { wave: "noise", bp: 1100, q: 0.8, a: 0.001, d: 0.09, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 660, lpTo: 250, a: 0.002, d: 0.09, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 240, to: 96, a: 0.001, d: 0.09, shape: -4, gain: 0.55 }
+  ] }],
+  "suppressed-rifle": ["Suppressed rifle snap", { varyF: 1.5, varyG: 1, verb: [0.08, 0.15], layers: [
+    { wave: "noise", bp: 1700, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 1020, lpTo: 250, a: 0.002, d: 0.12, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 175, to: 70, a: 0.001, d: 0.12, shape: -4, gain: 0.55 }
+  ] }],
+  "anti-materiel-shot": ["Heavy anti-materiel rifle report", { varyF: 1.5, varyG: 1, verb: [0.35, 0.15], layers: [
+    { wave: "noise", bp: 2100, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 1260, lpTo: 250, a: 0.002, d: 0.5, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 75, to: 30, a: 0.001, d: 0.25, shape: -4, gain: 0.55 }
+  ] }],
+  "turret-shot": ["Mechanical turret shot", { varyF: 1.5, varyG: 1, verb: [0.12, 0.15], layers: [
+    { wave: "noise", bp: 2100, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 1260, lpTo: 250, a: 0.002, d: 0.16, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 160, to: 64, a: 0.001, d: 0.16, shape: -4, gain: 0.55 }
+  ] }],
+  "musket-shot": ["Black powder musket blast", { varyF: 1.5, varyG: 1, verb: [0.3, 0.15], layers: [
+    { wave: "noise", bp: 1100, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 660, lpTo: 250, a: 0.002, d: 0.4, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 100, to: 40, a: 0.001, d: 0.25, shape: -4, gain: 0.55 }
+  ] }],
+  "energy-pistol": ["Energy pistol pulse", { varyF: 1.5, varyG: 1, verb: [0.08, 0.15], layers: [
+    { wave: "noise", bp: 4000, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 2400, lpTo: 250, a: 0.002, d: 0.14, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 400, to: 160, a: 0.001, d: 0.14, shape: -4, gain: 0.55 }
+  ] }],
+  "plasma-rifle-shot": ["Plasma rifle pulse", { varyF: 1.5, varyG: 1, verb: [0.15, 0.15], layers: [
+    { wave: "noise", bp: 2600, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 1560, lpTo: 250, a: 0.002, d: 0.22, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 200, to: 80, a: 0.001, d: 0.22, shape: -4, gain: 0.55 }
+  ] }],
+  "shotgun-double": ["Double-barrel shotgun blast", { varyF: 1.5, varyG: 1, verb: [0.25, 0.15], layers: [
+    { wave: "noise", bp: 1600, q: 0.8, a: 0.001, d: 0.1, shape: -5, drive: 1.5 },
+    { wave: "brown", lp: 960, lpTo: 250, a: 0.002, d: 0.35, shape: -4, gain: 0.7 },
+    { wave: "sine", freq: 90, to: 36, a: 0.001, d: 0.25, shape: -4, gain: 0.55 }
+  ] }],
+  "magazine-drop": ["Magazine dropped on floor", { varyF: 1, layers: [
+    { wave: "metal", freq: 750, bp: 1500, q: 1.5, a: 0.001, d: 0.08, shape: -4 },
+    { wave: "noise", bp: 750, at: 0, a: 0.001, d: 0.05, gain: 0.4 },
+    { wave: "metal", freq: 563, at: 0, a: 0.001, d: 0.07, gain: 0.5 }
+  ] }],
+  "magazine-insert": ["Magazine inserted into weapon", { varyF: 1, layers: [
+    { wave: "metal", freq: 1050, bp: 2100, q: 1.5, a: 0.001, d: 0.08, shape: -4 },
+    { wave: "noise", bp: 1050, at: 0.12, a: 0.001, d: 0.05, gain: 0.4 },
+    { wave: "metal", freq: 788, at: 0.12, a: 0.001, d: 0.07, gain: 0.5 }
+  ] }],
+  "bolt-action": ["Bolt action cycled", { varyF: 1, layers: [
+    { wave: "metal", freq: 1300, bp: 2600, q: 1.5, a: 0.001, d: 0.08, shape: -4 },
+    { wave: "noise", bp: 1300, at: 0.18, a: 0.001, d: 0.05, gain: 0.4 },
+    { wave: "metal", freq: 975, at: 0.18, a: 0.001, d: 0.07, gain: 0.5 }
+  ] }],
+  "pump-action": ["Shotgun pump action", { varyF: 1, layers: [
+    { wave: "metal", freq: 850, bp: 1700, q: 1.5, a: 0.001, d: 0.08, shape: -4 },
+    { wave: "noise", bp: 850, at: 0.22, a: 0.001, d: 0.05, gain: 0.4 },
+    { wave: "metal", freq: 638, at: 0.22, a: 0.001, d: 0.07, gain: 0.5 }
+  ] }],
+  "weapon-equip": ["Weapon equipped and readied", { varyF: 1, layers: [
+    { wave: "metal", freq: 1200, bp: 2400, q: 1.5, a: 0.001, d: 0.08, shape: -4 },
+    { wave: "noise", bp: 1200, at: 0.1, a: 0.001, d: 0.05, gain: 0.4 },
+    { wave: "metal", freq: 900, at: 0.1, a: 0.001, d: 0.07, gain: 0.5 }
+  ] }],
+  "grenade-pin": ["Grenade pin pulled", { varyF: 1, layers: [
+    { wave: "metal", freq: 1800, bp: 3600, q: 1.5, a: 0.001, d: 0.08, shape: -4 },
+    { wave: "noise", bp: 1800, at: 0.14, a: 0.001, d: 0.05, gain: 0.4 },
+    { wave: "metal", freq: 1350, at: 0.14, a: 0.001, d: 0.07, gain: 0.5 }
+  ] }],
+  "bullet-impact-metal": ["Bullet impact on metal", { varyF: 1, layers: [
+    { wave: "metal", freq: 2800, bp: 5600, q: 1.5, a: 0.001, d: 0.08, shape: -4 },
+    { wave: "noise", bp: 2800, at: 0.04, a: 0.001, d: 0.05, gain: 0.4 },
+    { wave: "metal", freq: 2100, at: 0.04, a: 0.001, d: 0.07, gain: 0.5 }
+  ] }],
+  "bullet-impact-stone": ["Bullet impact on stone", { varyF: 1, layers: [
+    { wave: "metal", freq: 1500, bp: 3000, q: 1.5, a: 0.001, d: 0.08, shape: -4 },
+    { wave: "noise", bp: 1500, at: 0.035, a: 0.001, d: 0.05, gain: 0.4 },
+    { wave: "metal", freq: 1125, at: 0.035, a: 0.001, d: 0.07, gain: 0.5 }
+  ] }],
+}, "extras");
+
 export default def("shoot", {
   laser: ["Classic laser: fast square sweep down", {
     vary: 0.8, varyF: 2, varyG: 1.5,

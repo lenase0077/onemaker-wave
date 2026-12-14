@@ -1,0 +1,156 @@
+Idioma|Language|语言|भाषा|اللغة|Langue|ভাষা|Idioma
+Automático|Automatic|自动|स्वचालित|تلقائي|Automatique|স্বয়ংক্রিয়|Automático
+Galería|Gallery|音效库|गैलरी|المعرض|Galerie|গ্যালারি|Galeria
+Demo|Demo|演示|डेमो|تجربة|Démo|ডেমো|Demo
+Escuchar demo|Play demo|播放演示|डेमो सुनें|شغّل العرض|Écouter la démo|ডেমো শুনুন|Ouvir demo
+Explorar Tower PSX|Explore Tower PSX|浏览 Tower PSX|Tower PSX देखें|استكشف Tower PSX|Explorer Tower PSX|Tower PSX দেখুন|Explorar Tower PSX
+ACCESOS RÁPIDOS|QUICK PADS|快捷音效|त्वरित ध्वनियाँ|أصوات سريعة|RACCOURCIS|দ্রুত অ্যাক্সেস|ATALHOS
+sonidos en|sounds in|个音效，共|ध्वनियाँ ·|صوتًا في|sons dans|সাউন্ড ·|sons em
+categorías · CC0|categories · CC0|个类别 · CC0|श्रेणियाँ · CC0|فئة · CC0|catégories · CC0|বিভাগ · CC0|categorias · CC0
+sonidos|sounds|个音效|ध्वनियाँ|أصوات|sons|সাউন্ড|sons
+sonido|sound|个音效|ध्वनि|صوت|son|সাউন্ড|som
+Todos|All|全部|सभी|الكل|Tous|সব|Todos
+Originales|Originals|原版|मूल|الأصلية|Originaux|মূল|Originais
+Buscar un sonido…|Search sounds…|搜索音效…|ध्वनि खोजें…|ابحث عن صوت…|Rechercher un son…|সাউন্ড খুঁজুন…|Buscar sons…
+Al azar|Random|随机|यादृच्छिक|عشوائي|Au hasard|এলোমেলো|Aleatório
+Escuchar al pasar|Play on hover|悬停播放|होवर पर सुनें|تشغيل عند التمرير|Jouer au survol|হোভার করলে শুনুন|Ouvir ao passar
+Todas las categorías|All categories|所有类别|सभी श्रेणियाँ|كل الفئات|Toutes les catégories|সব বিভাগ|Todas as categorias
+Arsenal|Arsenal|武器库|शस्त्रागार|الترسانة|Arsenal|অস্ত্রাগার|Arsenal
+Enemigos y jefes|Enemies & bosses|敌人与首领|दुश्मन और बॉस|الأعداء والزعماء|Ennemis et boss|শত্রু ও বস|Inimigos e chefes
+Extras|Extras|其他|अतिरिक्त|إضافات|Extras|অতিরিক্ত|Extras
+Interfaz|Interface|界面|इंटरफ़ेस|الواجهة|Interface|ইন্টারফেস|Interface
+Objetos|Pickups|拾取|वस्तुएँ|العناصر|Objets|আইটেম|Itens
+Saltos|Jumps|跳跃|कूद|قفزات|Sauts|লাফ|Saltos
+Golpes|Hits|打击|प्रहार|ضربات|Impacts|আঘাত|Impactos
+Explosiones|Explosions|爆炸|विस्फोट|انفجارات|Explosions|বিস্ফোরণ|Explosões
+Mejoras|Power-ups|强化|पावर-अप|تعزيزات|Bonus|পাওয়ার-আপ|Melhorias
+Disparos|Shots|射击|फ़ायर|إطلاق نار|Tirs|গুলি|Disparos
+Pasos|Footsteps|脚步|कदम|خطوات|Pas|পদধ্বনি|Passos
+Magia|Magic|魔法|जादू|سحر|Magie|জাদু|Magia
+Alertas|Alerts|警报|अलर्ट|تنبيهات|Alertes|সতর্কতা|Alertas
+Melodías|Jingles|短旋律|धुनें|نغمات|Mélodies|সুর|Melodias
+Mecanismos|Mechanisms|机械|यंत्र|آليات|Mécanismes|যন্ত্র|Mecanismos
+Ambiente|Ambience|环境|परिवेश|أجواء|Ambiance|পরিবেশ|Ambiente
+Criaturas|Creatures|生物|जीव|مخلوقات|Créatures|প্রাণী|Criaturas
+Naturaleza|Nature|自然|प्रकृति|طبيعة|Nature|প্রকৃতি|Natureza
+Cartas|Cards|卡牌|कार्ड|بطاقات|Cartes|কার্ড|Cartas
+Vehículos|Vehicles|车辆|वाहन|مركبات|Véhicules|যানবাহন|Veículos
+Terror|Horror|恐怖|डर|رعب|Horreur|ভৌতিক|Terror
+Granja|Farm|农场|खेत|مزرعة|Ferme|খামার|Fazenda
+Ciencia ficción|Sci-fi|科幻|विज्ञान कथा|خيال علمي|Science-fiction|কল্পবিজ্ঞান|Ficção científica
+Puzles|Puzzles|解谜|पहेलियाँ|ألغاز|Énigmes|ধাঁধা|Quebra-cabeças
+Deportes|Sports|体育|खेल|رياضة|Sport|খেলাধুলা|Esportes
+Editar|Edit|编辑|संपादन|تحرير|Modifier|সম্পাদনা|Editar
+Volumen|Volume|音量|आवाज़|الصوت|Volume|ভলিউম|Volume
+Enlace|Link|链接|लिंक|رابط|Lien|লিঙ্ক|Link
+Otra|Roll|随机|अन्य|أخرى|Autre|অন্য|Outra
+Toma|Take|版本|टेक|نسخة|Prise|টেক|Tomada
+Duración|Length|时长|अवधि|المدة|Durée|সময়|Duração
+Tono|Tone|音色|स्वर|النبرة|Tonalité|টোন|Timbre
+Restablecer|Reset|重置|रीसेट|إعادة ضبط|Réinitialiser|রিসেট|Redefinir
+Comparar, guardar y exportar tomas|Compare, save and export takes|比较、保存和导出|तुलना, सहेजें और निर्यात करें|مقارنة وحفظ وتصدير النسخ|Comparer, enregistrer et exporter|তুলনা, সংরক্ষণ ও রপ্তানি|Comparar, salvar e exportar
+Fijar A|Set A|设为 A|A सेट करें|تثبيت A|Fixer A|A সেট করুন|Fixar A
+Oír A|Play A|播放 A|A सुनें|تشغيل A|Écouter A|A শুনুন|Ouvir A
+Oír B|Play B|播放 B|B सुनें|تشغيل B|Écouter B|B শুনুন|Ouvir B
+A conserva la referencia. B reproduce tus cambios.|A holds the reference. B plays your edits.|A 保留参考，B 播放编辑结果。|A मूल रखता है। B बदलाव सुनाता है।|يحفظ A المرجع ويشغّل B تعديلاتك.|A garde la référence. B joue vos modifications.|A মূলটি রাখে। B পরিবর্তন শোনায়।|A mantém a referência. B toca suas edições.
+Nombre del preset|Preset name|预设名称|प्रीसेट नाम|اسم الإعداد|Nom du préréglage|প্রিসেটের নাম|Nome do preset
+Guardar|Save|保存|सहेजें|حفظ|Enregistrer|সংরক্ষণ|Salvar
+Abrir|Open|打开|खोलें|فتح|Ouvrir|খুলুন|Abrir
+Borrar|Delete|删除|हटाएँ|حذف|Supprimer|মুছুন|Excluir
+Sin presets|No presets|暂无预设|कोई प्रीसेट नहीं|لا إعدادات|Aucun préréglage|প্রিসেট নেই|Sem presets
+4 tomas|4 takes|4 个版本|4 टेक|٤ نسخ|4 prises|৪ টেক|4 tomadas
+Nombre|Name|名称|नाम|الاسم|Nom|নাম|Nome
+Parámetros|Parameters|参数|पैरामीटर|المعلمات|Paramètres|প্যারামিটার|Parâmetros
+Editado|Edited|已编辑|संपादित|معدّل|Modifié|সম্পাদিত|Editado
+Copiar código|Copy code|复制代码|कोड कॉपी करें|نسخ الكود|Copier le code|কোড কপি|Copiar código
+Copiado|Copied|已复制|कॉपी हुआ|تم النسخ|Copié|কপি হয়েছে|Copiado
+Reproducir|Play|播放|चलाएँ|تشغيل|Lire|চালান|Reproduzir
+Detener|Stop|停止|रोकें|إيقاف|Arrêter|থামান|Parar
+Escuchar|Listen|试听|सुनें|استمع|Écouter|শুনুন|Ouvir
+Versión personalizada de|Custom version of|自定义版本|कस्टम संस्करण|نسخة مخصصة من|Version personnalisée de|কাস্টম সংস্করণ|Versão personalizada de
+Sin resultados para|No results for|没有找到|कोई परिणाम नहीं|لا نتائج لـ|Aucun résultat pour|ফলাফল নেই|Sem resultados para
+Probá|Try|试试|आज़माएँ|جرّب|Essayez|চেষ্টা করুন|Experimente
+o|or|或|या|أو|ou|অথবা|ou
+limpiá la búsqueda|clear search|清空搜索|खोज साफ़ करें|امسح البحث|effacer la recherche|অনুসন্ধান মুছুন|limpar busca
+Nuevo|New|新建|नया|جديد|Nouveau|নতুন|Novo
+Proyecto|Project|项目|प्रोजेक्ट|مشروع|Projet|প্রকল্প|Projeto
+Exportar|Export|导出|निर्यात|تصدير|Exporter|রপ্তানি|Exportar
+Biblioteca|Library|素材库|लाइब्रेरी|المكتبة|Bibliothèque|লাইব্রেরি|Biblioteca
+Favoritos|Favorites|收藏|पसंदीदा|المفضلة|Favoris|পছন্দ|Favoritos
+Arrastrá o usá + para añadir|Drag or use + to add|拖动或按 + 添加|खींचें या + दबाएँ|اسحب أو اضغط + للإضافة|Glissez ou utilisez + pour ajouter|টানুন বা + চাপুন|Arraste ou use + para adicionar
+Añadir|Add|添加|जोड़ें|إضافة|Ajouter|যোগ করুন|Adicionar
+Repetir|Loop|循环|दोहराएँ|تكرار|Boucle|লুপ|Repetir
+Deshacer|Undo|撤销|पूर्ववत|تراجع|Annuler|পূর্বাবস্থা|Desfazer
+Rehacer|Redo|重做|फिर करें|إعادة|Rétablir|আবার করুন|Refazer
+Espectro|Spectrum|频谱|स्पेक्ट्रम|الطيف|Spectre|বর্ণালী|Espectro
+Onda|Waveform|波形|तरंग|الموجة|Onde|তরঙ্গ|Onda
+Normalizar|Normalize|归一化|नॉर्मलाइज़|تطبيع|Normaliser|নরমালাইজ|Normalizar
+Secuencia|Timeline|时间线|टाइमलाइन|الخط الزمني|Séquence|টাইমলাইন|Sequência
+B actual|Current B|当前 B|वर्तमान B|B الحالي|B actuel|বর্তমান B|B atual
+Inspector|Inspector|检查器|निरीक्षक|الخصائص|Inspecteur|পরিদর্শক|Inspetor
+Guardado local|Saved locally|本地已保存|स्थानीय सहेजा|محفوظ محليًا|Enregistré ici|স্থানীয়ভাবে সংরক্ষিত|Salvo localmente
+CAPA|LAYER|图层|परत|طبقة|PISTE|স্তর|CAMADA
+Duplicar|Duplicate|复制|प्रतिलिपि|تكرار|Dupliquer|নকল|Duplicar
+Quitar|Remove|移除|हटाएँ|إزالة|Retirer|সরান|Remover
+Invertir|Reverse|反向|उलटें|عكس|Inverser|উল্টান|Inverter
+Mezcla|Mix|混音|मिक्स|المزيج|Mixage|মিক্স|Mixagem
+Envolvente|Envelope|包络|एनवेलप|الغلاف|Enveloppe|এনভেলপ|Envelope
+Efectos|Effects|效果|प्रभाव|المؤثرات|Effets|ইফেক্ট|Efeitos
+Inicio|Start|开始|आरंभ|البداية|Début|শুরু|Início
+Nivel|Level|电平|स्तर|المستوى|Niveau|মাত্রা|Nível
+Graves|Bass|低音|बास|الجهير|Graves|বেস|Graves
+Agudos|Treble|高音|ट्रेबल|الحدة|Aigus|ট্রেবল|Agudos
+Distorsión|Distortion|失真|विकृति|تشويه|Distorsion|বিকৃতি|Distorção
+Eco|Echo|回声|गूँज|صدى|Écho|প্রতিধ্বনি|Eco
+Restablecer capa|Reset layer|重置图层|परत रीसेट करें|إعادة ضبط الطبقة|Réinitialiser la piste|স্তর রিসেট|Redefinir camada
+Renombrar|Rename|重命名|नाम बदलें|تغيير الاسم|Renommer|নাম বদলান|Renomear
+Duplicar proyecto|Duplicate project|复制项目|प्रोजेक्ट कॉपी करें|نسخ المشروع|Dupliquer le projet|প্রকল্প নকল করুন|Duplicar projeto
+Guardar JSON|Save JSON|保存 JSON|JSON सहेजें|حفظ JSON|Enregistrer JSON|JSON সংরক্ষণ|Salvar JSON
+Importar JSON|Import JSON|导入 JSON|JSON आयात करें|استيراد JSON|Importer JSON|JSON আমদানি|Importar JSON
+Eliminar proyecto|Delete project|删除项目|प्रोजेक्ट हटाएँ|حذف المشروع|Supprimer le projet|প্রকল্প মুছুন|Excluir projeto
+Nombre del proyecto|Project name|项目名称|प्रोजेक्ट का नाम|اسم المشروع|Nom du projet|প্রকল্পের নাম|Nome do projeto
+Exportar mezcla|Export mix|导出混音|मिक्स निर्यात करें|تصدير المزيج|Exporter le mixage|মিক্স রপ্তানি|Exportar mixagem
+Mezcla WAV|WAV mix|WAV 混音|WAV मिक्स|مزيج WAV|Mixage WAV|WAV মিক্স|Mixagem WAV
+Cuatro tomas ZIP|Four takes ZIP|四个版本 ZIP|चार टेक ZIP|أربع نسخ ZIP|Quatre prises ZIP|চার টেক ZIP|Quatro tomadas ZIP
+Capas separadas ZIP|Separate layers ZIP|分轨 ZIP|अलग परतें ZIP|طبقات منفصلة ZIP|Pistes séparées ZIP|আলাদা স্তর ZIP|Camadas separadas ZIP
+Las capas incluyen el desplazamiento y nivel individual. Se ignoran M y S al exportarlas por separado.|Separate layers retain timing and level. Mute and solo are ignored.|分轨保留时间和音量，忽略静音与独奏。|परतों का समय और स्तर रहता है। म्यूट और सोलो लागू नहीं होते।|تحتفظ الطبقات بالتوقيت والمستوى مع تجاهل الكتم والعزل.|Les pistes gardent leur position et niveau, sans sourdine ni solo.|আলাদা স্তরে সময় ও মাত্রা থাকে। মিউট ও সোলো উপেক্ষিত।|As camadas mantêm tempo e nível, ignorando mudo e solo.
+Variaciones de|Variations of|变体|विविधताएँ|تنويعات|Variations de|ভিন্ন রূপ|Variações de
+Suave|Subtle|轻微|हल्का|خفيف|Léger|হালকা|Suave
+Media|Medium|中等|मध्यम|متوسط|Moyen|মাঝারি|Média
+Extrema|Extreme|极强|तीव्र|شديد|Extrême|তীব্র|Extrema
+Bloqueá los ajustes que querés conservar|Lock the settings you want to keep|锁定要保留的设置|रखने वाली सेटिंग लॉक करें|ثبّت الإعدادات التي تريد الاحتفاظ بها|Verrouillez les réglages à conserver|যে সেটিং রাখবেন তা লক করুন|Trave os ajustes que deseja manter
+Generar 8 variaciones|Generate 8 variations|生成 8 个变体|8 रूप बनाएँ|إنشاء ٨ تنويعات|Générer 8 variations|৮টি রূপ তৈরি করুন|Gerar 8 variações
+Usar|Use|使用|उपयोग|استخدم|Utiliser|ব্যবহার|Usar
+Sin resultados|No results|无结果|कोई परिणाम नहीं|لا نتائج|Aucun résultat|ফলাফল নেই|Sem resultados
+Añadir preset de la galería|Add gallery preset|添加音效库预设|गैलरी प्रीसेट जोड़ें|إضافة إعداد من المعرض|Ajouter un préréglage de la galerie|গ্যালারি প্রিসেট যোগ করুন|Adicionar preset da galeria
+Seleccioná una capa para editarla.|Select a layer to edit.|选择要编辑的图层。|संपादन के लिए परत चुनें।|اختر طبقة لتحريرها.|Sélectionnez une piste à modifier.|সম্পাদনার জন্য স্তর বাছুন।|Selecione uma camada para editar.
+Añadí sonidos con + o arrastralos acá.|Use + or drag sounds here.|按 + 或拖动音效到此处。|+ दबाएँ या ध्वनि यहाँ खींचें।|اضغط + أو اسحب الأصوات هنا.|Utilisez + ou déposez les sons ici.|+ চাপুন বা সাউন্ড এখানে টানুন।|Use + ou arraste sons aqui.
+Referencia A guardada|Reference A saved|参考 A 已保存|A सहेजा गया|تم حفظ المرجع A|Référence A enregistrée|A সংরক্ষিত|Referência A salva
+Saltar|Jump|跳跃|कूदें|اقفز|Sauter|লাফান|Pular
+Silenciar|Mute|静音|म्यूट|كتم|Couper le son|মিউট|Silenciar
+Espacio o toque para jugar|Space or tap to play|按空格或点按开始|स्पेस दबाएँ या टैप करें|اضغط المسافة أو المس الشاشة|Espace ou toucher pour jouer|স্পেস চাপুন বা ট্যাপ করুন|Espaço ou toque para jogar
+Fin del juego|Game over|游戏结束|खेल समाप्त|انتهت اللعبة|Partie terminée|খেলা শেষ|Fim de jogo
+monedas|coins|金币|सिक्के|عملات|pièces|কয়েন|moedas
+Récord|Best|最高分|रिकॉर्ड|أفضل نتيجة|Record|রেকর্ড|Recorde
+Sonido activado|Sound on|声音开启|ध्वनि चालू|الصوت مفعّل|Son activé|সাউন্ড চালু|Som ligado
+30 segundos. Saltá y recogé monedas.|30 seconds. Jump and collect coins.|30 秒。跳跃并收集金币。|30 सेकंड। कूदें और सिक्के लें।|٣٠ ثانية. اقفز واجمع العملات.|30 secondes. Sautez et ramassez les pièces.|৩০ সেকেন্ড। লাফিয়ে কয়েন নিন।|30 segundos. Pule e pegue moedas.
+Máximo 16 capas por proyecto.|Up to 16 layers per project.|每个项目最多 16 个图层。|प्रति प्रोजेक्ट 16 परतें।|١٦ طبقة لكل مشروع كحد أقصى.|16 pistes maximum par projet.|প্রতি প্রকল্পে সর্বোচ্চ ১৬ স্তর।|Até 16 camadas por projeto.
+Archivo de proyecto inválido.|Invalid project file.|项目文件无效。|अमान्य प्रोजेक्ट फ़ाइल।|ملف المشروع غير صالح.|Fichier de projet invalide.|অবৈধ প্রকল্প ফাইল।|Arquivo de projeto inválido.
+No se pudo restaurar|Restore failed|恢复失败|बहाल नहीं हुआ|تعذرت الاستعادة|Échec de restauration|পুনরুদ্ধার ব্যর্থ|Falha ao restaurar
+Sin guardar · exportá JSON|Not saved · export JSON|未保存 · 导出 JSON|सहेजा नहीं · JSON निर्यात करें|غير محفوظ · صدّر JSON|Non enregistré · exportez en JSON|সংরক্ষিত নয় · JSON রপ্তানি করুন|Não salvo · exporte JSON
+Sonido no disponible|Sound unavailable|音效不可用|ध्वनि उपलब्ध नहीं|الصوت غير متاح|Son indisponible|সাউন্ড নেই|Som indisponível
+PCM estéreo · 16 bits|Stereo PCM · 16 bit|立体声 PCM · 16 位|स्टीरियो PCM · 16 बिट|PCM ستيريو · ١٦ بت|PCM stéréo · 16 bits|স্টেরিও PCM · ১৬ বিট|PCM estéreo · 16 bits
+Volumen maestro|Master volume|主音量|मुख्य आवाज़|الصوت الرئيسي|Volume général|মূল ভলিউম|Volume geral
+Reproducir o pausar (espacio)|Play or pause (space)|播放或暂停（空格）|चलाएँ या रोकें (स्पेस)|تشغيل أو إيقاف مؤقت (مسافة)|Lecture ou pause (espace)|চালান বা থামান (স্পেস)|Tocar ou pausar (espaço)
+Categoría|Category|类别|श्रेणी|الفئة|Catégorie|বিভাগ|Categoria
+Ir a los sonidos|Skip to sounds|跳到音效|ध्वनियों पर जाएँ|انتقل إلى الأصوات|Aller aux sons|সাউন্ডে যান|Ir aos sons
+Perfil|Profile|配置|प्रोफ़ाइल|ملف الصوت|Profil|প্রোফাইল|Perfil
+Attack|Attack|起音|अटैक|الهجوم|Attaque|অ্যাটাক|Ataque
+Decay|Decay|衰减|क्षय|الاضمحلال|Déclin|ক্ষয়|Decaimento
+Release|Release|释放|रिलीज़|التحرير|Relâchement|রিলিজ|Liberação
+Delay|Delay|延迟|विलंब|التأخير|Délai|বিলম্ব|Atraso
+Pitch|Pitch|音高|पिच|طبقة الصوت|Hauteur|পিচ|Altura
+Pan|Pan|声像|पैन|التوازن|Panoramique|প্যান|Panorama
+Reverb|Reverb|混响|रीवर्ब|الصدى|Réverb|রিভার্ব|Reverb
+Plegar todo|Collapse all|全部折叠|सब समेटें|طي الكل|Tout replier|সব গুটান|Recolher tudo
+Desplegar todo|Expand all|全部展开|सब फैलाएँ|توسيع الكل|Tout déplier|সব খুলুন|Expandir tudo

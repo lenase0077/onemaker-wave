@@ -1,15 +1,25 @@
+# OneMaker Wave
+
+[Sound gallery](https://wave.onemakerlab.com/) · [Wave Studio](https://wave.onemakerlab.com/studio) · [Leandro Serrano](https://github.com/lenase0077)
+
+A browser-based game audio toolkit derived from [PlinkFX](https://github.com/maximilianfeix/plinkfx). The gallery includes 84 new sounds, collapsible categories and eight interface languages. Wave Studio adds a 16-layer timeline, local projects, Sound DNA variations and stereo exports. Code is MIT and sound definitions are CC0. Original credits and licenses are preserved.
+
+With Node 24, run `npm ci` and `npm run gallery:dev`. Build with `npm run gallery:build`. Deploy the generated site with `npx wrangler deploy`. The upstream npm package does not include this fork's extra sounds.
+
+## Upstream documentation
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/maximilianfeix/plinkfx@main/brand/banners/readme-dark.svg">
   <img alt="plinkfx: game sound effects as code" src="https://cdn.jsdelivr.net/gh/maximilianfeix/plinkfx@main/brand/banners/readme-light.svg" width="100%">
 </picture>
 
-**<!-- count -->303<!-- /count --> game sound effects, written as code.** Coins, jumps, hits, lasers, explosions,
+**<!-- count -->387<!-- /count --> game sound effects, written as code.** Coins, jumps, hits, lasers, explosions,
 UI clicks and the rest of what a game needs, each one a few readable numbers that a 3.1 kB player turns into sound.
 CC0, no audio files, no account.
 
 <a href="https://maximilianfeix.github.io/plinkfx/"><img src="https://cdn.jsdelivr.net/gh/maximilianfeix/plinkfx@main/docs/media/gallery.gif" alt="The plinkfx gallery: clicking tiles plays coin, jump, laser, explosion and more; each tile shows its waveform" width="100%"></a>
 
-**[▶ Hear all <!-- count -->303<!-- /count --> in your browser](https://maximilianfeix.github.io/plinkfx/)** (one click per sound, tweak any of them and share the link) · [play the 30-second demo game](https://maximilianfeix.github.io/plinkfx/game.html) · [watch the 30 s video with sound](https://github.com/maximilianfeix/plinkfx/blob/main/docs/media/hero-16x9.mp4)
+**[▶ Hear all <!-- count -->387<!-- /count --> in your browser](https://maximilianfeix.github.io/plinkfx/)** (one click per sound, tweak any of them and share the link) · [play the 30-second demo game](https://maximilianfeix.github.io/plinkfx/game.html) · [watch the 30 s video with sound](https://github.com/maximilianfeix/plinkfx/blob/main/docs/media/hero-16x9.mp4)
 
 ```bash
 npm i plinkfx
@@ -151,14 +161,14 @@ const useSfx = (name) => useCallback((opts) => play(name, opts), [name]);
 | Hits | 21 | `hit` `hit-heavy` `punch` `whip` `hurt` `sword-hit` `block` `crit` |
 | Explosions | 10 | `explosion` `explosion-big` `explosion-retro` `firework` `implosion` |
 | Power-ups | 12 | `powerup` `level-up` `extra-life` `shield-on` `heal` `charge-up` |
-| Shots & lasers | 22 | `laser` `blaster` `zap` `gunshot` `cannon` `bow-twang` `reload` |
+| Shots & lasers | 73 | `laser` `blaster` `zap` `gunshot` `cannon` `bow-twang` `reload` |
 | Footsteps | 12 | `step-grass` `step-stone` `step-wood` `step-metal` `step-snow` `step-water` |
 | Magic | 13 | `sparkle` `spell-cast` `fireball` `ice` `teleport` `harp` `lightning` |
 | Alerts | 13 | `alarm` `warning` `low-health` `heartbeat` `countdown` `radar-ping` |
 | Jingles | 11 | `victory` `checkpoint` `level-complete` `game-over` `secret-found` `achievement` |
 | Doors & mechanics | 11 | `door-open` `door-heavy` `ladder` `lock-open` `chest-open` `lever` |
 | World | 20 | `whoosh` `swim` `splash` `glass-break` `fire-loop` (loop) `engine-idle` (loop) |
-| Creatures | 16 | `bat-flap` `owl-hoot` `wolf-howl` `snake-hiss` `ghost-moan` `voice-babble` |
+| Creatures | 49 | `bat-flap` `owl-hoot` `wolf-howl` `snake-hiss` `ghost-moan` `voice-babble` |
 | Nature | 13 | `thunder-far` `bird-chirp` `cricket-loop` (loop) `rain-loop` (loop) `wind-loop` (loop) |
 | Cards & casino | 9 | `card-flip` `card-shuffle` `chip-stack` `dice-roll` `jackpot` |
 | Vehicles | 14 | `engine-start` `gear-shift` `horn-truck` `tire-skid` `car-pass` `boost` |
@@ -195,7 +205,7 @@ Each sound in the gallery also has a "download .wav" button. Ready-made players 
 
 ### One audio sprite (Phaser, Howler)
 
-For the web, one file with every sound means one request instead of <!-- count -->303<!-- /count -->:
+For the web, one file with every sound means one request instead of <!-- count -->387<!-- /count -->:
 
 ```bash
 npx plinkfx export public/sfx --sprite --format both           # all sounds, 0.1 s of silence between them
@@ -323,7 +333,7 @@ sfxr (DrPetter, 2007) started this genre, and these are the tools most people re
 | What it is | named sound library as code | tiny synth + designer | sfxr port: generator + library | WAV/OGG asset packs |
 | Size (gzip) | 3.1 kB player, 26.0 kB with all sounds | ~1.3 kB | ~6.3 kB | no code, files |
 | Licence | CC0 sounds, MIT code | MIT | Unlicense | CC0 |
-| Named sounds | <!-- count -->303<!-- /count --> | 4 examples, random generators | random generators per category | many, generic file names |
+| Named sounds | <!-- count -->387<!-- /count --> | 4 examples, random generators | random generators per category | many, generic file names |
 | Matched loudness | yes, measured in tests | no | no | not stated |
 | Same input, same samples | yes, seeded and hash-tested | only with randomness set to 0 | per saved parameter set | fixed files |
 | Variations | 4 seeded takes per sound | edit or randomise | mutate | separate files |

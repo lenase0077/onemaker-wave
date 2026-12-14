@@ -9,7 +9,7 @@ import { chunk, FONT as F, SIGNATURE } from "../src/png.ts";
 const INK = "#16130F",
   PAPER = "#F2EDE3",
   MUTED = "#A39A8C", // muted text on the dark card
-  PLINK = "#FF5A26",
+  PLINK = "#BEFB67",
   LINE = "#3A342C";
 
 // Category colours, dark-theme values from gallery/style.css.
@@ -20,29 +20,6 @@ export const CAT_COLORS: Record<string, string> = {
 };
 
 // The brand wordmark glyphs and mark, ported from brand/make_brand.py.
-const WORD: Record<string, string[]> = {
-  p: ["....", "....", "XXX.", "X..X", "X..X", "X..X", "XXX.", "X...", "X..."],
-  l: ["XX", ".X", ".X", ".X", ".X", ".X", ".X", "..", ".."],
-  i: [".X", "..", "XX", ".X", ".X", ".X", ".X", "..", ".."],
-  n: ["....", "....", "XXX.", "X..X", "X..X", "X..X", "X..X", "....", "...."],
-  k: ["X...", "X...", "X..X", "X.X.", "XX..", "X.X.", "X..X", "....", "...."],
-  f: ["..X", ".X.", "XXX", ".X.", ".X.", ".X.", ".X.", "...", "..."],
-  x: ["...", "...", "X.X", "X.X", ".X.", "X.X", "X.X", "...", "..."],
-};
-function waveCells() {
-  const cols = 15,
-    mid = 5,
-    ys = Array.from({ length: cols }, (_, x) => Math.round(mid - 4.4 * Math.exp(-x / 7) * Math.sin((x * 2 * Math.PI) / 6))),
-    cells: [number, number][] = [];
-  ys.forEach((y, x) => {
-    cells.push([x, y]);
-    if (!x) return;
-    const [a, b] = [ys[x - 1], y].sort((p, q) => p - q);
-    for (let yy = a + 1; yy < b; yy++) cells.push([Math.abs(yy - y) < Math.abs(yy - ys[x - 1]) ? x : x - 1, yy]);
-  });
-  return { cells, drop: [cols + 1, mid] as const };
-}
-
 class Canvas {
   px: Uint8Array;
   colors: string[] = [];
@@ -108,22 +85,8 @@ export function ogCard(s: CardSound, catTitle: string): Buffer {
   // top row: category on the left, the plinkfx lockup on the right
   c.rect(X, 64, 24, 24, CAT_COLORS[s.cat] || PLINK);
   c.text(catTitle.toLowerCase(), X + 44, 64, 4, MUTED);
-  const { cells, drop } = waveCells(),
-    mpx = 5,
-    wpx = 6,
-    wordW = Object.values(WORD).reduce((n, g) => n + (g[0].length + 1) * wpx, 0) - wpx,
-    markW = (drop[0] + 2) * mpx,
-    lx = W - X - (markW + mpx * 4 + wordW),
-    ly = 56;
-  for (const [x, y] of cells) c.rect(lx + x * mpx, ly + y * mpx, mpx, mpx, PAPER);
-  c.rect(lx + drop[0] * mpx, ly + (drop[1] - 0.5) * mpx, 2 * mpx, 2 * mpx, PLINK);
-  let wx = lx + markW + mpx * 4;
-  const wy = ly + Math.round((11 * mpx) / 2 - 4.5 * wpx + mpx);
-  [..."plinkfx"].forEach((ch, i) => {
-    const g = WORD[ch];
-    g.forEach((row, r) => [...row].forEach((v, k) => v == "X" && c.rect(wx + k * wpx, wy + r * wpx, wpx, wpx, i >= 5 ? PLINK : PAPER)));
-    wx += (g[0].length + 1) * wpx;
-  });
+  c.text("onemaker lab", W-X-300,64,4,PAPER);
+  [10,26,36,24,12].forEach((h,i)=>c.rect(W-X-370+i*12,78-h/2,7,h,PLINK));
   // the name, as large as fits (17 characters at most in the catalogue today)
   const scale = Math.max(6, Math.min(16, Math.floor((W - 2 * X + 1) / (s.name.length * 6))));
   c.text(s.name, X, 150, scale, PAPER);
@@ -141,7 +104,7 @@ export function ogCard(s: CardSound, catTitle: string): Buffer {
   });
   // footer
   const fy = H - 64 - 7 * 4;
-  c.text("plinkfx · CC0", X, fy, 4, PAPER);
+  c.text("onemaker lab · CC0", X, fy, 4, PAPER);
   const right = "free game sound effect";
   c.text(right, W - X - (right.length * 6 - 1) * 4, fy, 4, MUTED);
   return c.png();

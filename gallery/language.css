@@ -1,0 +1,24 @@
+#language{min-width:0;width:9rem;max-width:38vw;align-self:center;cursor:pointer;padding:.45rem .25rem;color:#f3f4ee;background:#1c2026;border:1px solid #48515c;border-radius:5px;font:13px system-ui,sans-serif;direction:ltr}
+:lang(hi) body,:lang(bn) body,:lang(ar) body,:lang(zh) body{font-family:system-ui,sans-serif}
+html[dir=rtl] :is(.scope,#timeline,.transport,.wave-box,.pad,.tile,.track,.brand,.knob-number,#p-code,.preview,.p-title,.rack-row input){direction:ltr}
+html[dir=rtl] .knobs input[type=range]{direction:ltr}
+html[dir=rtl] .intro h1{letter-spacing:normal}
+html .inspector .param{grid-template-columns:minmax(76px,1fr) 1fr 59px}
+html .row,html .controls-end,html .rack-row{flex-wrap:wrap}
+html #edit .row select{max-width:100%}
+html .knobs label{grid-template-columns:minmax(4.3rem,auto) minmax(35px,1fr) 4.6rem}
+html .studio summary,html .monitor-line,html .rack-row button{overflow-wrap:anywhere}
+@media(max-width:1250px){
+ body:has(#projects) header{flex-wrap:wrap;height:auto;gap:6px;padding:9px}
+ body:has(#projects) #status{display:none}
+ body:has(#projects) main{height:calc(100dvh - 100px)}
+}
+@media(max-width:930px){
+ body:has(#projects) main{height:auto}
+ html #language{width:7.5rem}
+ .bar nav{gap:.45rem}
+ .top .bar{flex-wrap:wrap}
+ html #banks{flex-wrap:wrap}
+ html .hero h1{overflow-wrap:anywhere}
+}
+@media(max-width:520px){.bar nav a[href="game.html"]{display:none}.bar nav{width:100%;justify-content:space-between}html .monitor-line{flex-wrap:wrap}}

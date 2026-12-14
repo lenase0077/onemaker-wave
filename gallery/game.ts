@@ -1,3 +1,4 @@
+import {t as translate} from "./i18n.ts";
 /**
  * plink run: a 30-second auto-runner. Every sound is a plinkfx sound, and the
  * caption bar names each one as it plays, so the game also works muted (videos).
@@ -455,17 +456,17 @@ function draw() {
     }
     g.fillStyle = C.ink;
     g.font = "bold 28px ui-monospace, Menlo, monospace";
-    g.fillText(state == "title" ? "plink run" : won ? `${coins} coins!` : "game over", W / 2, 110);
+    g.fillText(state == "title" ? "plink run" : won ? `${coins} ${translate("monedas")}!` : translate("Fin del juego"), W / 2, 110);
     g.font = "15px ui-monospace, Menlo, monospace";
     g.fillStyle = C.dim;
-    g.fillText(state == "title" ? "30 seconds. jump the gaps, stomp the slimes, grab the coins." : `best: ${best} coins`, W / 2, 156);
+    g.fillText(state == "title" ? translate("30 segundos. Saltá y recogé monedas.") : `${translate("Récord")} · ${best} ${translate("monedas")}`, W / 2, 156);
     // blinking prompt; steady when motion is reduced
     if (still || Math.floor(t * 2) % 2 == 0) {
       g.fillStyle = C.plink;
-      g.fillText(state == "title" ? "press space or tap to start" : "space or tap to play again", W / 2, 200);
+      g.fillText(translate("Espacio o toque para jugar"), W / 2, 200);
     }
     g.fillStyle = C.dim;
-    g.fillText("sound on", W / 2, 240);
+    g.fillText(translate("Sonido activado"), W / 2, 240);
   } else if (state == "count") {
     g.fillStyle = C.ink;
     g.font = "bold 48px ui-monospace, Menlo, monospace";

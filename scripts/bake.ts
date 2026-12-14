@@ -94,6 +94,7 @@ for (const e of library) {
   if (m.duration > 4) problems.push(`${e.name}: long (${r2(m.duration)} s)`);
   catalog.push({
     name: e.name,
+    pack: e.pack,
     id: camel(e.name),
     cat: e.cat,
     desc: e.desc,

@@ -5,6 +5,7 @@ export interface Entry {
   /** kebab-case, unique, becomes the camelCase export (coin-double -> coinDouble) */
   name: string;
   cat: Category;
+  pack?: "arsenal" | "enemies" | "extras";
   /** One short line, shown in the gallery. */
   desc: string;
   sound: Sound;
@@ -38,5 +39,5 @@ export const CATEGORIES = {
 export type Category = keyof typeof CATEGORIES;
 
 /** Keeps category files terse: def("ui", { click: ["desc", sound] }) */
-export const def = (cat: Category, sounds: Record<string, [string, Sound]>): Entry[] =>
-  Object.entries(sounds).map(([name, [desc, sound]]) => ({ name, cat, desc, sound }));
+export const def = (cat: Category, sounds: Record<string, [string, Sound]>, pack?: Entry['pack']): Entry[] =>
+  Object.entries(sounds).map(([name, [desc, sound]]) => ({ name, cat, desc, sound, pack }));

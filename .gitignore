@@ -12,3 +12,5 @@ gallery/public/
 site/
 *.tgz
 .claude/
+.wrangler/
+.atl/

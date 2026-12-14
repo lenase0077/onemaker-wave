@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="favicon-32.png?v=oml" sizes="32x32"><link rel="icon" href="favicon.svg?v=oml" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#101215"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wave Studio — Editor de efectos de sonido para juegos</title>
+    <meta name="description" content="Mezclá hasta 16 capas de audio, generá variaciones y exportá efectos estéreo en WAV para tu juego desde el navegador.">
+    <link rel="canonical" href="%%SITE%%studio">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Wave Studio — Editor de efectos de sonido para juegos">
+    <meta property="og:description" content="Mezclá hasta 16 capas de audio, generá variaciones y exportá efectos estéreo en WAV para tu juego desde el navegador.">
+    <meta property="og:url" content="%%SITE%%studio">
+    <meta property="og:image" content="%%SITE%%wave-social.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Wave Studio","url":"%%SITE%%studio","description":"Mezclá hasta 16 capas de audio, generá variaciones y exportá efectos estéreo en WAV para tu juego desde el navegador.","applicationCategory":"MultimediaApplication","operatingSystem":"Web","inLanguage":["es","en","zh-Hans","hi","ar","fr","bn","pt"],"offers":{"@type":"Offer","price":0,"priceCurrency":"USD"},"author":{"@type":"Person","name":"Leandro Serrano","url":"https://github.com/lenase0077"}}</script>
+
+</head>
+<body>
+<header>
+<div class="brand"><svg width="39" height="35" viewBox="0 0 39 35" stroke="currentColor" stroke-width="4"><path d="M3 14v8M11 6v23M19 1v33M27 10v15M35 14v6"/></svg><div>WAVE <i>STUDIO</i><small>ONE<span>MAKER</span> LAB</small></div></div>
+<div class="row project"><select id="projects" aria-label="Proyecto"></select><button id="new">＋ Nuevo</button><button id="manage">Proyecto ▾</button></div>
+<span id="status" role="status">Local</span><a href="./">Galería ↗</a>
+<button class="primary" id="export">↓ Exportar</button>
+</header>
+<main>
+<aside class="library">
+<h2>Biblioteca <small id="count"></small></h2>
+<input type="search" id="search" placeholder="Buscar un sonido…" aria-label="Buscar un sonido…">
+<div class="row banks"><button data-bank="all">Todos</button><button data-bank="tower">Tower PSX</button><button data-bank="original">Original</button><button data-bank="stars" title="Favoritos">★</button></div>
+<select id="category" aria-label="Categoría"></select>
+<div class="hint">▶ <span>Escuchar</span> · <span>Arrastrá o usá + para añadir</span></div>
+<div id="sounds"></div>
+<footer><a href="https://github.com/lenase0077">GitHub ↗</a> · CC0 · <a href="https://github.com/maximilianfeix/plinkfx">PlinkFX ↗</a></footer>
+</aside>
+<section class="center">
+<div class="transport row">
+<button id="play" class="primary" title="Reproducir o pausar (espacio)">▶</button><button id="stop" title="Detener">■</button><button id="repeat" title="Repetir">↻</button>
+<strong id="clock">0.000</strong><small id="duration"></small>
+<div class="spacer"></div><button id="undo" title="Deshacer">↶</button><button id="redo" title="Rehacer">↷</button>
+</div>
+<div class="monitor">
+<div class="row"><b>MASTER</b><span id="peak"></span><div class="spacer"></div><button id="view">Espectro</button></div>
+<div class="scope"><canvas id="wave"></canvas><div id="cursor"></div></div>
+<div class="row"><meter id="meter" min="0" max="1"></meter><small>VOL</small><input id="volume" aria-label="Volumen maestro" type="range" min="0" max="100" value="85"><label><input id="normal" type="checkbox"> Normalizar</label></div>
+</div>
+<div class="row tools"><h2>Secuencia</h2><small id="layers"></small><div class="spacer"></div><label><input id="snap" type="checkbox" checked> 10 ms</label><button id="out">−</button><button id="in">＋</button></div>
+<div id="timeline"></div>
+<div class="row bottom"><button id="capture">Fijar A</button><button id="a" disabled>▶ A</button><button id="b">▶ B actual</button><span class="spacer"></span><button id="dna">✦ Sound DNA</button></div>
+</section>
+<aside class="inspector">
+<h2>Inspector <small id="number"></small></h2>
+<div id="edit"></div>
+</aside>
+</main>
+<dialog id="dialog"><div class="row"><h2 id="heading"></h2><div class="spacer"></div><button id="close">✕</button></div><div id="content"></div></dialog>
+<input type="file" id="file" accept=".json" hidden>
+<script type="module" src="./studio.ts"></script>
+</body></html>

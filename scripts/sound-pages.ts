@@ -7,7 +7,8 @@
  */
 import { ogCard } from "./og.ts";
 
-export const SITE = "https://maximilianfeix.github.io/plinkfx/";
+const base = process.env.SITE_URL || "https://wave.onemakerlab.com/";
+export const SITE = base ? new URL(base.endsWith("/") ? base : base+"/").href : "/";
 
 interface Catalog {
   categories: Record<string, { title: string }>;
@@ -23,7 +24,7 @@ const attr = (s: string) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").rep
 export function soundPage(s: Catalog["sounds"][number], catTitle: string) {
   const what = s.desc.replace(/\.$/, ""),
     url = `${SITE}s/${s.name}/`,
-    title = `${s.name} · free CC0 game sound effect · plinkfx`,
+    title = `${s.name} · free CC0 game sound effect · OneMaker Lab`,
     desc = `${what}. A free CC0 game sound effect (${catTitle.toLowerCase()}), made from code: play it, tweak it, copy one line or download the WAV.`;
   return `<!doctype html>
 <html lang="en">
@@ -33,9 +34,9 @@ export function soundPage(s: Catalog["sounds"][number], catTitle: string) {
 <title>${attr(title)}</title>
 <meta name="description" content="${attr(desc)}">
 <link rel="canonical" href="${url}">
-<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.svg?v=oml" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="plinkfx">
+<meta property="og:site_name" content="OneMaker Lab">
 <meta property="og:title" content="${attr(title)}">
 <meta property="og:description" content="${attr(desc)}">
 <meta property="og:url" content="${url}">
@@ -67,7 +68,8 @@ export function sharingFiles(catalog: Catalog, lastmod = new Date().toISOString(
     out.push({ fileName: `s/${s.name}/index.html`, source: soundPage(s, cat) });
     out.push({ fileName: `s/${s.name}/og.png`, source: ogCard(s, cat) });
   }
-  const urls = [SITE, `${SITE}game.html`, ...catalog.sounds.map((s) => `${SITE}s/${s.name}/`)];
+
+  const urls = [SITE, `${SITE}studio`, `${SITE}game`, ...catalog.sounds.map((s) => `${SITE}s/${s.name}/`)];
   out.push({
     fileName: "sitemap.xml",
     source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u}</loc><lastmod>${lastmod}</lastmod></url>`).join("\n")}\n</urlset>\n`,

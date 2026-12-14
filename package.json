@@ -1,7 +1,7 @@
 {
   "name": "plinkfx",
   "version": "0.3.0",
-  "description": "Game sound effects as code: 303 CC0 SFX (coin, jump, laser, UI clicks, cards, vehicles, sports, horror, loops) and a 3.1 kB Web Audio player. CLI for WAV/OGG, no audio files.",
+  "description": "Game sound effects as code: 387 CC0 SFX (coin, jump, laser, UI clicks, cards, vehicles, sports, horror, loops) and a 3.1 kB Web Audio player. CLI for WAV/OGG, no audio files.",
   "keywords": [
     "sound-effects",
     "sfx",
@@ -22,13 +22,13 @@
     "cc0",
     "typescript"
   ],
-  "homepage": "https://maximilianfeix.github.io/plinkfx/",
+  "homepage": "https://wave.onemakerlab.com/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/maximilianfeix/plinkfx.git"
+    "url": "git+https://github.com/lenase0077/onemaker-wave.git"
   },
   "bugs": {
-    "url": "https://github.com/maximilianfeix/plinkfx/issues"
+    "url": "https://github.com/lenase0077/onemaker-wave/issues"
   },
   "license": "(MIT AND CC0-1.0)",
   "author": {
@@ -99,10 +99,10 @@
       "gzip": true
     },
     {
-      "name": "everything: all sounds, play by name",
+      "name": "everything: 387 sounds, play by name",
       "path": "dist/index.js",
       "import": "*",
-      "limit": "26.5 kB",
+      "limit": "28.5 kB",
       "gzip": true
     }
   ],

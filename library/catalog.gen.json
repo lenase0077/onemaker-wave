@@ -8781,6 +8781,4086 @@
    ]
   },
   {
+   "name": "tactical-pistol-fire",
+   "pack": "arsenal",
+   "id": "tacticalPistolFire",
+   "cat": "shoot",
+   "desc": "Tactical Pistol / Tight amber snap",
+   "gain": 0.392,
+   "limited": true,
+   "m": {
+    "peak": -2.49,
+    "truePeak": -1.47,
+    "lufsMax": -20.39,
+    "duration": 0.12,
+    "centroid": 5370
+   },
+   "env": [
+    1,
+    0.97,
+    0.95,
+    0.97,
+    0.91,
+    0.94,
+    1,
+    0.87,
+    0.89,
+    0.75,
+    0.69,
+    0.67,
+    0.64,
+    0.59,
+    0.62,
+    0.56,
+    0.52,
+    0.42,
+    0.46,
+    0.43,
+    0.38,
+    0.38,
+    0.35,
+    0.31,
+    0.31,
+    0.27,
+    0.27,
+    0.24,
+    0.22,
+    0.21,
+    0.17,
+    0.18,
+    0.15,
+    0.16,
+    0.12,
+    0.13,
+    0.1,
+    0.1,
+    0.05,
+    0.05
+   ],
+   "takes": [
+    {
+     "lufsMax": -20.39,
+     "truePeak": -1.47,
+     "duration": 0.12
+    },
+    {
+     "lufsMax": -20.64,
+     "truePeak": -1.53,
+     "duration": 0.11
+    },
+    {
+     "lufsMax": -20.08,
+     "truePeak": -1.54,
+     "duration": 0.12
+    },
+    {
+     "lufsMax": -20.61,
+     "truePeak": -2.01,
+     "duration": 0.11
+    }
+   ]
+  },
+  {
+   "name": "tactical-pistol-equip",
+   "pack": "arsenal",
+   "id": "tacticalPistolEquip",
+   "cat": "shoot",
+   "desc": "Tactical Pistol / Slide and ready chirp",
+   "gain": 0.828,
+   "limited": false,
+   "m": {
+    "peak": -1.62,
+    "truePeak": -1.48,
+    "lufsMax": -15.97,
+    "duration": 0.2,
+    "centroid": 4798
+   },
+   "env": [
+    0.93,
+    0.78,
+    0.89,
+    0.77,
+    0.71,
+    0.7,
+    0.58,
+    0.58,
+    0.52,
+    0.5,
+    0.44,
+    0.4,
+    0.37,
+    0.35,
+    0.29,
+    0.76,
+    0.83,
+    0.7,
+    0.53,
+    0.43,
+    0.33,
+    0.25,
+    0.2,
+    0.96,
+    1,
+    0.97,
+    0.93,
+    0.87,
+    0.8,
+    0.72,
+    0.65,
+    0.56,
+    0.5,
+    0.43,
+    0.37,
+    0.31,
+    0.26,
+    0.21,
+    0.16,
+    0.11
+   ],
+   "takes": [
+    {
+     "lufsMax": -15.97,
+     "truePeak": -1.48,
+     "duration": 0.2
+    },
+    {
+     "lufsMax": -16.16,
+     "truePeak": -1.47,
+     "duration": 0.2
+    },
+    {
+     "lufsMax": -15.8,
+     "truePeak": -1.54,
+     "duration": 0.21
+    },
+    {
+     "lufsMax": -16.08,
+     "truePeak": -1.48,
+     "duration": 0.2
+    }
+   ]
+  },
+  {
+   "name": "tactical-pistol-impact",
+   "pack": "arsenal",
+   "id": "tacticalPistolImpact",
+   "cat": "shoot",
+   "desc": "Tactical Pistol / Sharp contact",
+   "gain": 0.391,
+   "limited": true,
+   "m": {
+    "peak": -2.75,
+    "truePeak": -1.6,
+    "lufsMax": -21.5,
+    "duration": 0.09,
+    "centroid": 6620
+   },
+   "env": [
+    0.98,
+    1,
+    0.97,
+    0.93,
+    0.94,
+    0.96,
+    0.91,
+    0.83,
+    0.82,
+    0.78,
+    0.82,
+    0.74,
+    0.69,
+    0.66,
+    0.68,
+    0.59,
+    0.53,
+    0.52,
+    0.49,
+    0.45,
+    0.46,
+    0.39,
+    0.39,
+    0.34,
+    0.32,
+    0.29,
+    0.28,
+    0.27,
+    0.25,
+    0.22,
+    0.2,
+    0.18,
+    0.17,
+    0.15,
+    0.13,
+    0.11,
+    0.11,
+    0.09,
+    0.05,
+    0.04
+   ],
+   "takes": [
+    {
+     "lufsMax": -21.5,
+     "truePeak": -1.6,
+     "duration": 0.09
+    },
+    {
+     "lufsMax": -21.57,
+     "truePeak": -1.5,
+     "duration": 0.08
+    },
+    {
+     "lufsMax": -21.04,
+     "truePeak": -1.74,
+     "duration": 0.09
+    },
+    {
+     "lufsMax": -21.45,
+     "truePeak": -2.07,
+     "duration": 0.08
+    }
+   ]
+  },
+  {
+   "name": "short-shotgun-fire",
+   "pack": "arsenal",
+   "id": "shortShotgunFire",
+   "cat": "shoot",
+   "desc": "Short Shotgun / Wide industrial boom",
+   "gain": 0.298,
+   "limited": true,
+   "m": {
+    "peak": -2.18,
+    "truePeak": -1.84,
+    "lufsMax": -17.64,
+    "duration": 0.39,
+    "centroid": 5014
+   },
+   "env": [
+    1,
+    0.94,
+    0.9,
+    0.89,
+    0.88,
+    0.82,
+    0.81,
+    0.74,
+    0.76,
+    0.69,
+    0.7,
+    0.64,
+    0.59,
+    0.56,
+    0.54,
+    0.49,
+    0.45,
+    0.46,
+    0.41,
+    0.41,
+    0.39,
+    0.41,
+    0.37,
+    0.31,
+    0.3,
+    0.28,
+    0.27,
+    0.24,
+    0.22,
+    0.19,
+    0.19,
+    0.17,
+    0.15,
+    0.14,
+    0.11,
+    0.11,
+    0.1,
+    0.08,
+    0.05,
+    0.04
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.64,
+     "truePeak": -1.84,
+     "duration": 0.39
+    },
+    {
+     "lufsMax": -17.7,
+     "truePeak": -2.03,
+     "duration": 0.4
+    },
+    {
+     "lufsMax": -17.61,
+     "truePeak": -1.99,
+     "duration": 0.39
+    },
+    {
+     "lufsMax": -17.39,
+     "truePeak": -1.21,
+     "duration": 0.4
+    }
+   ]
+  },
+  {
+   "name": "short-shotgun-cycle",
+   "pack": "arsenal",
+   "id": "shortShotgunCycle",
+   "cat": "shoot",
+   "desc": "Short Shotgun / Rusty double clack",
+   "gain": 0.443,
+   "limited": true,
+   "m": {
+    "peak": -2.57,
+    "truePeak": -1.99,
+    "lufsMax": -18.56,
+    "duration": 0.37,
+    "centroid": 5782
+   },
+   "env": [
+    1,
+    0.81,
+    0.72,
+    0.63,
+    0.65,
+    0.57,
+    0.48,
+    0.45,
+    0.38,
+    0.35,
+    0.34,
+    0.25,
+    0.24,
+    0.19,
+    0.14,
+    0.11,
+    0.08,
+    0.05,
+    0,
+    0,
+    0.67,
+    0.68,
+    0.65,
+    0.57,
+    0.56,
+    0.43,
+    0.44,
+    0.36,
+    0.81,
+    0.79,
+    0.72,
+    0.63,
+    0.58,
+    0.49,
+    0.4,
+    0.34,
+    0.27,
+    0.2,
+    0.14,
+    0.11
+   ],
+   "takes": [
+    {
+     "lufsMax": -18.56,
+     "truePeak": -1.99,
+     "duration": 0.37
+    },
+    {
+     "lufsMax": -18.67,
+     "truePeak": -2.36,
+     "duration": 0.37
+    },
+    {
+     "lufsMax": -18.3,
+     "truePeak": -1.2,
+     "duration": 0.37
+    },
+    {
+     "lufsMax": -18.66,
+     "truePeak": -2.42,
+     "duration": 0.38
+    }
+   ]
+  },
+  {
+   "name": "short-shotgun-impact",
+   "pack": "arsenal",
+   "id": "shortShotgunImpact",
+   "cat": "shoot",
+   "desc": "Short Shotgun / Scattered debris",
+   "gain": 0.37,
+   "limited": true,
+   "m": {
+    "peak": -2.24,
+    "truePeak": -1.3,
+    "lufsMax": -17.48,
+    "duration": 0.23,
+    "centroid": 5822
+   },
+   "env": [
+    0.96,
+    0.92,
+    0.92,
+    1,
+    0.95,
+    0.9,
+    0.91,
+    0.85,
+    0.93,
+    0.79,
+    0.83,
+    0.73,
+    0.75,
+    0.63,
+    0.56,
+    0.61,
+    0.74,
+    0.72,
+    0.62,
+    0.61,
+    0.53,
+    0.54,
+    0.47,
+    0.45,
+    0.45,
+    0.41,
+    0.35,
+    0.32,
+    0.29,
+    0.22,
+    0.23,
+    0.19,
+    0.17,
+    0.16,
+    0.16,
+    0.12,
+    0.12,
+    0.11,
+    0.07,
+    0.04
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.48,
+     "truePeak": -1.3,
+     "duration": 0.23
+    },
+    {
+     "lufsMax": -17.77,
+     "truePeak": -1.19,
+     "duration": 0.23
+    },
+    {
+     "lufsMax": -17.34,
+     "truePeak": -1.23,
+     "duration": 0.23
+    },
+    {
+     "lufsMax": -17.53,
+     "truePeak": -1.47,
+     "duration": 0.24
+    }
+   ]
+  },
+  {
+   "name": "arc-pulse-smg-fire",
+   "pack": "arsenal",
+   "id": "arcPulseSmgFire",
+   "cat": "shoot",
+   "desc": "Arc Pulse SMG / Short cyan pulse",
+   "gain": 0.248,
+   "limited": true,
+   "m": {
+    "peak": -2.83,
+    "truePeak": -1.21,
+    "lufsMax": -22.48,
+    "duration": 0.08,
+    "centroid": 5254
+   },
+   "env": [
+    0.89,
+    1,
+    0.95,
+    0.93,
+    0.9,
+    0.88,
+    0.87,
+    0.86,
+    0.82,
+    0.76,
+    0.69,
+    0.69,
+    0.68,
+    0.64,
+    0.59,
+    0.52,
+    0.54,
+    0.49,
+    0.48,
+    0.43,
+    0.41,
+    0.37,
+    0.33,
+    0.31,
+    0.31,
+    0.25,
+    0.27,
+    0.25,
+    0.23,
+    0.23,
+    0.14,
+    0.18,
+    0.15,
+    0.14,
+    0.13,
+    0.08,
+    0.09,
+    0.08,
+    0.04,
+    0.04
+   ],
+   "takes": [
+    {
+     "lufsMax": -22.48,
+     "truePeak": -1.21,
+     "duration": 0.08
+    },
+    {
+     "lufsMax": -22.45,
+     "truePeak": -2.82,
+     "duration": 0.07
+    },
+    {
+     "lufsMax": -22.32,
+     "truePeak": -2.57,
+     "duration": 0.08
+    },
+    {
+     "lufsMax": -22.29,
+     "truePeak": -1.94,
+     "duration": 0.08
+    }
+   ]
+  },
+  {
+   "name": "arc-pulse-smg-equip",
+   "pack": "arsenal",
+   "id": "arcPulseSmgEquip",
+   "cat": "shoot",
+   "desc": "Arc Pulse SMG / Circuit wake",
+   "gain": 0.589,
+   "limited": false,
+   "m": {
+    "peak": -3.41,
+    "truePeak": -3.41,
+    "lufsMax": -16.01,
+    "duration": 0.19,
+    "centroid": 3259
+   },
+   "env": [
+    0.93,
+    0.92,
+    0.9,
+    0.86,
+    0.82,
+    0.77,
+    0.71,
+    0.65,
+    0.57,
+    0.51,
+    0.98,
+    0.98,
+    0.94,
+    0.92,
+    0.85,
+    0.81,
+    0.73,
+    0.66,
+    0.6,
+    0.54,
+    0.77,
+    1,
+    0.98,
+    0.93,
+    0.89,
+    0.81,
+    0.77,
+    0.67,
+    0.63,
+    0.55,
+    0.5,
+    0.45,
+    0.39,
+    0.35,
+    0.3,
+    0.26,
+    0.22,
+    0.18,
+    0.14,
+    0.1
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.01,
+     "truePeak": -3.41,
+     "duration": 0.19
+    },
+    {
+     "lufsMax": -16.03,
+     "truePeak": -3.23,
+     "duration": 0.18
+    },
+    {
+     "lufsMax": -15.93,
+     "truePeak": -3.32,
+     "duration": 0.19
+    },
+    {
+     "lufsMax": -16.03,
+     "truePeak": -3.26,
+     "duration": 0.18
+    }
+   ]
+  },
+  {
+   "name": "arc-pulse-smg-impact",
+   "pack": "arsenal",
+   "id": "arcPulseSmgImpact",
+   "cat": "shoot",
+   "desc": "Arc Pulse SMG / Static splinter",
+   "gain": 0.391,
+   "limited": true,
+   "m": {
+    "peak": -3.05,
+    "truePeak": -2.19,
+    "lufsMax": -20.92,
+    "duration": 0.1,
+    "centroid": 6376
+   },
+   "env": [
+    0.95,
+    0.94,
+    1,
+    0.93,
+    0.98,
+    0.98,
+    0.92,
+    0.77,
+    0.8,
+    0.83,
+    0.78,
+    0.64,
+    0.7,
+    0.68,
+    0.62,
+    0.6,
+    0.58,
+    0.58,
+    0.57,
+    0.43,
+    0.5,
+    0.46,
+    0.42,
+    0.32,
+    0.38,
+    0.28,
+    0.36,
+    0.33,
+    0.28,
+    0.24,
+    0.23,
+    0.21,
+    0.17,
+    0.18,
+    0.17,
+    0.14,
+    0.13,
+    0.08,
+    0.07,
+    0.04
+   ],
+   "takes": [
+    {
+     "lufsMax": -20.92,
+     "truePeak": -2.19,
+     "duration": 0.1
+    },
+    {
+     "lufsMax": -21.16,
+     "truePeak": -1.82,
+     "duration": 0.09
+    },
+    {
+     "lufsMax": -20.92,
+     "truePeak": -1.62,
+     "duration": 0.1
+    },
+    {
+     "lufsMax": -20.66,
+     "truePeak": -1.97,
+     "duration": 0.09
+    }
+   ]
+  },
+  {
+   "name": "tower-railgun-charge",
+   "pack": "arsenal",
+   "id": "towerRailgunCharge",
+   "cat": "shoot",
+   "desc": "Tower Railgun / Twin rails converge",
+   "gain": 0.28,
+   "limited": false,
+   "m": {
+    "peak": -6.24,
+    "truePeak": -5.77,
+    "lufsMax": -16.01,
+    "duration": 0.76,
+    "centroid": 3643
+   },
+   "env": [
+    0.59,
+    0.59,
+    0.52,
+    0.62,
+    0.6,
+    0.57,
+    0.59,
+    0.63,
+    0.58,
+    0.59,
+    0.63,
+    0.65,
+    0.62,
+    0.66,
+    0.68,
+    0.73,
+    0.73,
+    0.72,
+    0.78,
+    0.77,
+    0.79,
+    0.82,
+    0.85,
+    0.85,
+    0.84,
+    0.87,
+    0.89,
+    0.89,
+    0.9,
+    0.92,
+    0.94,
+    0.93,
+    0.96,
+    0.97,
+    0.98,
+    0.99,
+    1,
+    1,
+    0.89,
+    0.39
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.01,
+     "truePeak": -5.77,
+     "duration": 0.76
+    },
+    {
+     "lufsMax": -16.05,
+     "truePeak": -5.63,
+     "duration": 0.77
+    },
+    {
+     "lufsMax": -15.97,
+     "truePeak": -5.5,
+     "duration": 0.76
+    },
+    {
+     "lufsMax": -15.99,
+     "truePeak": -5.48,
+     "duration": 0.77
+    }
+   ]
+  },
+  {
+   "name": "tower-railgun-fire",
+   "pack": "arsenal",
+   "id": "towerRailgunFire",
+   "cat": "shoot",
+   "desc": "Tower Railgun / Magenta rupture",
+   "gain": 0.252,
+   "limited": false,
+   "m": {
+    "peak": -3.2,
+    "truePeak": -1.95,
+    "lufsMax": -16.27,
+    "duration": 0.59,
+    "centroid": 5287
+   },
+   "env": [
+    0.98,
+    1,
+    0.95,
+    0.89,
+    0.96,
+    0.93,
+    0.83,
+    0.79,
+    0.74,
+    0.68,
+    0.67,
+    0.59,
+    0.58,
+    0.48,
+    0.45,
+    0.44,
+    0.41,
+    0.41,
+    0.35,
+    0.33,
+    0.32,
+    0.3,
+    0.28,
+    0.26,
+    0.23,
+    0.22,
+    0.21,
+    0.19,
+    0.18,
+    0.17,
+    0.16,
+    0.15,
+    0.13,
+    0.11,
+    0.1,
+    0.09,
+    0.08,
+    0.07,
+    0.06,
+    0.04
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.27,
+     "truePeak": -1.95,
+     "duration": 0.59
+    },
+    {
+     "lufsMax": -16.22,
+     "truePeak": -1.76,
+     "duration": 0.56
+    },
+    {
+     "lufsMax": -16.27,
+     "truePeak": -1.24,
+     "duration": 0.6
+    },
+    {
+     "lufsMax": -16.3,
+     "truePeak": -1.2,
+     "duration": 0.56
+    }
+   ]
+  },
+  {
+   "name": "tower-railgun-pierce",
+   "pack": "arsenal",
+   "id": "towerRailgunPierce",
+   "cat": "shoot",
+   "desc": "Tower Railgun / Piercing overtone",
+   "gain": 0.258,
+   "limited": true,
+   "m": {
+    "peak": -3.56,
+    "truePeak": -1.91,
+    "lufsMax": -19.84,
+    "duration": 0.23,
+    "centroid": 6556
+   },
+   "env": [
+    1,
+    0.95,
+    0.88,
+    0.87,
+    0.83,
+    0.83,
+    0.76,
+    0.75,
+    0.69,
+    0.62,
+    0.57,
+    0.55,
+    0.58,
+    0.48,
+    0.43,
+    0.4,
+    0.41,
+    0.34,
+    0.36,
+    0.28,
+    0.29,
+    0.27,
+    0.21,
+    0.2,
+    0.19,
+    0.16,
+    0.15,
+    0.12,
+    0.1,
+    0.09,
+    0.07,
+    0.05,
+    0.04,
+    0.04,
+    0.04,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -19.84,
+     "truePeak": -1.91,
+     "duration": 0.23
+    },
+    {
+     "lufsMax": -20.37,
+     "truePeak": -1.73,
+     "duration": 0.25
+    },
+    {
+     "lufsMax": -20.19,
+     "truePeak": -3.1,
+     "duration": 0.24
+    },
+    {
+     "lufsMax": -20.22,
+     "truePeak": -1.22,
+     "duration": 0.24
+    }
+   ]
+  },
+  {
+   "name": "arc-tether-coil-attach",
+   "pack": "arsenal",
+   "id": "arcTetherCoilAttach",
+   "cat": "shoot",
+   "desc": "Arc-Tether Coil / Electric latch",
+   "gain": 0.394,
+   "limited": true,
+   "m": {
+    "peak": -3.01,
+    "truePeak": -2.31,
+    "lufsMax": -18.95,
+    "duration": 0.22,
+    "centroid": 6401
+   },
+   "env": [
+    0.99,
+    1,
+    0.99,
+    0.88,
+    0.89,
+    0.81,
+    0.73,
+    0.78,
+    0.68,
+    0.66,
+    0.65,
+    0.55,
+    0.52,
+    0.43,
+    0.73,
+    0.7,
+    0.6,
+    0.52,
+    0.45,
+    0.42,
+    0.36,
+    0.31,
+    0.28,
+    0.24,
+    0.2,
+    0.18,
+    0.16,
+    0.14,
+    0.12,
+    0.1,
+    0.09,
+    0.08,
+    0.07,
+    0.06,
+    0.06,
+    0.05,
+    0.05,
+    0.03,
+    0.03,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -18.95,
+     "truePeak": -2.31,
+     "duration": 0.22
+    },
+    {
+     "lufsMax": -19.05,
+     "truePeak": -2.03,
+     "duration": 0.22
+    },
+    {
+     "lufsMax": -18.85,
+     "truePeak": -2,
+     "duration": 0.23
+    },
+    {
+     "lufsMax": -19.05,
+     "truePeak": -2.61,
+     "duration": 0.22
+    }
+   ]
+  },
+  {
+   "name": "arc-tether-coil-tick",
+   "pack": "arsenal",
+   "id": "arcTetherCoilTick",
+   "cat": "shoot",
+   "desc": "Arc-Tether Coil / Linked current",
+   "gain": 0.326,
+   "limited": true,
+   "m": {
+    "peak": -2.94,
+    "truePeak": -2.67,
+    "lufsMax": -20.46,
+    "duration": 0.12,
+    "centroid": 3737
+   },
+   "env": [
+    0.92,
+    1,
+    0.98,
+    0.89,
+    0.99,
+    0.92,
+    0.8,
+    0.89,
+    0.86,
+    0.77,
+    0.75,
+    0.71,
+    0.68,
+    0.61,
+    0.59,
+    0.56,
+    0.58,
+    0.51,
+    0.54,
+    0.4,
+    0.34,
+    0.47,
+    0.41,
+    0.41,
+    0.39,
+    0.31,
+    0.25,
+    0.25,
+    0.23,
+    0.24,
+    0.2,
+    0.18,
+    0.21,
+    0.16,
+    0.15,
+    0.13,
+    0.11,
+    0.1,
+    0.07,
+    0.05
+   ],
+   "takes": [
+    {
+     "lufsMax": -20.46,
+     "truePeak": -2.67,
+     "duration": 0.12
+    },
+    {
+     "lufsMax": -20.67,
+     "truePeak": -3.02,
+     "duration": 0.11
+    },
+    {
+     "lufsMax": -20.31,
+     "truePeak": -2.39,
+     "duration": 0.12
+    },
+    {
+     "lufsMax": -20.16,
+     "truePeak": -3.24,
+     "duration": 0.11
+    }
+   ]
+  },
+  {
+   "name": "arc-tether-coil-release",
+   "pack": "arsenal",
+   "id": "arcTetherCoilRelease",
+   "cat": "shoot",
+   "desc": "Arc-Tether Coil / Spark decay",
+   "gain": 0.383,
+   "limited": false,
+   "m": {
+    "peak": -2.52,
+    "truePeak": -2.06,
+    "lufsMax": -16.08,
+    "duration": 0.28,
+    "centroid": 3967
+   },
+   "env": [
+    0.99,
+    1,
+    0.99,
+    0.91,
+    0.93,
+    0.82,
+    0.71,
+    0.7,
+    0.69,
+    0.86,
+    0.92,
+    0.85,
+    0.85,
+    0.71,
+    0.68,
+    0.55,
+    0.52,
+    0.5,
+    0.48,
+    0.4,
+    0.4,
+    0.31,
+    0.7,
+    0.76,
+    0.72,
+    0.71,
+    0.65,
+    0.59,
+    0.5,
+    0.43,
+    0.4,
+    0.27,
+    0.32,
+    0.3,
+    0.24,
+    0.19,
+    0.17,
+    0.13,
+    0.1,
+    0.07
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.08,
+     "truePeak": -2.06,
+     "duration": 0.28
+    },
+    {
+     "lufsMax": -15.9,
+     "truePeak": -2.16,
+     "duration": 0.28
+    },
+    {
+     "lufsMax": -16.13,
+     "truePeak": -2.08,
+     "duration": 0.28
+    },
+    {
+     "lufsMax": -15.93,
+     "truePeak": -1.94,
+     "duration": 0.29
+    }
+   ]
+  },
+  {
+   "name": "sawblade-cannon-spin",
+   "pack": "arsenal",
+   "id": "sawbladeCannonSpin",
+   "cat": "shoot",
+   "desc": "Sawblade Cannon / Motor windup",
+   "gain": 0.344,
+   "limited": false,
+   "m": {
+    "peak": -5.68,
+    "truePeak": -5.22,
+    "lufsMax": -15.94,
+    "duration": 0.48,
+    "centroid": 4722
+   },
+   "env": [
+    0.74,
+    0.73,
+    0.68,
+    0.68,
+    0.7,
+    0.69,
+    0.71,
+    0.73,
+    0.65,
+    0.71,
+    0.73,
+    0.68,
+    0.73,
+    0.76,
+    0.77,
+    0.81,
+    0.75,
+    0.8,
+    0.81,
+    0.84,
+    0.88,
+    0.91,
+    0.9,
+    0.95,
+    0.96,
+    0.97,
+    0.98,
+    1,
+    0.98,
+    0.97,
+    0.96,
+    0.93,
+    0.9,
+    0.9,
+    0.86,
+    0.86,
+    0.67,
+    0.42,
+    0.21,
+    0.08
+   ],
+   "takes": [
+    {
+     "lufsMax": -15.94,
+     "truePeak": -5.22,
+     "duration": 0.48
+    },
+    {
+     "lufsMax": -16.08,
+     "truePeak": -3.93,
+     "duration": 0.47
+    },
+    {
+     "lufsMax": -16,
+     "truePeak": -5.37,
+     "duration": 0.49
+    },
+    {
+     "lufsMax": -16.01,
+     "truePeak": -3.76,
+     "duration": 0.47
+    }
+   ]
+  },
+  {
+   "name": "sawblade-cannon-fire",
+   "pack": "arsenal",
+   "id": "sawbladeCannonFire",
+   "cat": "shoot",
+   "desc": "Sawblade Cannon / Piston and spinning disc",
+   "gain": 0.337,
+   "limited": false,
+   "m": {
+    "peak": -3.56,
+    "truePeak": -2.79,
+    "lufsMax": -16.04,
+    "duration": 0.56,
+    "centroid": 5175
+   },
+   "env": [
+    0.92,
+    0.86,
+    0.89,
+    1,
+    0.97,
+    0.9,
+    0.86,
+    0.77,
+    0.74,
+    0.71,
+    0.67,
+    0.66,
+    0.62,
+    0.58,
+    0.55,
+    0.54,
+    0.51,
+    0.49,
+    0.46,
+    0.44,
+    0.41,
+    0.39,
+    0.37,
+    0.35,
+    0.33,
+    0.31,
+    0.29,
+    0.27,
+    0.25,
+    0.23,
+    0.22,
+    0.2,
+    0.18,
+    0.16,
+    0.15,
+    0.13,
+    0.11,
+    0.1,
+    0.08,
+    0.05
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.04,
+     "truePeak": -2.79,
+     "duration": 0.56
+    },
+    {
+     "lufsMax": -16.04,
+     "truePeak": -2.64,
+     "duration": 0.55
+    },
+    {
+     "lufsMax": -15.97,
+     "truePeak": -3.36,
+     "duration": 0.57
+    },
+    {
+     "lufsMax": -15.92,
+     "truePeak": -3,
+     "duration": 0.55
+    }
+   ]
+  },
+  {
+   "name": "sawblade-cannon-bounce",
+   "pack": "arsenal",
+   "id": "sawbladeCannonBounce",
+   "cat": "shoot",
+   "desc": "Sawblade Cannon / Metal skip",
+   "gain": 0.404,
+   "limited": true,
+   "m": {
+    "peak": -2.2,
+    "truePeak": -1.91,
+    "lufsMax": -18.47,
+    "duration": 0.22,
+    "centroid": 5979
+   },
+   "env": [
+    1,
+    0.95,
+    0.9,
+    0.81,
+    0.82,
+    0.81,
+    0.85,
+    0.94,
+    0.78,
+    0.73,
+    0.71,
+    0.62,
+    0.6,
+    0.57,
+    0.5,
+    0.49,
+    0.46,
+    0.47,
+    0.44,
+    0.41,
+    0.37,
+    0.33,
+    0.32,
+    0.31,
+    0.28,
+    0.26,
+    0.25,
+    0.22,
+    0.21,
+    0.2,
+    0.18,
+    0.16,
+    0.15,
+    0.13,
+    0.11,
+    0.09,
+    0.08,
+    0.06,
+    0.03,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -18.47,
+     "truePeak": -1.91,
+     "duration": 0.22
+    },
+    {
+     "lufsMax": -19.1,
+     "truePeak": -2.52,
+     "duration": 0.24
+    },
+    {
+     "lufsMax": -18.07,
+     "truePeak": -1.19,
+     "duration": 0.23
+    },
+    {
+     "lufsMax": -18.52,
+     "truePeak": -1.29,
+     "duration": 0.23
+    }
+   ]
+  },
+  {
+   "name": "vortex-launcher-fire",
+   "pack": "arsenal",
+   "id": "vortexLauncherFire",
+   "cat": "shoot",
+   "desc": "Vortex Launcher / Orb release",
+   "gain": 0.375,
+   "limited": false,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.35,
+    "lufsMax": -16.07,
+    "duration": 0.39,
+    "centroid": 3692
+   },
+   "env": [
+    1,
+    1,
+    1,
+    0.82,
+    0.96,
+    0.89,
+    0.54,
+    0.57,
+    0.77,
+    0.81,
+    0.69,
+    0.78,
+    0.74,
+    0.69,
+    0.66,
+    0.67,
+    0.6,
+    0.56,
+    0.51,
+    0.49,
+    0.47,
+    0.45,
+    0.43,
+    0.41,
+    0.38,
+    0.34,
+    0.34,
+    0.29,
+    0.29,
+    0.26,
+    0.24,
+    0.21,
+    0.19,
+    0.18,
+    0.16,
+    0.14,
+    0.12,
+    0.1,
+    0.08,
+    0.05
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.07,
+     "truePeak": -1.35,
+     "duration": 0.39
+    },
+    {
+     "lufsMax": -15.96,
+     "truePeak": -1.39,
+     "duration": 0.4
+    },
+    {
+     "lufsMax": -16.01,
+     "truePeak": -1.34,
+     "duration": 0.4
+    },
+    {
+     "lufsMax": -16.26,
+     "truePeak": -1.38,
+     "duration": 0.4
+    }
+   ]
+  },
+  {
+   "name": "vortex-launcher-pull",
+   "pack": "arsenal",
+   "id": "vortexLauncherPull",
+   "cat": "shoot",
+   "desc": "Vortex Launcher / Gravitational swell",
+   "gain": 0.31,
+   "limited": false,
+   "m": {
+    "peak": -4.31,
+    "truePeak": -4.25,
+    "lufsMax": -15.92,
+    "duration": 0.71,
+    "centroid": 4279
+   },
+   "env": [
+    0.19,
+    0.27,
+    0.36,
+    0.45,
+    0.44,
+    0.45,
+    0.55,
+    0.57,
+    0.58,
+    0.65,
+    0.63,
+    0.67,
+    0.72,
+    0.74,
+    0.7,
+    0.8,
+    0.8,
+    0.81,
+    0.81,
+    0.77,
+    0.85,
+    0.83,
+    0.87,
+    0.88,
+    0.89,
+    0.92,
+    1,
+    0.86,
+    0.9,
+    0.99,
+    0.84,
+    0.91,
+    0.83,
+    0.95,
+    0.92,
+    0.79,
+    0.88,
+    0.35,
+    0.28,
+    0.06
+   ],
+   "takes": [
+    {
+     "lufsMax": -15.92,
+     "truePeak": -4.25,
+     "duration": 0.71
+    },
+    {
+     "lufsMax": -16.15,
+     "truePeak": -4.63,
+     "duration": 0.7
+    },
+    {
+     "lufsMax": -16.02,
+     "truePeak": -4.62,
+     "duration": 0.71
+    },
+    {
+     "lufsMax": -16.04,
+     "truePeak": -5.03,
+     "duration": 0.7
+    }
+   ]
+  },
+  {
+   "name": "vortex-launcher-collapse",
+   "pack": "arsenal",
+   "id": "vortexLauncherCollapse",
+   "cat": "shoot",
+   "desc": "Vortex Launcher / Singularity implosion",
+   "gain": 0.345,
+   "limited": false,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.19,
+    "lufsMax": -15.87,
+    "duration": 0.81,
+    "centroid": 4090
+   },
+   "env": [
+    0.22,
+    0.31,
+    0.39,
+    0.45,
+    0.5,
+    0.55,
+    0.59,
+    0.63,
+    1,
+    0.83,
+    0.83,
+    0.78,
+    0.75,
+    0.7,
+    0.65,
+    0.62,
+    0.59,
+    0.55,
+    0.53,
+    0.47,
+    0.46,
+    0.4,
+    0.36,
+    0.35,
+    0.34,
+    0.29,
+    0.27,
+    0.25,
+    0.23,
+    0.22,
+    0.19,
+    0.18,
+    0.17,
+    0.14,
+    0.13,
+    0.12,
+    0.09,
+    0.08,
+    0.07,
+    0.05
+   ],
+   "takes": [
+    {
+     "lufsMax": -15.87,
+     "truePeak": -1.19,
+     "duration": 0.81
+    },
+    {
+     "lufsMax": -16.4,
+     "truePeak": -3.43,
+     "duration": 0.77
+    },
+    {
+     "lufsMax": -16.17,
+     "truePeak": -3.11,
+     "duration": 0.82
+    },
+    {
+     "lufsMax": -16.05,
+     "truePeak": -1.36,
+     "duration": 0.77
+    }
+   ]
+  },
+  {
+   "name": "orbital-drone-online",
+   "pack": "arsenal",
+   "id": "orbitalDroneOnline",
+   "cat": "shoot",
+   "desc": "Orbital Drone / Orbit startup",
+   "gain": 0.541,
+   "limited": true,
+   "m": {
+    "peak": -2.5,
+    "truePeak": -1.96,
+    "lufsMax": -16.88,
+    "duration": 0.28,
+    "centroid": 3451
+   },
+   "env": [
+    0.84,
+    0.71,
+    0.56,
+    0.55,
+    0.49,
+    0.47,
+    0.5,
+    0.49,
+    0.52,
+    0.53,
+    0.54,
+    0.57,
+    0.6,
+    1,
+    0.85,
+    0.88,
+    0.85,
+    0.81,
+    0.79,
+    0.79,
+    0.78,
+    0.8,
+    0.79,
+    0.82,
+    0.84,
+    0.84,
+    0.8,
+    0.68,
+    0.56,
+    0.42,
+    0.29,
+    0.17,
+    0.07,
+    0.06,
+    0.05,
+    0.05,
+    0.04,
+    0.04,
+    0.03,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.88,
+     "truePeak": -1.96,
+     "duration": 0.28
+    },
+    {
+     "lufsMax": -16.93,
+     "truePeak": -2.17,
+     "duration": 0.27
+    },
+    {
+     "lufsMax": -16.87,
+     "truePeak": -3.04,
+     "duration": 0.28
+    },
+    {
+     "lufsMax": -16.9,
+     "truePeak": -2.35,
+     "duration": 0.27
+    }
+   ]
+  },
+  {
+   "name": "orbital-drone-hover",
+   "pack": "arsenal",
+   "id": "orbitalDroneHover",
+   "cat": "shoot",
+   "desc": "Orbital Drone / Gyro pass",
+   "gain": 0.35,
+   "limited": false,
+   "m": {
+    "peak": -8.04,
+    "truePeak": -8.04,
+    "lufsMax": -16.05,
+    "duration": 0.64,
+    "centroid": 2647
+   },
+   "env": [
+    0.38,
+    0.57,
+    0.68,
+    0.77,
+    0.84,
+    0.89,
+    0.95,
+    0.99,
+    1,
+    0.98,
+    0.98,
+    0.98,
+    0.98,
+    0.95,
+    0.94,
+    0.91,
+    0.88,
+    0.83,
+    0.81,
+    0.77,
+    0.74,
+    0.68,
+    0.65,
+    0.6,
+    0.56,
+    0.52,
+    0.47,
+    0.44,
+    0.4,
+    0.37,
+    0.34,
+    0.31,
+    0.28,
+    0.25,
+    0.22,
+    0.19,
+    0.17,
+    0.14,
+    0.12,
+    0.08
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.05,
+     "truePeak": -8.04,
+     "duration": 0.64
+    },
+    {
+     "lufsMax": -15.98,
+     "truePeak": -7.87,
+     "duration": 0.66
+    },
+    {
+     "lufsMax": -16.04,
+     "truePeak": -7.77,
+     "duration": 0.65
+    },
+    {
+     "lufsMax": -15.96,
+     "truePeak": -7.71,
+     "duration": 0.66
+    }
+   ]
+  },
+  {
+   "name": "orbital-drone-fire",
+   "pack": "arsenal",
+   "id": "orbitalDroneFire",
+   "cat": "shoot",
+   "desc": "Orbital Drone / Light companion chirp",
+   "gain": 0.285,
+   "limited": true,
+   "m": {
+    "peak": -2.5,
+    "truePeak": -1.77,
+    "lufsMax": -21.91,
+    "duration": 0.1,
+    "centroid": 5388
+   },
+   "env": [
+    0.96,
+    0.92,
+    1,
+    0.97,
+    0.91,
+    0.86,
+    0.85,
+    0.75,
+    0.74,
+    0.72,
+    0.68,
+    0.65,
+    0.61,
+    0.54,
+    0.53,
+    0.53,
+    0.48,
+    0.45,
+    0.41,
+    0.4,
+    0.37,
+    0.36,
+    0.32,
+    0.29,
+    0.28,
+    0.26,
+    0.24,
+    0.22,
+    0.2,
+    0.18,
+    0.17,
+    0.15,
+    0.14,
+    0.13,
+    0.12,
+    0.1,
+    0.09,
+    0.08,
+    0.06,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -21.91,
+     "truePeak": -1.77,
+     "duration": 0.1
+    },
+    {
+     "lufsMax": -21.7,
+     "truePeak": -1.21,
+     "duration": 0.11
+    },
+    {
+     "lufsMax": -21.81,
+     "truePeak": -1.65,
+     "duration": 0.1
+    },
+    {
+     "lufsMax": -21.76,
+     "truePeak": -1.63,
+     "duration": 0.1
+    }
+   ]
+  },
+  {
+   "name": "sword-swing",
+   "pack": "extras",
+   "id": "swordSwing",
+   "cat": "shoot",
+   "desc": "Sword swing: a fast blade whoosh",
+   "gain": 2.14,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.44,
+    "lufsMax": -16.75,
+    "duration": 0.21,
+    "centroid": 4725
+   },
+   "env": [
+    0.61,
+    0.98,
+    1,
+    1,
+    1,
+    0.9,
+    0.97,
+    0.98,
+    0.93,
+    0.88,
+    0.85,
+    0.87,
+    0.77,
+    0.75,
+    0.67,
+    0.7,
+    0.71,
+    0.68,
+    0.56,
+    0.59,
+    0.58,
+    0.54,
+    0.41,
+    0.44,
+    0.43,
+    0.4,
+    0.38,
+    0.36,
+    0.4,
+    0.37,
+    0.35,
+    0.27,
+    0.25,
+    0.25,
+    0.22,
+    0.2,
+    0.19,
+    0.18,
+    0.14,
+    0.09
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.75,
+     "truePeak": -1.44,
+     "duration": 0.21
+    },
+    {
+     "lufsMax": -16.63,
+     "truePeak": -1.39,
+     "duration": 0.23
+    },
+    {
+     "lufsMax": -17.03,
+     "truePeak": -1.2,
+     "duration": 0.22
+    },
+    {
+     "lufsMax": -16.92,
+     "truePeak": -1.39,
+     "duration": 0.22
+    }
+   ]
+  },
+  {
+   "name": "blade-parry",
+   "pack": "extras",
+   "id": "bladeParry",
+   "cat": "shoot",
+   "desc": "Sword parry: bright metallic impact",
+   "gain": 0.75,
+   "limited": true,
+   "m": {
+    "peak": -1.26,
+    "truePeak": -1.2,
+    "lufsMax": -18.08,
+    "duration": 0.67,
+    "centroid": 6024
+   },
+   "env": [
+    1,
+    0.83,
+    0.87,
+    0.73,
+    0.63,
+    0.61,
+    0.53,
+    0.44,
+    0.4,
+    0.38,
+    0.34,
+    0.3,
+    0.26,
+    0.23,
+    0.19,
+    0.17,
+    0.16,
+    0.15,
+    0.12,
+    0.12,
+    0.11,
+    0.1,
+    0.09,
+    0.09,
+    0.08,
+    0.07,
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.03,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -18.08,
+     "truePeak": -1.2,
+     "duration": 0.67
+    },
+    {
+     "lufsMax": -18.17,
+     "truePeak": -1.86,
+     "duration": 0.66
+    },
+    {
+     "lufsMax": -18.24,
+     "truePeak": -1.29,
+     "duration": 0.61
+    },
+    {
+     "lufsMax": -17.75,
+     "truePeak": -1.66,
+     "duration": 0.64
+    }
+   ]
+  },
+  {
+   "name": "sniper-shot",
+   "pack": "extras",
+   "id": "sniperShot",
+   "cat": "shoot",
+   "desc": "Sniper shot: sharp crack and deep tail",
+   "gain": 0.361,
+   "limited": true,
+   "m": {
+    "peak": -3.89,
+    "truePeak": -1.57,
+    "lufsMax": -21.23,
+    "duration": 0.9,
+    "centroid": 8153
+   },
+   "env": [
+    1,
+    0.74,
+    0.64,
+    0.45,
+    0.46,
+    0.44,
+    0.38,
+    0.32,
+    0.29,
+    0.24,
+    0.28,
+    0.26,
+    0.22,
+    0.22,
+    0.19,
+    0.15,
+    0.14,
+    0.13,
+    0.14,
+    0.12,
+    0.09,
+    0.1,
+    0.1,
+    0.08,
+    0.07,
+    0.06,
+    0.07,
+    0.07,
+    0.06,
+    0.06,
+    0.05,
+    0.04,
+    0.04,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -21.23,
+     "truePeak": -1.57,
+     "duration": 0.9
+    },
+    {
+     "lufsMax": -20.87,
+     "truePeak": -1.82,
+     "duration": 0.9
+    },
+    {
+     "lufsMax": -21.1,
+     "truePeak": -2.64,
+     "duration": 0.92
+    },
+    {
+     "lufsMax": -20.9,
+     "truePeak": -2.55,
+     "duration": 0.91
+    }
+   ]
+  },
+  {
+   "name": "pistol-compact",
+   "pack": "extras",
+   "id": "pistolCompact",
+   "cat": "shoot",
+   "desc": "Compact pistol crack",
+   "gain": 0.967,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.39,
+    "lufsMax": -19.43,
+    "duration": 0.56,
+    "centroid": 4873
+   },
+   "env": [
+    1,
+    0.97,
+    0.77,
+    0.6,
+    0.48,
+    0.4,
+    0.37,
+    0.36,
+    0.35,
+    0.33,
+    0.31,
+    0.29,
+    0.21,
+    0.22,
+    0.24,
+    0.21,
+    0.17,
+    0.19,
+    0.15,
+    0.14,
+    0.14,
+    0.11,
+    0.12,
+    0.09,
+    0.08,
+    0.08,
+    0.07,
+    0.07,
+    0.08,
+    0.07,
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.04,
+    0.04,
+    0.04,
+    0.04,
+    0.03,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -19.43,
+     "truePeak": -1.39,
+     "duration": 0.56
+    },
+    {
+     "lufsMax": -19.7,
+     "truePeak": -1.28,
+     "duration": 0.55
+    },
+    {
+     "lufsMax": -18.61,
+     "truePeak": -1.43,
+     "duration": 0.56
+    },
+    {
+     "lufsMax": -18.98,
+     "truePeak": -1.32,
+     "duration": 0.55
+    }
+   ]
+  },
+  {
+   "name": "pistol-heavy",
+   "pack": "extras",
+   "id": "pistolHeavy",
+   "cat": "shoot",
+   "desc": "Heavy handgun blast",
+   "gain": 0.929,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.41,
+    "lufsMax": -19.02,
+    "duration": 0.75,
+    "centroid": 3394
+   },
+   "env": [
+    1,
+    0.89,
+    0.7,
+    0.61,
+    0.46,
+    0.48,
+    0.4,
+    0.39,
+    0.32,
+    0.32,
+    0.28,
+    0.24,
+    0.21,
+    0.2,
+    0.19,
+    0.19,
+    0.14,
+    0.12,
+    0.13,
+    0.13,
+    0.11,
+    0.09,
+    0.1,
+    0.09,
+    0.07,
+    0.06,
+    0.05,
+    0.05,
+    0.04,
+    0.05,
+    0.04,
+    0.04,
+    0.03,
+    0.03,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -19.02,
+     "truePeak": -1.41,
+     "duration": 0.75
+    },
+    {
+     "lufsMax": -19.96,
+     "truePeak": -1.46,
+     "duration": 0.71
+    },
+    {
+     "lufsMax": -19.01,
+     "truePeak": -1.46,
+     "duration": 0.72
+    },
+    {
+     "lufsMax": -19.46,
+     "truePeak": -1.32,
+     "duration": 0.72
+    }
+   ]
+  },
+  {
+   "name": "revolver-shot",
+   "pack": "extras",
+   "id": "revolverShot",
+   "cat": "shoot",
+   "desc": "Revolver report with metallic snap",
+   "gain": 0.953,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.51,
+    "lufsMax": -19.39,
+    "duration": 0.67,
+    "centroid": 4154
+   },
+   "env": [
+    1,
+    0.9,
+    0.73,
+    0.68,
+    0.54,
+    0.46,
+    0.37,
+    0.37,
+    0.32,
+    0.26,
+    0.29,
+    0.28,
+    0.23,
+    0.2,
+    0.17,
+    0.17,
+    0.15,
+    0.16,
+    0.14,
+    0.12,
+    0.1,
+    0.11,
+    0.1,
+    0.09,
+    0.07,
+    0.06,
+    0.07,
+    0.07,
+    0.06,
+    0.05,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -19.39,
+     "truePeak": -1.51,
+     "duration": 0.67
+    },
+    {
+     "lufsMax": -19.56,
+     "truePeak": -1.4,
+     "duration": 0.66
+    },
+    {
+     "lufsMax": -18.89,
+     "truePeak": -1.41,
+     "duration": 0.73
+    },
+    {
+     "lufsMax": -19.08,
+     "truePeak": -1.33,
+     "duration": 0.67
+    }
+   ]
+  },
+  {
+   "name": "rifle-shot",
+   "pack": "extras",
+   "id": "rifleShot",
+   "cat": "shoot",
+   "desc": "Rifle shot with a sharp crack",
+   "gain": 0.886,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.29,
+    "lufsMax": -18.47,
+    "duration": 0.68,
+    "centroid": 4889
+   },
+   "env": [
+    1,
+    0.99,
+    0.77,
+    0.7,
+    0.55,
+    0.48,
+    0.4,
+    0.39,
+    0.37,
+    0.3,
+    0.32,
+    0.24,
+    0.23,
+    0.19,
+    0.17,
+    0.16,
+    0.14,
+    0.16,
+    0.15,
+    0.11,
+    0.11,
+    0.11,
+    0.1,
+    0.1,
+    0.07,
+    0.06,
+    0.07,
+    0.07,
+    0.05,
+    0.05,
+    0.05,
+    0.03,
+    0.03,
+    0.03,
+    0.04,
+    0.03,
+    0.04,
+    0.03,
+    0.03,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -18.47,
+     "truePeak": -1.29,
+     "duration": 0.68
+    },
+    {
+     "lufsMax": -18.52,
+     "truePeak": -1.42,
+     "duration": 0.73
+    },
+    {
+     "lufsMax": -18.16,
+     "truePeak": -1.34,
+     "duration": 0.67
+    },
+    {
+     "lufsMax": -18.2,
+     "truePeak": -1.38,
+     "duration": 0.67
+    }
+   ]
+  },
+  {
+   "name": "rifle-distant",
+   "pack": "extras",
+   "id": "rifleDistant",
+   "cat": "shoot",
+   "desc": "Distant rifle report",
+   "gain": 1.06,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.47,
+    "lufsMax": -19.77,
+    "duration": 0.83,
+    "centroid": 2399
+   },
+   "env": [
+    1,
+    0.82,
+    0.66,
+    0.63,
+    0.53,
+    0.48,
+    0.47,
+    0.35,
+    0.29,
+    0.28,
+    0.25,
+    0.23,
+    0.26,
+    0.21,
+    0.2,
+    0.19,
+    0.17,
+    0.12,
+    0.12,
+    0.11,
+    0.1,
+    0.1,
+    0.09,
+    0.08,
+    0.07,
+    0.07,
+    0.08,
+    0.06,
+    0.04,
+    0.05,
+    0.04,
+    0.03,
+    0.04,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -19.77,
+     "truePeak": -1.47,
+     "duration": 0.83
+    },
+    {
+     "lufsMax": -19.49,
+     "truePeak": -1.43,
+     "duration": 0.76
+    },
+    {
+     "lufsMax": -18.75,
+     "truePeak": -1.37,
+     "duration": 0.87
+    },
+    {
+     "lufsMax": -19.44,
+     "truePeak": -1.43,
+     "duration": 0.83
+    }
+   ]
+  },
+  {
+   "name": "smg-shot",
+   "pack": "extras",
+   "id": "smgShot",
+   "cat": "shoot",
+   "desc": "Short submachine gun shot",
+   "gain": 0.943,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.4,
+    "lufsMax": -19.78,
+    "duration": 0.47,
+    "centroid": 5100
+   },
+   "env": [
+    1,
+    0.99,
+    0.78,
+    0.58,
+    0.52,
+    0.47,
+    0.39,
+    0.33,
+    0.35,
+    0.34,
+    0.34,
+    0.33,
+    0.25,
+    0.23,
+    0.22,
+    0.18,
+    0.17,
+    0.17,
+    0.15,
+    0.14,
+    0.16,
+    0.15,
+    0.12,
+    0.1,
+    0.1,
+    0.09,
+    0.09,
+    0.09,
+    0.09,
+    0.06,
+    0.06,
+    0.06,
+    0.05,
+    0.05,
+    0.06,
+    0.05,
+    0.04,
+    0.05,
+    0.04,
+    0.04
+   ],
+   "takes": [
+    {
+     "lufsMax": -19.78,
+     "truePeak": -1.4,
+     "duration": 0.47
+    },
+    {
+     "lufsMax": -20.09,
+     "truePeak": -1.16,
+     "duration": 0.48
+    },
+    {
+     "lufsMax": -18.83,
+     "truePeak": -1.39,
+     "duration": 0.47
+    },
+    {
+     "lufsMax": -19.86,
+     "truePeak": -1.48,
+     "duration": 0.48
+    }
+   ]
+  },
+  {
+   "name": "shotgun-short",
+   "pack": "extras",
+   "id": "shotgunShort",
+   "cat": "shoot",
+   "desc": "Short close shotgun blast",
+   "gain": 1.03,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.33,
+    "lufsMax": -19.29,
+    "duration": 0.7,
+    "centroid": 3287
+   },
+   "env": [
+    1,
+    0.9,
+    0.75,
+    0.64,
+    0.56,
+    0.5,
+    0.46,
+    0.42,
+    0.32,
+    0.29,
+    0.27,
+    0.23,
+    0.21,
+    0.2,
+    0.18,
+    0.17,
+    0.15,
+    0.16,
+    0.17,
+    0.13,
+    0.11,
+    0.09,
+    0.1,
+    0.09,
+    0.07,
+    0.07,
+    0.06,
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.03,
+    0.02,
+    0.02,
+    0.03,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -19.29,
+     "truePeak": -1.33,
+     "duration": 0.7
+    },
+    {
+     "lufsMax": -19.44,
+     "truePeak": -1.51,
+     "duration": 0.71
+    },
+    {
+     "lufsMax": -18.79,
+     "truePeak": -1.37,
+     "duration": 0.71
+    },
+    {
+     "lufsMax": -19.24,
+     "truePeak": -1.19,
+     "duration": 0.7
+    }
+   ]
+  },
+  {
+   "name": "shotgun-distant",
+   "pack": "extras",
+   "id": "shotgunDistant",
+   "cat": "shoot",
+   "desc": "Distant shotgun boom",
+   "gain": 1.17,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.47,
+    "lufsMax": -19.64,
+    "duration": 0.85,
+    "centroid": 2100
+   },
+   "env": [
+    1,
+    0.92,
+    0.78,
+    0.66,
+    0.54,
+    0.41,
+    0.43,
+    0.32,
+    0.36,
+    0.27,
+    0.29,
+    0.3,
+    0.3,
+    0.24,
+    0.19,
+    0.18,
+    0.17,
+    0.14,
+    0.11,
+    0.12,
+    0.1,
+    0.1,
+    0.1,
+    0.08,
+    0.08,
+    0.07,
+    0.07,
+    0.06,
+    0.05,
+    0.05,
+    0.04,
+    0.04,
+    0.04,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -19.64,
+     "truePeak": -1.47,
+     "duration": 0.85
+    },
+    {
+     "lufsMax": -19.8,
+     "truePeak": -1.43,
+     "duration": 0.83
+    },
+    {
+     "lufsMax": -18.55,
+     "truePeak": -1.39,
+     "duration": 0.86
+    },
+    {
+     "lufsMax": -18.95,
+     "truePeak": -1.42,
+     "duration": 0.85
+    }
+   ]
+  },
+  {
+   "name": "suppressed-pistol",
+   "pack": "extras",
+   "id": "suppressedPistol",
+   "cat": "shoot",
+   "desc": "Suppressed pistol pop",
+   "gain": 0.957,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.48,
+    "lufsMax": -21.55,
+    "duration": 0.4,
+    "centroid": 3554
+   },
+   "env": [
+    1,
+    0.84,
+    0.67,
+    0.61,
+    0.47,
+    0.47,
+    0.46,
+    0.35,
+    0.34,
+    0.3,
+    0.31,
+    0.27,
+    0.32,
+    0.28,
+    0.24,
+    0.25,
+    0.25,
+    0.19,
+    0.19,
+    0.18,
+    0.16,
+    0.16,
+    0.16,
+    0.16,
+    0.14,
+    0.14,
+    0.12,
+    0.13,
+    0.11,
+    0.09,
+    0.09,
+    0.09,
+    0.09,
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.07,
+    0.06,
+    0.04
+   ],
+   "takes": [
+    {
+     "lufsMax": -21.55,
+     "truePeak": -1.48,
+     "duration": 0.4
+    },
+    {
+     "lufsMax": -21.9,
+     "truePeak": -1.51,
+     "duration": 0.4
+    },
+    {
+     "lufsMax": -20.76,
+     "truePeak": -1.45,
+     "duration": 0.4
+    },
+    {
+     "lufsMax": -21.46,
+     "truePeak": -1.15,
+     "duration": 0.4
+    }
+   ]
+  },
+  {
+   "name": "suppressed-rifle",
+   "pack": "extras",
+   "id": "suppressedRifle",
+   "cat": "shoot",
+   "desc": "Suppressed rifle snap",
+   "gain": 0.962,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.51,
+    "lufsMax": -19.97,
+    "duration": 0.47,
+    "centroid": 4300
+   },
+   "env": [
+    1,
+    0.94,
+    0.77,
+    0.61,
+    0.56,
+    0.47,
+    0.39,
+    0.34,
+    0.35,
+    0.36,
+    0.34,
+    0.33,
+    0.27,
+    0.27,
+    0.2,
+    0.2,
+    0.17,
+    0.19,
+    0.2,
+    0.14,
+    0.17,
+    0.16,
+    0.13,
+    0.1,
+    0.11,
+    0.11,
+    0.08,
+    0.1,
+    0.1,
+    0.09,
+    0.07,
+    0.07,
+    0.07,
+    0.05,
+    0.05,
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.05
+   ],
+   "takes": [
+    {
+     "lufsMax": -19.97,
+     "truePeak": -1.51,
+     "duration": 0.47
+    },
+    {
+     "lufsMax": -20.05,
+     "truePeak": -1.45,
+     "duration": 0.46
+    },
+    {
+     "lufsMax": -19.11,
+     "truePeak": -1.38,
+     "duration": 0.47
+    },
+    {
+     "lufsMax": -20.02,
+     "truePeak": -1.42,
+     "duration": 0.46
+    }
+   ]
+  },
+  {
+   "name": "anti-materiel-shot",
+   "pack": "extras",
+   "id": "antiMaterielShot",
+   "cat": "shoot",
+   "desc": "Heavy anti-materiel rifle report",
+   "gain": 0.625,
+   "limited": true,
+   "m": {
+    "peak": -1.82,
+    "truePeak": -1.2,
+    "lufsMax": -20.54,
+    "duration": 0.84,
+    "centroid": 3846
+   },
+   "env": [
+    1,
+    0.74,
+    0.61,
+    0.55,
+    0.46,
+    0.39,
+    0.36,
+    0.29,
+    0.3,
+    0.26,
+    0.24,
+    0.27,
+    0.25,
+    0.21,
+    0.18,
+    0.16,
+    0.15,
+    0.12,
+    0.11,
+    0.11,
+    0.09,
+    0.09,
+    0.09,
+    0.07,
+    0.07,
+    0.06,
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.03,
+    0.04,
+    0.04,
+    0.03,
+    0.02,
+    0.03,
+    0.03,
+    0.03,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -20.54,
+     "truePeak": -1.2,
+     "duration": 0.84
+    },
+    {
+     "lufsMax": -21.45,
+     "truePeak": -1.97,
+     "duration": 0.83
+    },
+    {
+     "lufsMax": -20.05,
+     "truePeak": -1.2,
+     "duration": 0.84
+    },
+    {
+     "lufsMax": -20.49,
+     "truePeak": -1.47,
+     "duration": 0.84
+    }
+   ]
+  },
+  {
+   "name": "turret-shot",
+   "pack": "extras",
+   "id": "turretShot",
+   "cat": "shoot",
+   "desc": "Mechanical turret shot",
+   "gain": 0.959,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.42,
+    "lufsMax": -18.9,
+    "duration": 0.58,
+    "centroid": 4432
+   },
+   "env": [
+    1,
+    1,
+    0.8,
+    0.7,
+    0.58,
+    0.43,
+    0.41,
+    0.35,
+    0.35,
+    0.33,
+    0.32,
+    0.24,
+    0.21,
+    0.22,
+    0.22,
+    0.17,
+    0.21,
+    0.18,
+    0.13,
+    0.13,
+    0.13,
+    0.11,
+    0.12,
+    0.09,
+    0.08,
+    0.07,
+    0.07,
+    0.07,
+    0.08,
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.04,
+    0.04,
+    0.04,
+    0.04,
+    0.04,
+    0.03,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -18.9,
+     "truePeak": -1.42,
+     "duration": 0.58
+    },
+    {
+     "lufsMax": -19.4,
+     "truePeak": -1.28,
+     "duration": 0.57
+    },
+    {
+     "lufsMax": -18.33,
+     "truePeak": -1.39,
+     "duration": 0.58
+    },
+    {
+     "lufsMax": -19.08,
+     "truePeak": -1.36,
+     "duration": 0.57
+    }
+   ]
+  },
+  {
+   "name": "musket-shot",
+   "pack": "extras",
+   "id": "musketShot",
+   "cat": "shoot",
+   "desc": "Black powder musket blast",
+   "gain": 0.991,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.35,
+    "lufsMax": -19.42,
+    "duration": 0.86,
+    "centroid": 2878
+   },
+   "env": [
+    1,
+    0.85,
+    0.73,
+    0.67,
+    0.55,
+    0.47,
+    0.4,
+    0.34,
+    0.34,
+    0.24,
+    0.26,
+    0.21,
+    0.24,
+    0.21,
+    0.21,
+    0.18,
+    0.16,
+    0.13,
+    0.14,
+    0.12,
+    0.1,
+    0.08,
+    0.07,
+    0.08,
+    0.07,
+    0.07,
+    0.05,
+    0.04,
+    0.05,
+    0.04,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.02,
+    0.03,
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -19.42,
+     "truePeak": -1.35,
+     "duration": 0.86
+    },
+    {
+     "lufsMax": -19.21,
+     "truePeak": -1.49,
+     "duration": 0.85
+    },
+    {
+     "lufsMax": -18.73,
+     "truePeak": -1.32,
+     "duration": 0.86
+    },
+    {
+     "lufsMax": -19.69,
+     "truePeak": -1.03,
+     "duration": 0.83
+    }
+   ]
+  },
+  {
+   "name": "energy-pistol",
+   "pack": "extras",
+   "id": "energyPistol",
+   "cat": "shoot",
+   "desc": "Energy pistol pulse",
+   "gain": 0.571,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.18,
+    "lufsMax": -20.43,
+    "duration": 0.49,
+    "centroid": 5935
+   },
+   "env": [
+    1,
+    0.86,
+    0.65,
+    0.56,
+    0.5,
+    0.45,
+    0.4,
+    0.32,
+    0.31,
+    0.32,
+    0.28,
+    0.27,
+    0.22,
+    0.23,
+    0.17,
+    0.18,
+    0.18,
+    0.13,
+    0.13,
+    0.12,
+    0.12,
+    0.11,
+    0.09,
+    0.12,
+    0.09,
+    0.09,
+    0.07,
+    0.06,
+    0.06,
+    0.05,
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.04,
+    0.05,
+    0.03,
+    0.03,
+    0.03,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -20.43,
+     "truePeak": -1.18,
+     "duration": 0.49
+    },
+    {
+     "lufsMax": -21.14,
+     "truePeak": -1.9,
+     "duration": 0.48
+    },
+    {
+     "lufsMax": -20.21,
+     "truePeak": -1,
+     "duration": 0.49
+    },
+    {
+     "lufsMax": -20.09,
+     "truePeak": -1.25,
+     "duration": 0.48
+    }
+   ]
+  },
+  {
+   "name": "plasma-rifle-shot",
+   "pack": "extras",
+   "id": "plasmaRifleShot",
+   "cat": "shoot",
+   "desc": "Plasma rifle pulse",
+   "gain": 0.892,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.24,
+    "lufsMax": -18.87,
+    "duration": 0.66,
+    "centroid": 4606
+   },
+   "env": [
+    1,
+    0.86,
+    0.7,
+    0.69,
+    0.59,
+    0.44,
+    0.43,
+    0.38,
+    0.35,
+    0.29,
+    0.29,
+    0.24,
+    0.24,
+    0.17,
+    0.15,
+    0.17,
+    0.16,
+    0.14,
+    0.12,
+    0.11,
+    0.11,
+    0.11,
+    0.09,
+    0.09,
+    0.06,
+    0.06,
+    0.07,
+    0.06,
+    0.06,
+    0.05,
+    0.05,
+    0.03,
+    0.04,
+    0.04,
+    0.03,
+    0.03,
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -18.87,
+     "truePeak": -1.24,
+     "duration": 0.66
+    },
+    {
+     "lufsMax": -18.82,
+     "truePeak": -1.25,
+     "duration": 0.66
+    },
+    {
+     "lufsMax": -17.85,
+     "truePeak": -1.32,
+     "duration": 0.66
+    },
+    {
+     "lufsMax": -18.35,
+     "truePeak": -1.27,
+     "duration": 0.67
+    }
+   ]
+  },
+  {
+   "name": "shotgun-double",
+   "pack": "extras",
+   "id": "shotgunDouble",
+   "cat": "shoot",
+   "desc": "Double-barrel shotgun blast",
+   "gain": 0.994,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.44,
+    "lufsMax": -18.83,
+    "duration": 0.74,
+    "centroid": 3460
+   },
+   "env": [
+    1,
+    0.89,
+    0.77,
+    0.68,
+    0.56,
+    0.5,
+    0.46,
+    0.36,
+    0.35,
+    0.27,
+    0.3,
+    0.23,
+    0.22,
+    0.23,
+    0.25,
+    0.21,
+    0.19,
+    0.19,
+    0.13,
+    0.11,
+    0.12,
+    0.11,
+    0.11,
+    0.09,
+    0.1,
+    0.08,
+    0.07,
+    0.06,
+    0.07,
+    0.06,
+    0.04,
+    0.04,
+    0.04,
+    0.03,
+    0.04,
+    0.04,
+    0.04,
+    0.03,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -18.83,
+     "truePeak": -1.44,
+     "duration": 0.74
+    },
+    {
+     "lufsMax": -19.24,
+     "truePeak": -1.47,
+     "duration": 0.74
+    },
+    {
+     "lufsMax": -18.51,
+     "truePeak": -1.39,
+     "duration": 0.73
+    },
+    {
+     "lufsMax": -19.03,
+     "truePeak": -1.33,
+     "duration": 0.71
+    }
+   ]
+  },
+  {
+   "name": "magazine-drop",
+   "pack": "extras",
+   "id": "magazineDrop",
+   "cat": "shoot",
+   "desc": "Magazine dropped on floor",
+   "gain": 1.45,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.3,
+    "lufsMax": -21.79,
+    "duration": 0.08,
+    "centroid": 3877
+   },
+   "env": [
+    1,
+    1,
+    0.95,
+    0.73,
+    0.89,
+    0.73,
+    0.87,
+    0.8,
+    0.93,
+    0.76,
+    0.7,
+    0.68,
+    0.8,
+    0.64,
+    0.51,
+    0.57,
+    0.46,
+    0.6,
+    0.6,
+    0.52,
+    0.43,
+    0.41,
+    0.35,
+    0.42,
+    0.36,
+    0.3,
+    0.27,
+    0.25,
+    0.2,
+    0.19,
+    0.16,
+    0.21,
+    0.14,
+    0.15,
+    0.14,
+    0.11,
+    0.1,
+    0.06,
+    0.06,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -21.79,
+     "truePeak": -1.3,
+     "duration": 0.08
+    },
+    {
+     "lufsMax": -20.97,
+     "truePeak": -1.42,
+     "duration": 0.09
+    },
+    {
+     "lufsMax": -21.15,
+     "truePeak": -1.22,
+     "duration": 0.08
+    },
+    {
+     "lufsMax": -21.12,
+     "truePeak": -1.43,
+     "duration": 0.08
+    }
+   ]
+  },
+  {
+   "name": "magazine-insert",
+   "pack": "extras",
+   "id": "magazineInsert",
+   "cat": "shoot",
+   "desc": "Magazine inserted into weapon",
+   "gain": 1.98,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.29,
+    "lufsMax": -17.8,
+    "duration": 0.19,
+    "centroid": 4467
+   },
+   "env": [
+    1,
+    0.85,
+    0.97,
+    0.9,
+    0.71,
+    0.68,
+    0.48,
+    0.49,
+    0.44,
+    0.43,
+    0.34,
+    0.25,
+    0.26,
+    0.19,
+    0.16,
+    0.13,
+    0.07,
+    0.02,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0.9,
+    0.92,
+    0.95,
+    0.88,
+    0.75,
+    0.7,
+    0.6,
+    0.45,
+    0.44,
+    0.39,
+    0.26,
+    0.23,
+    0.18,
+    0.08
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.8,
+     "truePeak": -1.29,
+     "duration": 0.19
+    },
+    {
+     "lufsMax": -17.69,
+     "truePeak": -1.35,
+     "duration": 0.19
+    },
+    {
+     "lufsMax": -17.77,
+     "truePeak": -1.4,
+     "duration": 0.19
+    },
+    {
+     "lufsMax": -17.36,
+     "truePeak": -1.26,
+     "duration": 0.19
+    }
+   ]
+  },
+  {
+   "name": "bolt-action",
+   "pack": "extras",
+   "id": "boltAction",
+   "cat": "shoot",
+   "desc": "Bolt action cycled",
+   "gain": 1.98,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.32,
+    "lufsMax": -17.4,
+    "duration": 0.25,
+    "centroid": 4868
+   },
+   "env": [
+    1,
+    1,
+    0.95,
+    0.76,
+    0.59,
+    0.55,
+    0.45,
+    0.37,
+    0.3,
+    0.29,
+    0.2,
+    0.15,
+    0.09,
+    0.01,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.26,
+    1,
+    1,
+    0.85,
+    0.78,
+    0.67,
+    0.56,
+    0.48,
+    0.41,
+    0.32,
+    0.23,
+    0.11
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.4,
+     "truePeak": -1.32,
+     "duration": 0.25
+    },
+    {
+     "lufsMax": -17.21,
+     "truePeak": -1.47,
+     "duration": 0.25
+    },
+    {
+     "lufsMax": -17.5,
+     "truePeak": -1.12,
+     "duration": 0.25
+    },
+    {
+     "lufsMax": -17.29,
+     "truePeak": -1.32,
+     "duration": 0.25
+    }
+   ]
+  },
+  {
+   "name": "pump-action",
+   "pack": "extras",
+   "id": "pumpAction",
+   "cat": "shoot",
+   "desc": "Shotgun pump action",
+   "gain": 2,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.43,
+    "lufsMax": -18.01,
+    "duration": 0.29,
+    "centroid": 4190
+   },
+   "env": [
+    1,
+    0.85,
+    0.94,
+    0.66,
+    0.58,
+    0.4,
+    0.38,
+    0.31,
+    0.24,
+    0.15,
+    0.11,
+    0.04,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0.89,
+    0.91,
+    0.84,
+    0.64,
+    0.6,
+    0.45,
+    0.32,
+    0.23,
+    0.12
+   ],
+   "takes": [
+    {
+     "lufsMax": -18.01,
+     "truePeak": -1.43,
+     "duration": 0.29
+    },
+    {
+     "lufsMax": -18.29,
+     "truePeak": -1.44,
+     "duration": 0.29
+    },
+    {
+     "lufsMax": -18.36,
+     "truePeak": -1.4,
+     "duration": 0.29
+    },
+    {
+     "lufsMax": -17.93,
+     "truePeak": -1.43,
+     "duration": 0.29
+    }
+   ]
+  },
+  {
+   "name": "weapon-equip",
+   "pack": "extras",
+   "id": "weaponEquip",
+   "cat": "shoot",
+   "desc": "Weapon equipped and readied",
+   "gain": 1.25,
+   "limited": true,
+   "m": {
+    "peak": -1.98,
+    "truePeak": -1.93,
+    "lufsMax": -20.38,
+    "duration": 0.17,
+    "centroid": 4664
+   },
+   "env": [
+    0.97,
+    0.81,
+    0.86,
+    0.79,
+    0.62,
+    0.59,
+    0.43,
+    0.45,
+    0.42,
+    0.41,
+    0.33,
+    0.27,
+    0.26,
+    0.21,
+    0.2,
+    0.17,
+    0.13,
+    0.1,
+    0.06,
+    0.03,
+    0,
+    0,
+    0,
+    0.59,
+    1,
+    0.79,
+    0.77,
+    0.76,
+    0.61,
+    0.67,
+    0.53,
+    0.49,
+    0.44,
+    0.4,
+    0.35,
+    0.28,
+    0.25,
+    0.16,
+    0.12,
+    0.08
+   ],
+   "takes": [
+    {
+     "lufsMax": -20.38,
+     "truePeak": -1.93,
+     "duration": 0.17
+    },
+    {
+     "lufsMax": -20.61,
+     "truePeak": -2.71,
+     "duration": 0.17
+    },
+    {
+     "lufsMax": -20.34,
+     "truePeak": -1.22,
+     "duration": 0.17
+    },
+    {
+     "lufsMax": -20.47,
+     "truePeak": -3.25,
+     "duration": 0.17
+    }
+   ]
+  },
+  {
+   "name": "grenade-pin",
+   "pack": "extras",
+   "id": "grenadePin",
+   "cat": "shoot",
+   "desc": "Grenade pin pulled",
+   "gain": 1.98,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.01,
+    "lufsMax": -17.22,
+    "duration": 0.21,
+    "centroid": 5562
+   },
+   "env": [
+    1,
+    1,
+    0.83,
+    0.81,
+    0.72,
+    0.71,
+    0.52,
+    0.46,
+    0.42,
+    0.36,
+    0.28,
+    0.23,
+    0.2,
+    0.15,
+    0.1,
+    0.05,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0.92,
+    0.83,
+    0.7,
+    0.66,
+    0.59,
+    0.48,
+    0.43,
+    0.32,
+    0.26,
+    0.18,
+    0.08
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.22,
+     "truePeak": -1.01,
+     "duration": 0.21
+    },
+    {
+     "lufsMax": -17.21,
+     "truePeak": -1.22,
+     "duration": 0.21
+    },
+    {
+     "lufsMax": -17.06,
+     "truePeak": -1.06,
+     "duration": 0.21
+    },
+    {
+     "lufsMax": -17.17,
+     "truePeak": -1.45,
+     "duration": 0.21
+    }
+   ]
+  },
+  {
+   "name": "bullet-impact-metal",
+   "pack": "extras",
+   "id": "bulletImpactMetal",
+   "cat": "shoot",
+   "desc": "Bullet impact on metal",
+   "gain": 1.17,
+   "limited": true,
+   "m": {
+    "peak": -3.56,
+    "truePeak": -3.31,
+    "lufsMax": -20.88,
+    "duration": 0.11,
+    "centroid": 6797
+   },
+   "env": [
+    1,
+    0.96,
+    0.93,
+    0.81,
+    0.71,
+    0.74,
+    0.76,
+    0.59,
+    0.57,
+    0.56,
+    0.53,
+    0.49,
+    0.41,
+    0.38,
+    0.72,
+    0.86,
+    0.86,
+    0.85,
+    0.96,
+    0.74,
+    0.72,
+    0.76,
+    0.72,
+    0.63,
+    0.61,
+    0.56,
+    0.53,
+    0.47,
+    0.45,
+    0.42,
+    0.34,
+    0.35,
+    0.26,
+    0.28,
+    0.2,
+    0.2,
+    0.14,
+    0.14,
+    0.09,
+    0.04
+   ],
+   "takes": [
+    {
+     "lufsMax": -20.88,
+     "truePeak": -3.31,
+     "duration": 0.11
+    },
+    {
+     "lufsMax": -20.85,
+     "truePeak": -2.74,
+     "duration": 0.11
+    },
+    {
+     "lufsMax": -20.88,
+     "truePeak": -2.78,
+     "duration": 0.11
+    },
+    {
+     "lufsMax": -20.91,
+     "truePeak": -3.31,
+     "duration": 0.11
+    }
+   ]
+  },
+  {
+   "name": "bullet-impact-stone",
+   "pack": "extras",
+   "id": "bulletImpactStone",
+   "cat": "shoot",
+   "desc": "Bullet impact on stone",
+   "gain": 1.77,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.19,
+    "lufsMax": -17.76,
+    "duration": 0.1,
+    "centroid": 5183
+   },
+   "env": [
+    1,
+    1,
+    0.88,
+    1,
+    0.95,
+    0.78,
+    0.77,
+    0.74,
+    0.57,
+    0.61,
+    0.58,
+    0.49,
+    0.59,
+    0.97,
+    1,
+    0.89,
+    1,
+    0.86,
+    0.99,
+    0.76,
+    0.82,
+    0.71,
+    0.71,
+    0.61,
+    0.6,
+    0.66,
+    0.58,
+    0.43,
+    0.47,
+    0.44,
+    0.41,
+    0.35,
+    0.32,
+    0.29,
+    0.21,
+    0.23,
+    0.16,
+    0.13,
+    0.11,
+    0.04
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.76,
+     "truePeak": -1.19,
+     "duration": 0.1
+    },
+    {
+     "lufsMax": -17.77,
+     "truePeak": -1.41,
+     "duration": 0.1
+    },
+    {
+     "lufsMax": -17.81,
+     "truePeak": -1.46,
+     "duration": 0.11
+    },
+    {
+     "lufsMax": -17.63,
+     "truePeak": -1.22,
+     "duration": 0.1
+    }
+   ]
+  },
+  {
    "name": "laser",
    "id": "laser",
    "cat": "shoot",
@@ -18102,6 +22182,2646 @@
      "lufsMax": -16.98,
      "truePeak": -8.88,
      "duration": 0.57
+    }
+   ]
+  },
+  {
+   "name": "tower-slime-hop",
+   "pack": "enemies",
+   "id": "towerSlimeHop",
+   "cat": "creature",
+   "desc": "Tower Slime / Elastic bounce",
+   "gain": 0.731,
+   "limited": false,
+   "m": {
+    "peak": -2.59,
+    "truePeak": -2.56,
+    "lufsMax": -16.77,
+    "duration": 0.17,
+    "centroid": 664
+   },
+   "env": [
+    0.83,
+    0.97,
+    0.93,
+    0.87,
+    0.84,
+    0.79,
+    0.76,
+    0.72,
+    0.7,
+    0.66,
+    0.62,
+    0.59,
+    0.57,
+    0.54,
+    0.51,
+    0.49,
+    0.45,
+    0.43,
+    0.99,
+    1,
+    0.96,
+    0.88,
+    0.81,
+    0.77,
+    0.66,
+    0.58,
+    0.59,
+    0.5,
+    0.5,
+    0.43,
+    0.39,
+    0.35,
+    0.32,
+    0.28,
+    0.25,
+    0.22,
+    0.19,
+    0.16,
+    0.12,
+    0.06
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.77,
+     "truePeak": -2.56,
+     "duration": 0.17
+    },
+    {
+     "lufsMax": -17.24,
+     "truePeak": -3.09,
+     "duration": 0.16
+    },
+    {
+     "lufsMax": -17.03,
+     "truePeak": -1.57,
+     "duration": 0.17
+    },
+    {
+     "lufsMax": -16.98,
+     "truePeak": -1.56,
+     "duration": 0.16
+    }
+   ]
+  },
+  {
+   "name": "tower-slime-hit",
+   "pack": "enemies",
+   "id": "towerSlimeHit",
+   "cat": "creature",
+   "desc": "Tower Slime / Wet squish",
+   "gain": 0.991,
+   "limited": false,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.3,
+    "lufsMax": -17.01,
+    "duration": 0.13,
+    "centroid": 2565
+   },
+   "env": [
+    1,
+    1,
+    1,
+    1,
+    0.96,
+    1,
+    0.94,
+    0.85,
+    0.83,
+    0.84,
+    0.77,
+    0.76,
+    0.69,
+    0.66,
+    0.67,
+    0.67,
+    0.57,
+    0.54,
+    0.52,
+    0.52,
+    0.47,
+    0.46,
+    0.42,
+    0.42,
+    0.37,
+    0.37,
+    0.35,
+    0.31,
+    0.3,
+    0.27,
+    0.27,
+    0.25,
+    0.23,
+    0.2,
+    0.19,
+    0.16,
+    0.13,
+    0.13,
+    0.08,
+    0.07
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.01,
+     "truePeak": -1.3,
+     "duration": 0.13
+    },
+    {
+     "lufsMax": -17.27,
+     "truePeak": -1.28,
+     "duration": 0.13
+    },
+    {
+     "lufsMax": -16.92,
+     "truePeak": -1.26,
+     "duration": 0.14
+    },
+    {
+     "lufsMax": -17.39,
+     "truePeak": -1.26,
+     "duration": 0.13
+    }
+   ]
+  },
+  {
+   "name": "tower-slime-pop",
+   "pack": "enemies",
+   "id": "towerSlimePop",
+   "cat": "creature",
+   "desc": "Tower Slime / Burst into droplets",
+   "gain": 0.609,
+   "limited": false,
+   "m": {
+    "peak": -4.01,
+    "truePeak": -3.97,
+    "lufsMax": -17,
+    "duration": 0.24,
+    "centroid": 1294
+   },
+   "env": [
+    0.97,
+    0.91,
+    0.81,
+    0.71,
+    0.62,
+    0.54,
+    0.47,
+    0.4,
+    0.34,
+    0.95,
+    0.93,
+    0.79,
+    0.71,
+    0.62,
+    0.54,
+    0.46,
+    0.41,
+    0.34,
+    0.96,
+    0.94,
+    0.8,
+    0.71,
+    0.63,
+    0.54,
+    0.47,
+    0.41,
+    0.34,
+    1,
+    0.93,
+    0.79,
+    0.73,
+    0.62,
+    0.54,
+    0.47,
+    0.4,
+    0.35,
+    0.29,
+    0.23,
+    0.18,
+    0.12
+   ],
+   "takes": [
+    {
+     "lufsMax": -17,
+     "truePeak": -3.97,
+     "duration": 0.24
+    },
+    {
+     "lufsMax": -17.02,
+     "truePeak": -4.42,
+     "duration": 0.24
+    },
+    {
+     "lufsMax": -16.98,
+     "truePeak": -4.2,
+     "duration": 0.24
+    },
+    {
+     "lufsMax": -16.99,
+     "truePeak": -3.87,
+     "duration": 0.24
+    }
+   ]
+  },
+  {
+   "name": "bone-runner-step",
+   "pack": "enemies",
+   "id": "boneRunnerStep",
+   "cat": "creature",
+   "desc": "Bone Runner / Dry bone clatter",
+   "gain": 0.531,
+   "limited": true,
+   "m": {
+    "peak": -1.49,
+    "truePeak": -1.21,
+    "lufsMax": -25.29,
+    "duration": 0.09,
+    "centroid": 3366
+   },
+   "env": [
+    0.91,
+    0.8,
+    0.58,
+    0.61,
+    0.44,
+    0.49,
+    0.37,
+    0.36,
+    0.32,
+    0.26,
+    0.24,
+    0.23,
+    0.2,
+    0.21,
+    0.13,
+    0.18,
+    1,
+    0.85,
+    0.65,
+    0.55,
+    0.48,
+    0.4,
+    0.34,
+    0.3,
+    0.26,
+    0.22,
+    0.2,
+    0.17,
+    0.14,
+    0.13,
+    0.11,
+    0.09,
+    0.08,
+    0.07,
+    0.06,
+    0.05,
+    0.04,
+    0.04,
+    0.03,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -25.29,
+     "truePeak": -1.21,
+     "duration": 0.09
+    },
+    {
+     "lufsMax": -25.48,
+     "truePeak": -2.46,
+     "duration": 0.09
+    },
+    {
+     "lufsMax": -25.43,
+     "truePeak": -3.81,
+     "duration": 0.09
+    },
+    {
+     "lufsMax": -25.48,
+     "truePeak": -2.29,
+     "duration": 0.09
+    }
+   ]
+  },
+  {
+   "name": "bone-runner-slash",
+   "pack": "enemies",
+   "id": "boneRunnerSlash",
+   "cat": "creature",
+   "desc": "Bone Runner / Contact slash",
+   "gain": 0.484,
+   "limited": true,
+   "m": {
+    "peak": -3.67,
+    "truePeak": -2.59,
+    "lufsMax": -24.45,
+    "duration": 0.19,
+    "centroid": 5332
+   },
+   "env": [
+    0.25,
+    0.31,
+    0.36,
+    0.36,
+    0.33,
+    0.34,
+    0.29,
+    0.26,
+    0.31,
+    0.26,
+    0.27,
+    0.25,
+    0.27,
+    0.23,
+    0.26,
+    0.27,
+    0.22,
+    0.21,
+    0.95,
+    1,
+    0.78,
+    0.64,
+    0.54,
+    0.43,
+    0.38,
+    0.31,
+    0.27,
+    0.23,
+    0.2,
+    0.18,
+    0.14,
+    0.13,
+    0.11,
+    0.09,
+    0.07,
+    0.06,
+    0.05,
+    0.04,
+    0.03,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -24.45,
+     "truePeak": -2.59,
+     "duration": 0.19
+    },
+    {
+     "lufsMax": -24.76,
+     "truePeak": -1.2,
+     "duration": 0.18
+    },
+    {
+     "lufsMax": -24.4,
+     "truePeak": -1.97,
+     "duration": 0.19
+    },
+    {
+     "lufsMax": -24.66,
+     "truePeak": -2.8,
+     "duration": 0.18
+    }
+   ]
+  },
+  {
+   "name": "bone-runner-collapse",
+   "pack": "enemies",
+   "id": "boneRunnerCollapse",
+   "cat": "creature",
+   "desc": "Bone Runner / Scattered bones",
+   "gain": 0.449,
+   "limited": true,
+   "m": {
+    "peak": -1.59,
+    "truePeak": -1.19,
+    "lufsMax": -20.75,
+    "duration": 0.52,
+    "centroid": 2082
+   },
+   "env": [
+    0.85,
+    0.52,
+    1,
+    0.53,
+    0.33,
+    0.21,
+    0.13,
+    0.08,
+    0.91,
+    0.55,
+    0.31,
+    0.21,
+    0.13,
+    0.08,
+    0.05,
+    0.03,
+    0.02,
+    0.01,
+    0.93,
+    0.56,
+    0.32,
+    0.22,
+    0.13,
+    0.09,
+    0.05,
+    0.03,
+    0.02,
+    0.01,
+    0,
+    0,
+    0,
+    0,
+    0.85,
+    0.56,
+    0.36,
+    0.23,
+    0.14,
+    0.09,
+    0.05,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -20.75,
+     "truePeak": -1.19,
+     "duration": 0.52
+    },
+    {
+     "lufsMax": -20.82,
+     "truePeak": -2.32,
+     "duration": 0.51
+    },
+    {
+     "lufsMax": -20.79,
+     "truePeak": -2.43,
+     "duration": 0.52
+    },
+    {
+     "lufsMax": -20.75,
+     "truePeak": -2.53,
+     "duration": 0.51
+    }
+   ]
+  },
+  {
+   "name": "rift-oculus-focus",
+   "pack": "enemies",
+   "id": "riftOculusFocus",
+   "cat": "creature",
+   "desc": "Rift Oculus / Beam warning, 1.15 s",
+   "gain": 0.203,
+   "limited": false,
+   "m": {
+    "peak": -8.52,
+    "truePeak": -7.71,
+    "lufsMax": -16.77,
+    "duration": 1.15,
+    "centroid": 3569
+   },
+   "env": [
+    0.14,
+    0.16,
+    0.15,
+    0.16,
+    0.27,
+    0.38,
+    0.42,
+    0.4,
+    0.32,
+    0.27,
+    0.44,
+    0.58,
+    0.57,
+    0.47,
+    0.29,
+    0.52,
+    0.68,
+    0.67,
+    0.51,
+    0.45,
+    0.7,
+    0.76,
+    0.66,
+    0.41,
+    0.72,
+    0.83,
+    0.74,
+    0.45,
+    0.8,
+    0.9,
+    0.76,
+    0.59,
+    0.92,
+    0.95,
+    0.7,
+    0.79,
+    1,
+    0.92,
+    0.59,
+    0.6
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.77,
+     "truePeak": -7.71,
+     "duration": 1.15
+    },
+    {
+     "lufsMax": -17.21,
+     "truePeak": -7.07,
+     "duration": 1.15
+    },
+    {
+     "lufsMax": -16.88,
+     "truePeak": -7.7,
+     "duration": 1.15
+    },
+    {
+     "lufsMax": -17.11,
+     "truePeak": -7.2,
+     "duration": 1.15
+    }
+   ]
+  },
+  {
+   "name": "rift-oculus-beam",
+   "pack": "enemies",
+   "id": "riftOculusBeam",
+   "cat": "creature",
+   "desc": "Rift Oculus / Beam release",
+   "gain": 0.621,
+   "limited": false,
+   "m": {
+    "peak": -4.59,
+    "truePeak": -3.02,
+    "lufsMax": -17.13,
+    "duration": 0.29,
+    "centroid": 6320
+   },
+   "env": [
+    0.97,
+    1,
+    0.97,
+    0.99,
+    0.92,
+    0.89,
+    0.87,
+    0.79,
+    0.79,
+    0.77,
+    0.69,
+    0.71,
+    0.66,
+    0.6,
+    0.6,
+    0.55,
+    0.55,
+    0.54,
+    0.51,
+    0.46,
+    0.44,
+    0.43,
+    0.41,
+    0.39,
+    0.37,
+    0.35,
+    0.33,
+    0.31,
+    0.3,
+    0.28,
+    0.26,
+    0.25,
+    0.22,
+    0.21,
+    0.19,
+    0.17,
+    0.15,
+    0.12,
+    0.11,
+    0.07
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.13,
+     "truePeak": -3.02,
+     "duration": 0.29
+    },
+    {
+     "lufsMax": -17.03,
+     "truePeak": -2.7,
+     "duration": 0.31
+    },
+    {
+     "lufsMax": -16.92,
+     "truePeak": -3.18,
+     "duration": 0.3
+    },
+    {
+     "lufsMax": -16.9,
+     "truePeak": -2.01,
+     "duration": 0.31
+    }
+   ]
+  },
+  {
+   "name": "rift-oculus-recoil",
+   "pack": "enemies",
+   "id": "riftOculusRecoil",
+   "cat": "creature",
+   "desc": "Rift Oculus / Pupil flinch",
+   "gain": 0.866,
+   "limited": false,
+   "m": {
+    "peak": -1.53,
+    "truePeak": -1.43,
+    "lufsMax": -17.06,
+    "duration": 0.13,
+    "centroid": 2037
+   },
+   "env": [
+    0.98,
+    0.97,
+    0.92,
+    0.88,
+    0.83,
+    0.79,
+    0.75,
+    0.71,
+    0.68,
+    0.64,
+    0.6,
+    0.57,
+    0.54,
+    0.5,
+    0.92,
+    0.97,
+    1,
+    0.95,
+    0.81,
+    0.85,
+    0.75,
+    0.69,
+    0.69,
+    0.6,
+    0.55,
+    0.55,
+    0.5,
+    0.43,
+    0.42,
+    0.4,
+    0.36,
+    0.32,
+    0.3,
+    0.27,
+    0.24,
+    0.21,
+    0.19,
+    0.16,
+    0.13,
+    0.08
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.06,
+     "truePeak": -1.43,
+     "duration": 0.13
+    },
+    {
+     "lufsMax": -17.03,
+     "truePeak": -1.45,
+     "duration": 0.12
+    },
+    {
+     "lufsMax": -17.04,
+     "truePeak": -1.41,
+     "duration": 0.13
+    },
+    {
+     "lufsMax": -17.25,
+     "truePeak": -1.42,
+     "duration": 0.12
+    }
+   ]
+  },
+  {
+   "name": "shield-brute-step",
+   "pack": "enemies",
+   "id": "shieldBruteStep",
+   "cat": "creature",
+   "desc": "Shield Brute / Heavy armored step",
+   "gain": 0.661,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.45,
+    "lufsMax": -19.41,
+    "duration": 0.19,
+    "centroid": 598
+   },
+   "env": [
+    0.73,
+    0.87,
+    0.83,
+    0.8,
+    0.75,
+    1,
+    0.81,
+    0.74,
+    0.67,
+    0.69,
+    0.66,
+    0.6,
+    0.57,
+    0.56,
+    0.52,
+    0.49,
+    0.46,
+    0.43,
+    0.4,
+    0.4,
+    0.37,
+    0.35,
+    0.33,
+    0.33,
+    0.3,
+    0.27,
+    0.28,
+    0.25,
+    0.23,
+    0.22,
+    0.2,
+    0.2,
+    0.17,
+    0.17,
+    0.14,
+    0.13,
+    0.11,
+    0.1,
+    0.08,
+    0.06
+   ],
+   "takes": [
+    {
+     "lufsMax": -19.41,
+     "truePeak": -1.45,
+     "duration": 0.19
+    },
+    {
+     "lufsMax": -18.76,
+     "truePeak": -1.48,
+     "duration": 0.2
+    },
+    {
+     "lufsMax": -18.77,
+     "truePeak": -1.45,
+     "duration": 0.2
+    },
+    {
+     "lufsMax": -19.16,
+     "truePeak": -1.44,
+     "duration": 0.2
+    }
+   ]
+  },
+  {
+   "name": "shield-brute-block",
+   "pack": "enemies",
+   "id": "shieldBruteBlock",
+   "cat": "creature",
+   "desc": "Shield Brute / Frontal shield block",
+   "gain": 0.482,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.12,
+    "lufsMax": -20.7,
+    "duration": 0.29,
+    "centroid": 3453
+   },
+   "env": [
+    1,
+    0.98,
+    0.85,
+    0.81,
+    0.69,
+    0.61,
+    0.56,
+    0.46,
+    0.43,
+    0.41,
+    0.34,
+    0.33,
+    0.3,
+    0.26,
+    0.24,
+    0.21,
+    0.2,
+    0.18,
+    0.16,
+    0.15,
+    0.14,
+    0.13,
+    0.12,
+    0.11,
+    0.1,
+    0.09,
+    0.08,
+    0.07,
+    0.07,
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.04,
+    0.04,
+    0.03,
+    0.03,
+    0.03,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -20.7,
+     "truePeak": -1.12,
+     "duration": 0.29
+    },
+    {
+     "lufsMax": -20.9,
+     "truePeak": -1.09,
+     "duration": 0.31
+    },
+    {
+     "lufsMax": -20.27,
+     "truePeak": -1.3,
+     "duration": 0.3
+    },
+    {
+     "lufsMax": -20.13,
+     "truePeak": -1.09,
+     "duration": 0.31
+    }
+   ]
+  },
+  {
+   "name": "shield-brute-bash",
+   "pack": "enemies",
+   "id": "shieldBruteBash",
+   "cat": "creature",
+   "desc": "Shield Brute / Shield slam",
+   "gain": 0.55,
+   "limited": true,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.47,
+    "lufsMax": -17.41,
+    "duration": 0.39,
+    "centroid": 1663
+   },
+   "env": [
+    0.27,
+    0.3,
+    0.31,
+    0.27,
+    0.23,
+    0.24,
+    0.22,
+    0.25,
+    0.18,
+    0.22,
+    0.16,
+    0.81,
+    1,
+    0.91,
+    0.96,
+    0.89,
+    0.57,
+    0.65,
+    0.56,
+    0.54,
+    0.48,
+    0.42,
+    0.42,
+    0.35,
+    0.32,
+    0.27,
+    0.25,
+    0.23,
+    0.2,
+    0.16,
+    0.14,
+    0.12,
+    0.1,
+    0.06,
+    0.05,
+    0.04,
+    0.04,
+    0.03,
+    0.03,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.41,
+     "truePeak": -1.47,
+     "duration": 0.39
+    },
+    {
+     "lufsMax": -17.89,
+     "truePeak": -1.47,
+     "duration": 0.39
+    },
+    {
+     "lufsMax": -19.94,
+     "truePeak": -4.57,
+     "duration": 0.39
+    },
+    {
+     "lufsMax": -19.43,
+     "truePeak": -5.3,
+     "duration": 0.38
+    }
+   ]
+  },
+  {
+   "name": "explosive-imp-sprint",
+   "pack": "enemies",
+   "id": "explosiveImpSprint",
+   "cat": "creature",
+   "desc": "Explosive Imp / Frantic squeals",
+   "gain": 0.889,
+   "limited": false,
+   "m": {
+    "peak": -1.59,
+    "truePeak": -1.27,
+    "lufsMax": -17.29,
+    "duration": 0.2,
+    "centroid": 2704
+   },
+   "env": [
+    1,
+    0.96,
+    0.87,
+    0.78,
+    0.7,
+    0.63,
+    0.57,
+    0.51,
+    0.45,
+    0.4,
+    0.35,
+    0.3,
+    0.26,
+    0.21,
+    0.17,
+    0.12,
+    0.06,
+    0.51,
+    1,
+    0.95,
+    0.89,
+    0.82,
+    0.76,
+    0.7,
+    0.65,
+    0.61,
+    0.56,
+    0.52,
+    0.48,
+    0.44,
+    0.4,
+    0.36,
+    0.33,
+    0.29,
+    0.26,
+    0.23,
+    0.2,
+    0.16,
+    0.13,
+    0.09
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.29,
+     "truePeak": -1.27,
+     "duration": 0.2
+    },
+    {
+     "lufsMax": -17.33,
+     "truePeak": -1.28,
+     "duration": 0.2
+    },
+    {
+     "lufsMax": -17.23,
+     "truePeak": -1.2,
+     "duration": 0.2
+    },
+    {
+     "lufsMax": -17.33,
+     "truePeak": -1.25,
+     "duration": 0.2
+    }
+   ]
+  },
+  {
+   "name": "explosive-imp-warning",
+   "pack": "enemies",
+   "id": "explosiveImpWarning",
+   "cat": "creature",
+   "desc": "Explosive Imp / Accelerating fuse",
+   "gain": 0.318,
+   "limited": false,
+   "m": {
+    "peak": -4.5,
+    "truePeak": -3.92,
+    "lufsMax": -16.98,
+    "duration": 0.59,
+    "centroid": 3746
+   },
+   "env": [
+    0.77,
+    0.54,
+    0.36,
+    0.26,
+    0.26,
+    0.29,
+    0.31,
+    0.33,
+    0.35,
+    0.37,
+    0.39,
+    0.86,
+    0.78,
+    0.6,
+    0.5,
+    0.47,
+    0.49,
+    0.5,
+    0.51,
+    0.53,
+    0.88,
+    0.78,
+    0.67,
+    0.61,
+    0.59,
+    0.6,
+    0.61,
+    0.94,
+    0.82,
+    0.72,
+    0.67,
+    0.68,
+    1,
+    0.84,
+    0.75,
+    0.99,
+    0.91,
+    0.82,
+    0.75,
+    0.39
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.98,
+     "truePeak": -3.92,
+     "duration": 0.59
+    },
+    {
+     "lufsMax": -17.02,
+     "truePeak": -4.05,
+     "duration": 0.59
+    },
+    {
+     "lufsMax": -16.99,
+     "truePeak": -3.94,
+     "duration": 0.59
+    },
+    {
+     "lufsMax": -16.97,
+     "truePeak": -3.45,
+     "duration": 0.59
+    }
+   ]
+  },
+  {
+   "name": "explosive-imp-burst",
+   "pack": "enemies",
+   "id": "explosiveImpBurst",
+   "cat": "creature",
+   "desc": "Explosive Imp / Volatile burst",
+   "gain": 0.578,
+   "limited": false,
+   "m": {
+    "peak": -2.77,
+    "truePeak": -2.19,
+    "lufsMax": -16.93,
+    "duration": 0.53,
+    "centroid": 4280
+   },
+   "env": [
+    0.98,
+    1,
+    0.93,
+    0.87,
+    0.81,
+    0.77,
+    0.75,
+    0.69,
+    0.64,
+    0.62,
+    0.53,
+    0.54,
+    0.51,
+    0.45,
+    0.44,
+    0.43,
+    0.44,
+    0.37,
+    0.34,
+    0.31,
+    0.29,
+    0.25,
+    0.24,
+    0.21,
+    0.21,
+    0.16,
+    0.14,
+    0.14,
+    0.11,
+    0.08,
+    0.08,
+    0.07,
+    0.07,
+    0.06,
+    0.05,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.93,
+     "truePeak": -2.19,
+     "duration": 0.53
+    },
+    {
+     "lufsMax": -17.15,
+     "truePeak": -2.33,
+     "duration": 0.52
+    },
+    {
+     "lufsMax": -16.84,
+     "truePeak": -1.21,
+     "duration": 0.53
+    },
+    {
+     "lufsMax": -17.13,
+     "truePeak": -2.56,
+     "duration": 0.51
+    }
+   ]
+  },
+  {
+   "name": "iron-monolith-march",
+   "pack": "enemies",
+   "id": "ironMonolithMarch",
+   "cat": "creature",
+   "desc": "Iron Monolith / Grinding stone",
+   "gain": 0.631,
+   "limited": true,
+   "m": {
+    "peak": -2.83,
+    "truePeak": -2.1,
+    "lufsMax": -18.32,
+    "duration": 0.45,
+    "centroid": 2771
+   },
+   "env": [
+    0.79,
+    1,
+    0.98,
+    0.95,
+    0.96,
+    0.9,
+    0.84,
+    0.78,
+    0.64,
+    0.77,
+    0.7,
+    0.7,
+    0.66,
+    0.63,
+    0.49,
+    0.59,
+    0.56,
+    0.54,
+    0.39,
+    0.5,
+    0.48,
+    0.44,
+    0.31,
+    0.43,
+    0.39,
+    0.36,
+    0.27,
+    0.33,
+    0.29,
+    0.2,
+    0.28,
+    0.24,
+    0.15,
+    0.22,
+    0.19,
+    0.12,
+    0.15,
+    0.12,
+    0.1,
+    0.07
+   ],
+   "takes": [
+    {
+     "lufsMax": -18.32,
+     "truePeak": -2.1,
+     "duration": 0.45
+    },
+    {
+     "lufsMax": -18.71,
+     "truePeak": -1.79,
+     "duration": 0.44
+    },
+    {
+     "lufsMax": -18.31,
+     "truePeak": -1.54,
+     "duration": 0.45
+    },
+    {
+     "lufsMax": -18.62,
+     "truePeak": -1.55,
+     "duration": 0.43
+    }
+   ]
+  },
+  {
+   "name": "iron-monolith-pulse",
+   "pack": "enemies",
+   "id": "ironMonolithPulse",
+   "cat": "creature",
+   "desc": "Iron Monolith / Exposed core heartbeat",
+   "gain": 0.436,
+   "limited": false,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.05,
+    "lufsMax": -17,
+    "duration": 0.54,
+    "centroid": 1376
+   },
+   "env": [
+    0.71,
+    0.66,
+    0.6,
+    0.55,
+    0.49,
+    0.45,
+    0.41,
+    0.36,
+    0.32,
+    0.29,
+    0.27,
+    0.23,
+    0.2,
+    0.72,
+    1,
+    0.92,
+    0.85,
+    0.73,
+    0.67,
+    0.58,
+    0.52,
+    0.48,
+    0.41,
+    0.38,
+    0.33,
+    0.29,
+    0.25,
+    0.22,
+    0.19,
+    0.16,
+    0.13,
+    0.11,
+    0.07,
+    0.06,
+    0.05,
+    0.04,
+    0.04,
+    0.03,
+    0.03,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -17,
+     "truePeak": -1.05,
+     "duration": 0.54
+    },
+    {
+     "lufsMax": -17.1,
+     "truePeak": -1.08,
+     "duration": 0.53
+    },
+    {
+     "lufsMax": -17.09,
+     "truePeak": -1.08,
+     "duration": 0.54
+    },
+    {
+     "lufsMax": -17.15,
+     "truePeak": -1.06,
+     "duration": 0.53
+    }
+   ]
+  },
+  {
+   "name": "iron-monolith-break",
+   "pack": "enemies",
+   "id": "ironMonolithBreak",
+   "cat": "creature",
+   "desc": "Iron Monolith / Plates falling apart",
+   "gain": 0.563,
+   "limited": false,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.42,
+    "lufsMax": -17.12,
+    "duration": 0.5,
+    "centroid": 2817
+   },
+   "env": [
+    1,
+    0.93,
+    0.81,
+    0.76,
+    0.66,
+    0.65,
+    0.59,
+    0.51,
+    0.46,
+    0.44,
+    0.41,
+    0.35,
+    0.36,
+    0.31,
+    0.28,
+    0.28,
+    0.62,
+    1,
+    0.78,
+    0.62,
+    0.55,
+    0.47,
+    0.37,
+    0.32,
+    0.29,
+    0.25,
+    0.2,
+    0.18,
+    0.15,
+    0.13,
+    0.11,
+    0.1,
+    0.08,
+    0.06,
+    0.05,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.12,
+     "truePeak": -1.42,
+     "duration": 0.5
+    },
+    {
+     "lufsMax": -16.99,
+     "truePeak": -1.43,
+     "duration": 0.51
+    },
+    {
+     "lufsMax": -17.03,
+     "truePeak": -1.45,
+     "duration": 0.5
+    },
+    {
+     "lufsMax": -17.06,
+     "truePeak": -1.41,
+     "duration": 0.51
+    }
+   ]
+  },
+  {
+   "name": "frost-weaver-cast",
+   "pack": "enemies",
+   "id": "frostWeaverCast",
+   "cat": "creature",
+   "desc": "Frost Weaver / Twin ice bolts",
+   "gain": 0.424,
+   "limited": true,
+   "m": {
+    "peak": -2.73,
+    "truePeak": -1.21,
+    "lufsMax": -17.69,
+    "duration": 0.4,
+    "centroid": 6789
+   },
+   "env": [
+    0.97,
+    0.81,
+    0.76,
+    0.63,
+    0.57,
+    0.51,
+    0.43,
+    0.43,
+    0.35,
+    0.32,
+    0.27,
+    0.23,
+    0.42,
+    1,
+    0.84,
+    0.8,
+    0.68,
+    0.56,
+    0.52,
+    0.44,
+    0.37,
+    0.33,
+    0.28,
+    0.24,
+    0.23,
+    0.18,
+    0.16,
+    0.14,
+    0.12,
+    0.1,
+    0.09,
+    0.08,
+    0.07,
+    0.06,
+    0.05,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.69,
+     "truePeak": -1.21,
+     "duration": 0.4
+    },
+    {
+     "lufsMax": -17.6,
+     "truePeak": -1.31,
+     "duration": 0.4
+    },
+    {
+     "lufsMax": -17.64,
+     "truePeak": -1.6,
+     "duration": 0.41
+    },
+    {
+     "lufsMax": -17.6,
+     "truePeak": -1.65,
+     "duration": 0.4
+    }
+   ]
+  },
+  {
+   "name": "frost-weaver-blink",
+   "pack": "enemies",
+   "id": "frostWeaverBlink",
+   "cat": "creature",
+   "desc": "Frost Weaver / Crystal collapse",
+   "gain": 0.34,
+   "limited": true,
+   "m": {
+    "peak": -2.97,
+    "truePeak": -1.85,
+    "lufsMax": -20.66,
+    "duration": 0.3,
+    "centroid": 3872
+   },
+   "env": [
+    0.13,
+    0.19,
+    0.24,
+    0.27,
+    0.31,
+    0.33,
+    0.36,
+    0.39,
+    0.41,
+    0.43,
+    0.45,
+    0.47,
+    0.49,
+    0.51,
+    0.52,
+    0.55,
+    0.57,
+    0.58,
+    0.59,
+    0.6,
+    0.62,
+    0.64,
+    0.66,
+    0.67,
+    0.68,
+    1,
+    0.77,
+    0.56,
+    0.43,
+    0.32,
+    0.24,
+    0.2,
+    0.15,
+    0.13,
+    0.1,
+    0.08,
+    0.06,
+    0.05,
+    0.04,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -20.66,
+     "truePeak": -1.85,
+     "duration": 0.3
+    },
+    {
+     "lufsMax": -20.74,
+     "truePeak": -1.19,
+     "duration": 0.3
+    },
+    {
+     "lufsMax": -20.59,
+     "truePeak": -2.31,
+     "duration": 0.3
+    },
+    {
+     "lufsMax": -20.65,
+     "truePeak": -1.98,
+     "duration": 0.3
+    }
+   ]
+  },
+  {
+   "name": "frost-weaver-shatter",
+   "pack": "enemies",
+   "id": "frostWeaverShatter",
+   "cat": "creature",
+   "desc": "Frost Weaver / Ice fragments",
+   "gain": 0.343,
+   "limited": false,
+   "m": {
+    "peak": -3.87,
+    "truePeak": -2.16,
+    "lufsMax": -16.95,
+    "duration": 0.34,
+    "centroid": 7199
+   },
+   "env": [
+    0.93,
+    0.84,
+    0.74,
+    0.62,
+    0.57,
+    1,
+    0.78,
+    0.76,
+    0.62,
+    0.57,
+    1,
+    0.83,
+    0.72,
+    0.63,
+    0.51,
+    0.89,
+    0.84,
+    0.74,
+    0.63,
+    0.58,
+    0.46,
+    0.41,
+    0.36,
+    0.32,
+    0.29,
+    0.25,
+    0.21,
+    0.17,
+    0.18,
+    0.15,
+    0.14,
+    0.11,
+    0.09,
+    0.08,
+    0.07,
+    0.06,
+    0.05,
+    0.04,
+    0.03,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.95,
+     "truePeak": -2.16,
+     "duration": 0.34
+    },
+    {
+     "lufsMax": -17.11,
+     "truePeak": -2.54,
+     "duration": 0.33
+    },
+    {
+     "lufsMax": -16.85,
+     "truePeak": -2.71,
+     "duration": 0.35
+    },
+    {
+     "lufsMax": -17.05,
+     "truePeak": -2.75,
+     "duration": 0.34
+    }
+   ]
+  },
+  {
+   "name": "cylinder-warden-warning",
+   "pack": "enemies",
+   "id": "cylinderWardenWarning",
+   "cat": "creature",
+   "desc": "Cylinder Warden / Stomp windup",
+   "gain": 0.4,
+   "limited": false,
+   "m": {
+    "peak": -3.53,
+    "truePeak": -3.47,
+    "lufsMax": -17.03,
+    "duration": 1.4,
+    "centroid": 906
+   },
+   "env": [
+    1,
+    0.61,
+    0.43,
+    0.41,
+    0.45,
+    0.48,
+    0.52,
+    0.55,
+    0.56,
+    0.62,
+    0.68,
+    0.67,
+    0.73,
+    0.77,
+    0.78,
+    0.79,
+    0.8,
+    0.41,
+    0.36,
+    0.28,
+    0.27,
+    0.26,
+    0.19,
+    0.21,
+    0.16,
+    0.15,
+    0.12,
+    0.13,
+    0.09,
+    0.09,
+    0.08,
+    0.06,
+    0.06,
+    0.05,
+    0.04,
+    0.04,
+    0.03,
+    0.03,
+    0.03,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.03,
+     "truePeak": -3.47,
+     "duration": 1.4
+    },
+    {
+     "lufsMax": -16.96,
+     "truePeak": -5.62,
+     "duration": 1.4
+    },
+    {
+     "lufsMax": -17.03,
+     "truePeak": -6.58,
+     "duration": 1.4
+    },
+    {
+     "lufsMax": -16.98,
+     "truePeak": -4.47,
+     "duration": 1.39
+    }
+   ]
+  },
+  {
+   "name": "cylinder-warden-stomp",
+   "pack": "enemies",
+   "id": "cylinderWardenStomp",
+   "cat": "creature",
+   "desc": "Cylinder Warden / Shockwave ring",
+   "gain": 0.458,
+   "limited": false,
+   "m": {
+    "peak": -1.91,
+    "truePeak": -1.9,
+    "lufsMax": -17.65,
+    "duration": 1.01,
+    "centroid": 1500
+   },
+   "env": [
+    1,
+    0.91,
+    0.74,
+    0.63,
+    0.54,
+    0.53,
+    0.53,
+    0.51,
+    0.46,
+    0.43,
+    0.33,
+    0.38,
+    0.38,
+    0.3,
+    0.3,
+    0.18,
+    0.21,
+    0.16,
+    0.19,
+    0.19,
+    0.16,
+    0.12,
+    0.11,
+    0.1,
+    0.07,
+    0.09,
+    0.05,
+    0.06,
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.04,
+    0.04,
+    0.04,
+    0.03,
+    0.03,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.65,
+     "truePeak": -1.9,
+     "duration": 1.01
+    },
+    {
+     "lufsMax": -17.32,
+     "truePeak": -1.49,
+     "duration": 1.07
+    },
+    {
+     "lufsMax": -16.55,
+     "truePeak": -1.47,
+     "duration": 1.01
+    },
+    {
+     "lufsMax": -16.67,
+     "truePeak": -1.58,
+     "duration": 1.01
+    }
+   ]
+  },
+  {
+   "name": "cylinder-warden-fury",
+   "pack": "enemies",
+   "id": "cylinderWardenFury",
+   "cat": "creature",
+   "desc": "Cylinder Warden / Double shockwave",
+   "gain": 0.436,
+   "limited": false,
+   "m": {
+    "peak": -2.34,
+    "truePeak": -2.33,
+    "lufsMax": -17.66,
+    "duration": 1.4,
+    "centroid": 1496
+   },
+   "env": [
+    1,
+    0.91,
+    0.63,
+    0.54,
+    0.53,
+    0.51,
+    0.46,
+    0.35,
+    0.38,
+    0.32,
+    0.3,
+    0.92,
+    0.9,
+    0.59,
+    0.59,
+    0.56,
+    0.5,
+    0.5,
+    0.39,
+    0.38,
+    0.32,
+    0.29,
+    0.18,
+    0.19,
+    0.2,
+    0.18,
+    0.12,
+    0.11,
+    0.08,
+    0.08,
+    0.06,
+    0.06,
+    0.06,
+    0.05,
+    0.04,
+    0.04,
+    0.03,
+    0.03,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.66,
+     "truePeak": -2.33,
+     "duration": 1.4
+    },
+    {
+     "lufsMax": -17.13,
+     "truePeak": -1.49,
+     "duration": 1.39
+    },
+    {
+     "lufsMax": -16.42,
+     "truePeak": -1.48,
+     "duration": 1.39
+    },
+    {
+     "lufsMax": -16.89,
+     "truePeak": -1.8,
+     "duration": 1.4
+    }
+   ]
+  },
+  {
+   "name": "cylinder-warden-fan",
+   "pack": "enemies",
+   "id": "cylinderWardenFan",
+   "cat": "creature",
+   "desc": "Cylinder Warden / Ricocheting fan",
+   "gain": 0.506,
+   "limited": false,
+   "m": {
+    "peak": -2.01,
+    "truePeak": -1.77,
+    "lufsMax": -16.93,
+    "duration": 0.94,
+    "centroid": 2283
+   },
+   "env": [
+    0.77,
+    0.67,
+    0.92,
+    1,
+    0.94,
+    0.77,
+    0.65,
+    0.53,
+    0.48,
+    0.39,
+    0.39,
+    0.33,
+    0.26,
+    0.26,
+    0.26,
+    0.25,
+    0.21,
+    0.17,
+    0.16,
+    0.13,
+    0.14,
+    0.11,
+    0.1,
+    0.1,
+    0.09,
+    0.09,
+    0.08,
+    0.07,
+    0.06,
+    0.05,
+    0.06,
+    0.05,
+    0.04,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.02,
+    0.03,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.93,
+     "truePeak": -1.77,
+     "duration": 0.94
+    },
+    {
+     "lufsMax": -17.1,
+     "truePeak": -1.34,
+     "duration": 0.97
+    },
+    {
+     "lufsMax": -16.9,
+     "truePeak": -2.65,
+     "duration": 0.96
+    },
+    {
+     "lufsMax": -17.1,
+     "truePeak": -2.23,
+     "duration": 0.94
+    }
+   ]
+  },
+  {
+   "name": "forge-colossus-charge",
+   "pack": "enemies",
+   "id": "forgeColossusCharge",
+   "cat": "creature",
+   "desc": "Forge Colossus / Rush warning",
+   "gain": 0.405,
+   "limited": false,
+   "m": {
+    "peak": -3.93,
+    "truePeak": -3.89,
+    "lufsMax": -16.97,
+    "duration": 1.31,
+    "centroid": 1950
+   },
+   "env": [
+    1,
+    0.65,
+    0.51,
+    0.51,
+    0.51,
+    0.52,
+    0.56,
+    0.64,
+    0.67,
+    0.7,
+    0.74,
+    0.78,
+    0.83,
+    0.85,
+    0.84,
+    0.6,
+    0.41,
+    0.41,
+    0.31,
+    0.29,
+    0.3,
+    0.22,
+    0.23,
+    0.18,
+    0.17,
+    0.16,
+    0.11,
+    0.1,
+    0.09,
+    0.09,
+    0.07,
+    0.06,
+    0.05,
+    0.05,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.03,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.97,
+     "truePeak": -3.89,
+     "duration": 1.31
+    },
+    {
+     "lufsMax": -17.04,
+     "truePeak": -3.6,
+     "duration": 1.32
+    },
+    {
+     "lufsMax": -17.02,
+     "truePeak": -3.96,
+     "duration": 1.31
+    },
+    {
+     "lufsMax": -16.98,
+     "truePeak": -3.4,
+     "duration": 1.31
+    }
+   ]
+  },
+  {
+   "name": "forge-colossus-crash",
+   "pack": "enemies",
+   "id": "forgeColossusCrash",
+   "cat": "creature",
+   "desc": "Forge Colossus / Wall collision",
+   "gain": 0.424,
+   "limited": false,
+   "m": {
+    "peak": -1.51,
+    "truePeak": -1.44,
+    "lufsMax": -16.61,
+    "duration": 0.96,
+    "centroid": 3210
+   },
+   "env": [
+    1,
+    0.9,
+    0.88,
+    0.72,
+    0.72,
+    0.61,
+    0.55,
+    0.57,
+    0.4,
+    0.38,
+    0.29,
+    0.37,
+    0.29,
+    0.29,
+    0.24,
+    0.21,
+    0.2,
+    0.16,
+    0.13,
+    0.13,
+    0.14,
+    0.12,
+    0.11,
+    0.1,
+    0.09,
+    0.08,
+    0.06,
+    0.05,
+    0.06,
+    0.06,
+    0.05,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.61,
+     "truePeak": -1.44,
+     "duration": 0.96
+    },
+    {
+     "lufsMax": -16.68,
+     "truePeak": -1.42,
+     "duration": 0.96
+    },
+    {
+     "lufsMax": -18.07,
+     "truePeak": -1.31,
+     "duration": 0.91
+    },
+    {
+     "lufsMax": -17.59,
+     "truePeak": -1.23,
+     "duration": 0.96
+    }
+   ]
+  },
+  {
+   "name": "forge-colossus-stun",
+   "pack": "enemies",
+   "id": "forgeColossusStun",
+   "cat": "creature",
+   "desc": "Forge Colossus / Staggered gears",
+   "gain": 0.474,
+   "limited": false,
+   "m": {
+    "peak": -1.79,
+    "truePeak": -1.54,
+    "lufsMax": -17.11,
+    "duration": 1.33,
+    "centroid": 1327
+   },
+   "env": [
+    0.96,
+    0.62,
+    0.53,
+    0.34,
+    0.28,
+    1,
+    0.93,
+    0.6,
+    0.49,
+    0.42,
+    0.32,
+    0.29,
+    0.99,
+    0.85,
+    0.66,
+    0.61,
+    0.53,
+    0.47,
+    0.39,
+    0.35,
+    0.31,
+    0.28,
+    0.24,
+    0.21,
+    0.19,
+    0.16,
+    0.14,
+    0.12,
+    0.11,
+    0.09,
+    0.08,
+    0.07,
+    0.06,
+    0.05,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.11,
+     "truePeak": -1.54,
+     "duration": 1.33
+    },
+    {
+     "lufsMax": -17.48,
+     "truePeak": -1.2,
+     "duration": 1.26
+    },
+    {
+     "lufsMax": -17.12,
+     "truePeak": -2.08,
+     "duration": 1.27
+    },
+    {
+     "lufsMax": -17.08,
+     "truePeak": -1.84,
+     "duration": 1.25
+    }
+   ]
+  },
+  {
+   "name": "forge-colossus-volley",
+   "pack": "enemies",
+   "id": "forgeColossusVolley",
+   "cat": "creature",
+   "desc": "Forge Colossus / Dense volley",
+   "gain": 0.417,
+   "limited": false,
+   "m": {
+    "peak": -3.83,
+    "truePeak": -3.43,
+    "lufsMax": -16.97,
+    "duration": 1.09,
+    "centroid": 3430
+   },
+   "env": [
+    0.85,
+    0.88,
+    0.82,
+    0.92,
+    0.86,
+    0.81,
+    0.89,
+    1,
+    0.79,
+    0.88,
+    0.7,
+    0.51,
+    0.39,
+    0.41,
+    0.28,
+    0.3,
+    0.27,
+    0.25,
+    0.19,
+    0.21,
+    0.15,
+    0.14,
+    0.15,
+    0.11,
+    0.12,
+    0.1,
+    0.09,
+    0.08,
+    0.08,
+    0.07,
+    0.06,
+    0.05,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.97,
+     "truePeak": -3.43,
+     "duration": 1.09
+    },
+    {
+     "lufsMax": -17.12,
+     "truePeak": -4.95,
+     "duration": 1.09
+    },
+    {
+     "lufsMax": -16.98,
+     "truePeak": -3.3,
+     "duration": 1.04
+    },
+    {
+     "lufsMax": -16.9,
+     "truePeak": -3.15,
+     "duration": 1.09
+    }
+   ]
+  },
+  {
+   "name": "abyss-sovereign-spiral",
+   "pack": "enemies",
+   "id": "abyssSovereignSpiral",
+   "cat": "creature",
+   "desc": "Abyss Sovereign / Orbiting spiral",
+   "gain": 0.312,
+   "limited": false,
+   "m": {
+    "peak": -7.23,
+    "truePeak": -7.2,
+    "lufsMax": -16.94,
+    "duration": 1.37,
+    "centroid": 968
+   },
+   "env": [
+    0.84,
+    0.66,
+    0.92,
+    0.77,
+    0.91,
+    0.85,
+    1,
+    0.86,
+    1,
+    0.92,
+    0.76,
+    0.92,
+    0.81,
+    0.97,
+    0.81,
+    0.97,
+    0.83,
+    0.68,
+    0.59,
+    0.51,
+    0.41,
+    0.37,
+    0.33,
+    0.25,
+    0.23,
+    0.19,
+    0.16,
+    0.15,
+    0.14,
+    0.11,
+    0.1,
+    0.09,
+    0.08,
+    0.06,
+    0.06,
+    0.05,
+    0.04,
+    0.04,
+    0.03,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.94,
+     "truePeak": -7.2,
+     "duration": 1.37
+    },
+    {
+     "lufsMax": -17.03,
+     "truePeak": -6.97,
+     "duration": 1.37
+    },
+    {
+     "lufsMax": -16.94,
+     "truePeak": -6.89,
+     "duration": 1.35
+    },
+    {
+     "lufsMax": -17.04,
+     "truePeak": -7.08,
+     "duration": 1.38
+    }
+   ]
+  },
+  {
+   "name": "abyss-sovereign-warp",
+   "pack": "enemies",
+   "id": "abyssSovereignWarp",
+   "cat": "creature",
+   "desc": "Abyss Sovereign / Void teleport",
+   "gain": 0.459,
+   "limited": false,
+   "m": {
+    "peak": -6.24,
+    "truePeak": -6.24,
+    "lufsMax": -17.14,
+    "duration": 1.24,
+    "centroid": 1810
+   },
+   "env": [
+    0.54,
+    0.62,
+    0.65,
+    0.72,
+    0.79,
+    0.85,
+    0.94,
+    0.93,
+    0.58,
+    0.44,
+    1,
+    0.85,
+    0.78,
+    0.67,
+    0.58,
+    0.59,
+    0.54,
+    0.41,
+    0.42,
+    0.34,
+    0.33,
+    0.26,
+    0.22,
+    0.19,
+    0.21,
+    0.16,
+    0.13,
+    0.12,
+    0.11,
+    0.1,
+    0.07,
+    0.09,
+    0.07,
+    0.06,
+    0.05,
+    0.04,
+    0.05,
+    0.04,
+    0.03,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.14,
+     "truePeak": -6.24,
+     "duration": 1.24
+    },
+    {
+     "lufsMax": -16.94,
+     "truePeak": -6.94,
+     "duration": 1.24
+    },
+    {
+     "lufsMax": -16.89,
+     "truePeak": -6.76,
+     "duration": 1.24
+    },
+    {
+     "lufsMax": -17.03,
+     "truePeak": -6.63,
+     "duration": 1.27
+    }
+   ]
+  },
+  {
+   "name": "abyss-sovereign-summon",
+   "pack": "enemies",
+   "id": "abyssSovereignSummon",
+   "cat": "creature",
+   "desc": "Abyss Sovereign / Twin Oculus summons",
+   "gain": 0.305,
+   "limited": false,
+   "m": {
+    "peak": -3.16,
+    "truePeak": -2.52,
+    "lufsMax": -17.02,
+    "duration": 1.36,
+    "centroid": 2709
+   },
+   "env": [
+    0.18,
+    0.25,
+    0.31,
+    0.35,
+    0.41,
+    0.45,
+    0.49,
+    0.55,
+    0.57,
+    0.59,
+    0.64,
+    0.71,
+    0.69,
+    1,
+    0.78,
+    0.59,
+    0.48,
+    0.43,
+    0.91,
+    0.67,
+    0.54,
+    0.43,
+    0.32,
+    0.27,
+    0.22,
+    0.15,
+    0.17,
+    0.12,
+    0.11,
+    0.08,
+    0.08,
+    0.06,
+    0.05,
+    0.05,
+    0.04,
+    0.03,
+    0.03,
+    0.03,
+    0.02,
+    0.02
+   ],
+   "takes": [
+    {
+     "lufsMax": -17.02,
+     "truePeak": -2.52,
+     "duration": 1.36
+    },
+    {
+     "lufsMax": -17.11,
+     "truePeak": -3.7,
+     "duration": 1.42
+    },
+    {
+     "lufsMax": -16.93,
+     "truePeak": -2.73,
+     "duration": 1.34
+    },
+    {
+     "lufsMax": -16.93,
+     "truePeak": -2.81,
+     "duration": 1.42
+    }
+   ]
+  },
+  {
+   "name": "abyss-sovereign-fury",
+   "pack": "enemies",
+   "id": "abyssSovereignFury",
+   "cat": "creature",
+   "desc": "Abyss Sovereign / Double spiral awakening",
+   "gain": 0.253,
+   "limited": false,
+   "m": {
+    "peak": -6.26,
+    "truePeak": -6.15,
+    "lufsMax": -16.77,
+    "duration": 1.62,
+    "centroid": 1760
+   },
+   "env": [
+    0.23,
+    0.32,
+    0.4,
+    0.47,
+    0.53,
+    0.59,
+    0.64,
+    0.66,
+    0.75,
+    0.74,
+    0.86,
+    0.87,
+    0.85,
+    0.96,
+    0.92,
+    0.97,
+    1,
+    0.96,
+    0.77,
+    0.65,
+    0.58,
+    0.5,
+    0.47,
+    0.36,
+    0.32,
+    0.26,
+    0.23,
+    0.2,
+    0.14,
+    0.15,
+    0.11,
+    0.1,
+    0.08,
+    0.06,
+    0.06,
+    0.05,
+    0.05,
+    0.03,
+    0.03,
+    0.03
+   ],
+   "takes": [
+    {
+     "lufsMax": -16.77,
+     "truePeak": -6.15,
+     "duration": 1.62
+    },
+    {
+     "lufsMax": -17.3,
+     "truePeak": -6.4,
+     "duration": 1.6
+    },
+    {
+     "lufsMax": -16.83,
+     "truePeak": -6.02,
+     "duration": 1.55
+    },
+    {
+     "lufsMax": -17.15,
+     "truePeak": -5.91,
+     "duration": 1.55
     }
    ]
   },

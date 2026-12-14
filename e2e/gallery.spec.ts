@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 
+test.use({locale:"es-AR"});
 test.beforeEach(async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(String(e)));
@@ -35,7 +36,7 @@ test("loop sounds start on click and stop on the next", async ({ page }) => {
 test("the lede reads cleanly (no leftover template text)", async ({ page }) => {
   await page.goto("./");
   const lede = await page.locator(".lede").innerText();
-  expect(lede).toMatch(/^\d+ sounds in \d+ categories, CC0, a 3\.1\skB player, no audio files\.$/);
+  expect(lede).toMatch(/^\d+ sonidos en \d+ categorías · CC0$/);
 });
 
 test("search and category filter", async ({ page }) => {
@@ -116,7 +117,7 @@ test("keyboard: arrows move and play, number keys pick takes", async ({ page }) 
 test("knobs edit the sound and the code follows", async ({ page }) => {
   await page.goto("./#jump");
   await page.locator('input[name="pitch"]').fill("5");
-  await expect(page.locator("#v-pitch")).toHaveText("+5 st");
+  await expect(page.locator('[data-knob="pitch"]')).toHaveValue("5");
   await expect(page.locator("#p-edited")).toBeVisible();
   await expect(page.locator("#p-code")).toContainText("layers: [");
   await page.locator("#p-reset").click();
@@ -145,8 +146,8 @@ test("a tweak is written into the URL", async ({ page }) => {
 test("a shared tweak opens with a play banner", async ({ page }) => {
   await page.goto("./#coin?p=3&l=1.2&v=42");
   await expect(page.locator("#shared")).toBeVisible();
-  await expect(page.locator("#v-pitch")).toHaveText("+3 st");
-  await expect(page.locator("#p-seed")).toHaveText("take #42");
+  await expect(page.locator('[data-knob="pitch"]')).toHaveValue("3");
+  await expect(page.locator("#p-seed")).toHaveText("Toma #42");
   await page.locator("#shared button").click();
   await expect(page.locator("#shared")).toBeHidden();
 });
@@ -171,11 +172,13 @@ test("share copies the sound's own page, with the tweak", async ({ page, context
 
 test("a sound page has its own card and lands in the gallery on that sound", async ({ page, request }) => {
   const html = await (await request.get("./s/coin/")).text();
-  expect(html).toContain("<title>coin · free CC0 game sound effect · plinkfx</title>");
-  expect(html).toContain('<meta property="og:url" content="https://maximilianfeix.github.io/plinkfx/s/coin/">');
-  expect(html).toContain('<meta property="og:image" content="https://maximilianfeix.github.io/plinkfx/s/coin/og.png">');
+  const base = process.env.SITE_URL || "https://wave.onemakerlab.com/";
+  const site = base ? base.replace(/\/$/, "") : "";
+  expect(html).toContain("<title>coin · free CC0 game sound effect · OneMaker Lab</title>");
+  expect(html).toContain(`<meta property="og:url" content="${site}/s/coin/">`);
+  expect(html).toContain(`<meta property="og:image" content="${site}/s/coin/og.png">`);
   expect(html).toContain('<meta name="twitter:card" content="summary_large_image">');
-  expect(html).toContain('<link rel="canonical" href="https://maximilianfeix.github.io/plinkfx/s/coin/">');
+  expect(html).toContain(`<link rel="canonical" href="${site}/s/coin/">`);
   const png = await request.get("./s/coin/og.png");
   expect(png.headers()["content-type"]).toBe("image/png");
   const body = await png.body();
@@ -186,22 +189,24 @@ test("a sound page has its own card and lands in the gallery on that sound", asy
   await expect(page.locator("#p-name")).toHaveText("coin");
   await page.goto("./s/coin/?p=3&v=42");
   await expect(page).toHaveURL(/\/#coin\?p=3&v=42$/);
-  await expect(page.locator("#v-pitch")).toHaveText("+3 st");
+  await expect(page.locator('[data-knob="pitch"]')).toHaveValue("3");
   await expect(page.locator("#shared")).toBeVisible();
 });
 
 test("sitemap lists every sound page", async ({ page, request }) => {
   await page.goto("./");
   const total = Number(await page.locator("#total").textContent());
-  const xml = await (await request.get("./sitemap.xml")).text();
+  const sitemap = await request.get("./sitemap.xml");
+  expect(sitemap.ok()).toBe(true);
+  const xml = await sitemap.text();
   expect(xml.match(/\/s\/[a-z0-9-]+\/<\/loc>/g)).toHaveLength(total);
-  expect(await (await request.get("./robots.txt")).text()).toContain("Sitemap: https://maximilianfeix.github.io/plinkfx/sitemap.xml");
+  expect(await (await request.get("./robots.txt")).text()).toMatch(/Sitemap: https?:.*sitemap\.xml/);
 });
 
 test("suggest a sound opens a prefilled issue form, from the panel and from an empty search", async ({ page }) => {
   await page.goto("./#coin?p=3");
   const href = new URL((await page.locator("#p-suggest").getAttribute("href"))!);
-  expect(href.origin + href.pathname).toBe("https://github.com/maximilianfeix/plinkfx/issues/new");
+  expect(href.origin + href.pathname).toBe("https://github.com/lenase0077/onemaker-wave/issues/new");
   expect(href.searchParams.get("template")).toBe("new-sound.yml");
   expect(href.searchParams.get("title")).toBe("New sound: based on coin");
   expect(href.searchParams.get("what")).toContain("/s/coin/?p=3");
@@ -212,4 +217,53 @@ test("suggest a sound opens a prefilled issue form, from the panel and from an e
   const empty = new URL((await page.locator("#empty-suggest").getAttribute("href"))!);
   expect(empty.searchParams.get("title")).toBe("New sound: rubber duck");
   expect(empty.searchParams.get("name")).toBe("rubber-duck");
+});
+
+test("knob numbers stay visible and editable when sliders move", async ({ page }) => {
+  await page.goto("./#coin");
+  const slider = page.locator('input[type="range"][name="pitch"]');
+  const number = page.locator('input[data-knob="pitch"]');
+  await slider.fill("24.5");
+  await expect(number).toBeVisible();
+  await expect(number).toHaveValue("24.5");
+  await number.fill("-36.5");
+  await number.blur();
+  await expect(slider).toHaveValue("-36.5");
+  await expect(page).toHaveURL(/p=-36.5/);
+  await page.reload();
+  await expect(number).toHaveValue("-36.5");
+});
+
+test("player remains clickable under filters and cancels a loop on selection",async({page})=>{
+  await page.goto("./#rain-loop");
+  const play=page.locator("#p-play");
+  await play.click();
+  await expect(play).toHaveAccessibleName("Detener (P)");
+  await play.click();
+  await expect(play).toHaveAccessibleName("Reproducir (P)");
+  await play.click();
+  await page.locator('[data-pad="coin"]').click();
+  await expect(page.locator('[data-name="rain-loop"]')).not.toHaveClass(/playing/);
+});
+test("opening the studio with an edit keeps its settings",async({page})=>{
+  await page.goto("./#coin?p=7.2");
+  await page.locator("#send-studio").click();
+  await expect(page.locator(".track")).toHaveCount(1);
+  await expect(page.locator('input[data-key=pitch][type=number]')).toHaveValue("7.2");
+});
+
+test("collapsed categories persist without hiding search results",async({page})=>{
+  await page.goto("./");
+  const button=page.locator('.section-h[data-cat="ui"] button');
+  await button.click();
+  await page.reload();
+  await expect(button).toHaveAttribute("aria-expanded","false");
+  await page.locator("#search").fill("click");
+  await expect(page.locator('.tile[data-name="click"]')).toBeVisible();
+  await page.locator("#search").clear();
+  await expect(page.locator('.tile[data-name="click"]')).toBeHidden();
+  await page.locator("#fold-all").click();
+  await expect(page.locator(".tile:visible")).toHaveCount(0);
+  await page.locator("#fold-all").click();
+  await expect(page.locator(".tile:visible")).toHaveCount(Number(await page.locator("#total").textContent()));
 });
