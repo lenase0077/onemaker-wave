@@ -532,12 +532,19 @@ function init() {
     picker.value=cat;
     filter.cat = cat;
     chips.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.cat == cat)));
+    chips.querySelector<HTMLElement>(`[data-cat="${cat}"]`)?.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "smooth" });
     applyFilter();
   };
   chips.addEventListener("click", (e) => {
     const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button");
     if (b) setCat(b.dataset.cat as Cat | "all");
   });
+  chips.addEventListener("wheel", (e) => {
+    if (chips.scrollWidth > chips.clientWidth && Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+      e.preventDefault();
+      chips.scrollLeft += e.deltaY;
+    }
+  }, { passive: false });
   const search = $<HTMLInputElement>("#search");
   const setQuery = (q: string) => {
     search.value = q;

@@ -1,14 +1,14 @@
 *{box-sizing:border-box}
-:root{color-scheme:dark;--bg:#101215;--panel:#191c21;--edge:#343840;--muted:#a0a9b6;--green:#befb67;--mono:Consolas,monospace;font:14px "Segoe UI",sans-serif;color:#eef0f2;background:var(--bg);accent-color:var(--green)}
+:root{color-scheme:dark;--bg:#101215;--panel:#16191f;--line:#262b33;--edge:#373e49;--muted:#8f98a6;--green:#befb67;--mono:Consolas,monospace;font:14px "Segoe UI",sans-serif;color:#eef0ec;background:var(--bg);accent-color:var(--green)}
 body,h2,h3,h4{margin:0}
 header,.row,h2,.param,.track,#sounds>div{display:flex;align-items:center;gap:7px}
-header{height:76px;border-bottom:1px solid var(--edge);padding:0 22px;gap:18px;background:#17191d}
+header{height:76px;border-bottom:1px solid var(--line);padding:0 22px;gap:18px;background:#14171d}
 .brand{display:flex;gap:10px;align-items:center;font:italic 1000 20px/1 Arial;letter-spacing:-1px;margin-right:3vw}
 .brand svg,.brand i,.brand span,#status,.fav[aria-pressed=true]{color:var(--green)}
 .brand small{display:block;letter-spacing:3px;font:normal 10px var(--mono);letter-spacing:3px;margin-top:5px}
 .spacer{flex:1}
 #status{margin-left:auto;font:12px var(--mono)}
-button,input,select{font:inherit;min-width:0;border-radius:5px;border:1px solid var(--edge);padding:8px 10px;background:#252930;color:inherit}
+button,input,select{font:inherit;min-width:0;border-radius:4px;border:1px solid var(--edge);padding:8px 10px;background:#1e232b;color:inherit}
 button,select,input[type=range],label{cursor:pointer}
 button{font-weight:550;font-size:13px}
 button:hover:not(:disabled),select:hover{border-color:#a5afbd;background-color:#343a41}
@@ -22,13 +22,13 @@ a:hover{color:white}
 #projects{max-width:220px}
 main{display:grid;height:calc(100dvh - 76px);grid-template-columns:clamp(250px,22vw,340px) minmax(0,1fr) clamp(285px,23vw,360px)}
 aside,.center{display:flex;flex-direction:column;gap:12px;padding:18px;min-height:0;min-width:0}
-aside{background:var(--panel);border-right:1px solid var(--edge)}
+aside{background:var(--panel);border-right:1px solid var(--line)}
 h2{font-size:17px;letter-spacing:-.4px;justify-content:space-between}
 h2 small,#layers{font:12px var(--mono);letter-spacing:0}
 .banks button{flex:auto;font-size:12px;padding:7px 3px}
 #sounds{overflow:auto;flex:1;margin:0 -9px}
 *{scrollbar-color:#454b54 transparent;scrollbar-width:thin}
-#sounds>div{gap:0;border-bottom:1px solid #282c32}
+#sounds>div{gap:0;border-bottom:1px solid var(--line)}
 #sounds>div:hover{background:#272c32}
 #sounds button{background:none;border:0;padding:9px 6px}
 .preview{flex:1;display:flex;align-items:center;text-align:left;gap:9px;font:13px var(--mono);overflow-wrap:anywhere}
@@ -53,7 +53,7 @@ label{display:inline-flex;align-items:center;white-space:nowrap;gap:3px}
 .roll{position:relative;margin-left:120px;width:var(--w);min-height:100%;background:linear-gradient(90deg,#363b43 1px,transparent 1px);background-size:var(--step) 100%}
 #ruler{height:28px;color:var(--muted);font:11px var(--mono);white-space:nowrap;background:#20242a}
 #ruler span{display:inline-block;width:var(--step);padding:7px}
-.track{margin-left:-120px;height:80px;border-bottom:1px solid var(--edge);gap:0}
+.track{margin-left:-120px;height:80px;border-bottom:1px solid var(--line);gap:0}
 .trackname{background:#1f2228;width:120px;padding:10px;position:sticky;left:0;z-index:2;border-left:3px solid var(--c);height:100%}
 .trackname b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;margin-bottom:9px}
 .trackname button{padding:4px 9px;font:12px var(--mono);margin-right:5px}
@@ -67,7 +67,7 @@ label{display:inline-flex;align-items:center;white-space:nowrap;gap:3px}
 .active .clip{border-color:var(--c)}
 #needle{box-shadow:0 0 6px #fff6}
 #dna{color:#c8baff;background:#342b4a;border-color:#6d598f}
-.inspector{border-left:1px solid var(--edge);overflow:auto}
+.inspector{border-left:1px solid var(--line);overflow:auto}
 h3{color:#dbdee3;font:16px var(--mono);overflow-wrap:anywhere}
 #edit,#content,#mutants{display:grid;gap:10px}
 #edit .row>*{flex:auto;padding:7px 4px}
