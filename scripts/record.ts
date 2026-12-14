@@ -8,7 +8,7 @@
  */
 import { chromium, type Page } from "@playwright/test";
 import { execFileSync } from "node:child_process";
-import { mkdirSync, readdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, readdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
 
 const BASE = process.env.BASE || "http://localhost:4173/",
   TMP = ".work/rec",
@@ -40,7 +40,8 @@ const TAP = () => {
 
 async function clip(name: string, size: { width: number; height: number }, script: (p: Page) => Promise<void>) {
   const browser = await chromium.launch({ args: ["--autoplay-policy=no-user-gesture-required"] });
-  const ctx = await browser.newContext({ viewport: size, deviceScaleFactor: 1, recordVideo: { dir: TMP, size } });
+  const ctx = await browser.newContext({ viewport: size, deviceScaleFactor: 1, locale: "en-US", recordVideo: { dir: TMP, size } });
+  await ctx.addInitScript(() => { try { localStorage.setItem("onemaker.language", "en"); } catch {} });
   await ctx.addInitScript(TAP);
   const page = await ctx.newPage(),
     videoStart = Date.now();
@@ -67,48 +68,87 @@ async function clip(name: string, size: { width: number; height: number }, scrip
   console.log("recorded", name);
 }
 
-const SOUNDS = ["coin", "jump", "laser", "explosion", "powerup", "sparkle", "door-heavy", "ka-ching", "level-up", "plink"];
+const CLASSIC_SOUNDS = ["coin", "jump", "laser", "explosion", "powerup"];
+const TOWER_SOUNDS = ["tower-railgun-charge", "tower-railgun-fire", "arc-pulse-smg-fire", "shield-brute-bash", "abyss-sovereign-warp"];
 
 async function gallery(p: Page) {
   await p.goto(BASE + "?demo#coin");
   await p.waitForTimeout(900);
-  for (const name of SOUNDS) {
+  for (const name of CLASSIC_SOUNDS) {
     const tile = p.locator(`.tile[data-name="${name}"]`);
     await tile.evaluate((el) => el.scrollIntoView({ block: "center", behavior: "smooth" }));
     await p.waitForTimeout(260);
     await tile.click();
-    await p.waitForTimeout(name == "explosion" || name == "door-heavy" || name == "level-up" ? 950 : 560);
+    await p.waitForTimeout(name == "explosion" ? 900 : 540);
   }
-  // live edit: pitch the jump up in steps
-  await p.locator(`.tile[data-name="jump"]`).evaluate((el) => el.scrollIntoView({ block: "center" }));
-  await p.locator(`.tile[data-name="jump"]`).click();
-  for (const v of ["5", "12"]) {
+  await p.locator('#banks button[data-bank="tower"]').click();
+  await p.waitForTimeout(500);
+  for (const name of TOWER_SOUNDS) {
+    const tile = p.locator(`.tile[data-name="${name}"]`);
+    await tile.evaluate((el) => el.scrollIntoView({ block: "center", behavior: "smooth" }));
+    await p.waitForTimeout(260);
+    await tile.click();
+    await p.waitForTimeout(name == "tower-railgun-charge" || name == "tower-railgun-fire" || name == "abyss-sovereign-warp" ? 850 : 540);
+  }
+  // live edit: pitch & bitcrush on arc-pulse-smg-fire
+  const target = p.locator(`.tile[data-name="arc-pulse-smg-fire"]`);
+  await target.evaluate((el) => el.scrollIntoView({ block: "center" }));
+  await target.click();
+  await p.waitForTimeout(400);
+  for (const v of ["6", "-7"]) {
     await p.locator('input[name="pitch"]').fill(v);
-    await p.waitForTimeout(480);
+    await p.waitForTimeout(520);
   }
+  await p.locator('input[name="crush"]').fill("6");
+  await p.waitForTimeout(600);
+}
+
+async function studio(p: Page) {
+  await p.goto(BASE + "studio.html");
+  await p.waitForTimeout(900);
+  await p.locator("#play").click();
+  await p.waitForTimeout(2200);
+  await p.locator("#view").click();
+  await p.waitForTimeout(300);
+  await p.locator("#play").click();
+  await p.waitForTimeout(1800);
+  await p.locator("#profile").selectOption("PS1");
+  await p.waitForTimeout(450);
+  await p.locator("#play").click();
+  await p.waitForTimeout(1600);
+  await p.locator("#dna").click();
+  await p.waitForTimeout(500);
+  await p.locator("#mutants .row").first().locator("button").first().click();
+  await p.waitForTimeout(950);
+  await p.locator("#close").click();
+  await p.waitForTimeout(300);
 }
 
 async function game(p: Page) {
   await p.goto(BASE + "game.html?bot");
   await p.waitForTimeout(600);
   await p.locator("canvas").click();
-  await p.waitForTimeout(10000);
+  await p.waitForTimeout(8500);
 }
 
 async function main() {
+  copyFileSync("site/wave-social.png", `${OUT}/banner.png`);
   for (const [tag, size] of [["16x9", { width: 1280, height: 720 }], ["1x1", { width: 1080, height: 1080 }]] as const) {
     await clip(`gallery-${tag}`, size, gallery);
+    await clip(`studio-${tag}`, size, studio);
     await clip(`game-${tag}`, size, game);
-    // End card: the social preview, scaled into the frame, 2.5 s of silence.
-    ff("-loop", "1", "-i", "brand/banners/social-preview.png", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", "2.5", "-vf", `scale=${size.width}:-2,pad=${size.width}:${size.height}:(ow-iw)/2:(oh-ih)/2:color=0x16130F`, "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-shortest", `${TMP}/end-${tag}.mp4`);
-    // Trim the first 0.7 s of each clip (page load), then concatenate.
-    const parts = [`gallery-${tag}`, `game-${tag}`, `end-${tag}`];
+    // End card: OneMaker Wave social banner, scaled into the frame, 2.5 s of silence.
+    ff("-loop", "1", "-i", `${OUT}/banner.png`, "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", "2.5", "-vf", `scale=${size.width}:-2,pad=${size.width}:${size.height}:(ow-iw)/2:(oh-ih)/2:color=0x101215`, "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-shortest", `${TMP}/end-${tag}.mp4`);
+    // Trim the first 0.7 s of each recorded clip (page load), then concatenate.
+    const parts = [`gallery-${tag}`, `studio-${tag}`, `game-${tag}`, `end-${tag}`];
     const inputs = parts.flatMap((n) => ["-i", `${TMP}/${n}.mp4`]);
-    const filt = parts.map((_, i) => (i < 2 ? `[${i}:v]trim=start=0.7,setpts=PTS-STARTPTS,fps=30,format=yuv420p[v${i}];[${i}:a]atrim=start=0.7,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[a${i}];` : `[${i}:v]fps=30,format=yuv420p[v${i}];[${i}:a]aresample=48000,aformat=channel_layouts=stereo[a${i}];`)).join("");
-    ff(...inputs, "-filter_complex", `${filt}[v0][a0][v1][a1][v2][a2]concat=n=3:v=1:a=1[v][a]`, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "21", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", `${OUT}/hero-${tag}.mp4`);
+    const filt = parts.map((_, i) => (i < 3 ? `[${i}:v]trim=start=0.7,setpts=PTS-STARTPTS,fps=30,format=yuv420p[v${i}];[${i}:a]atrim=start=0.7,asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo[a${i}];` : `[${i}:v]fps=30,format=yuv420p[v${i}];[${i}:a]aresample=48000,aformat=channel_layouts=stereo[a${i}];`)).join("");
+    ff(...inputs, "-filter_complex", `${filt}[v0][a0][v1][a1][v2][a2][v3][a3]concat=n=4:v=1:a=1[v][a]`, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "21", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", `${OUT}/hero-${tag}.mp4`);
   }
-  // README GIF: the gallery part only (it has to work muted), 960 px wide.
-  ff("-i", `${TMP}/gallery-16x9.mp4`, "-ss", "0.7", "-t", "9", "-vf", "fps=10,scale=800:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=24:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle", `${OUT}/gallery.gif`);
+  // README GIFs (muted): gallery & Wave Studio, 800 px wide.
+  const gifFilter = "fps=10,scale=800:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=32:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=3:diff_mode=rectangle";
+  ff("-i", `${TMP}/gallery-16x9.mp4`, "-ss", "0.7", "-t", "10", "-vf", gifFilter, `${OUT}/gallery.gif`);
+  ff("-i", `${TMP}/studio-16x9.mp4`, "-ss", "0.7", "-t", "9", "-vf", gifFilter, `${OUT}/studio.gif`);
   for (const f of readdirSync(TMP)) if (f.endsWith(".webm") && f.length > 40) rmSync(`${TMP}/${f}`);
   console.log("done:", readdirSync(OUT).join(", "));
 }
