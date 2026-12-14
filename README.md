@@ -2,7 +2,7 @@
 
 # OneMaker Wave
 
-**<!-- count -->387<!-- /count --> procedural CC0 game sound effects and a 16-layer browser audio studio.** Browse, sculpt, layer, mutate, and export stereo WAVs for your game with no account and no external audio files. Built by [Leandro Serrano (OneMaker Lab)](https://github.com/lenase0077) as an expanded fork of [PlinkFX](https://github.com/maximilianfeix/plinkfx).
+**<!-- count -->390<!-- /count --> procedural CC0 game sound effects and a 16-layer browser audio studio.** Browse, sculpt, layer, mutate, and export stereo WAVs for your game with no account and no external audio files. Built by [Leandro Serrano (OneMaker Lab)](https://github.com/lenase0077) as an expanded fork of [PlinkFX](https://github.com/maximilianfeix/plinkfx).
 
 **[▶ Open Sound Gallery](https://wave.onemakerlab.com/)** · **[✦ Open Wave Studio](https://wave.onemakerlab.com/studio)** · **[Play 30s Demo Game](https://wave.onemakerlab.com/game)** · **[Watch Hero Video with Sound](docs/media/hero-16x9.mp4)**
 
@@ -12,7 +12,7 @@
 
 <a href="https://wave.onemakerlab.com/"><img src="docs/media/gallery.gif" alt="OneMaker Wave Sound Gallery: clicking tiles plays classic and Tower PSX sounds with live waveform, meter, and pitch/crush tweaking" width="100%"></a>
 
-- **<!-- count -->387<!-- /count --> CC0 sounds across 22 categories:** all 303 original PlinkFX sounds plus **84 new Tower PSX sounds** (`Arsenal`, `Enemies & bosses`, and `Extras`).
+- **<!-- count -->390<!-- /count --> CC0 sounds across 22 categories:** all 303 original PlinkFX sounds plus **87 new Tower PSX sounds** (`Arsenal`, `Enemies & bosses`, and `Extras`).
 - **Collection & pack filters:** switch between `All`, `Tower PSX` (with sub-pack chips), and `Originals`, or collapse and expand categories freely.
 - **Live sound sculpting:** tune pitch (`-48` to `+48` st), length, tone, reverb, and bitcrush (`1` to `16` bit), audition 4 seeded takes, and inspect the waveform and BS.1770 loudness meter in real time.
 - **Presets, A/B & export:** save local presets, compare edits against a locked A reference, share exact knob settings via URL, download single WAVs or 4-take ZIP packs (`22.05`, `44.1`, or `48 kHz`), or send any tweaked sound straight into Wave Studio.
@@ -34,9 +34,9 @@
 
 ## What's inside
 
-The library pairs all 303 upstream PlinkFX definitions with **84 new Tower PSX sounds**:
+The library pairs all 303 upstream PlinkFX definitions with **87 new Tower PSX sounds**:
 
-- **Arsenal (24):** `tactical-pistol`, `short-shotgun`, `arc-pulse-smg`, `tower-railgun`, `arc-tether-coil`, `sawblade-cannon`, `vortex-launcher`, and `orbital-drone` cues (`fire`, `equip`, `impact`, `charge`, `pierce`, etc.).
+- **Arsenal (27):** `tactical-pistol`, `short-shotgun`, `arc-pulse-smg`, `tower-railgun`, `arc-tether-coil`, `sawblade-cannon`, `vortex-launcher`, and `orbital-drone` cues (`fire`, `equip`, `impact`, `charge`, `pierce`, etc.), plus `hitmarker` and `headshot-crit` feedback cues.
 - **Enemies & bosses (33):** 7 enemy types (`tower-slime`, `bone-runner`, `rift-oculus`, `shield-brute`, `explosive-imp`, `iron-monolith`, `frost-weaver`) and 3 bosses (`cylinder-warden`, `forge-colossus`, `abyss-sovereign`).
 - **Extras (27):** compact/heavy pistols, revolvers, rifles, suppressed firearms, anti-materiel shots, reloads, bullet impacts, and blade swings/parries.
 
@@ -46,10 +46,10 @@ The library pairs all 303 upstream PlinkFX definitions with **84 new Tower PSX s
 | UI | 36 | `click` `pause` `unpause` `save` `inventory` `confirm` `error` `plink` |
 | Pickups | 19 | `coin` `coin-double` `coin-bag` `gem` `key` `heart` `ka-ching` |
 | Jump & land | 12 | `jump` `jump-double` `jump-cartoon` `land` `land-heavy` `spring` |
-| Hits | 21 | `hit` `hit-heavy` `punch` `whip` `hurt` `sword-hit` `block` `crit` |
+| Hits | 23 | `hit` `hit-heavy` `punch` `whip` `hurt` `sword-hit` `hitmarker` `headshot-crit` |
 | Explosions | 10 | `explosion` `explosion-big` `explosion-retro` `firework` `implosion` |
 | Power-ups | 12 | `powerup` `level-up` `extra-life` `shield-on` `heal` `charge-up` |
-| Shots & lasers | 73 | `laser` `blaster` `tower-railgun-fire` `arc-pulse-smg-fire` `sniper-shot` `sword-swing` |
+| Shots & lasers | 74 | `laser` `blaster` `tower-railgun-fire` `arc-pulse-smg-fire` `sniper-shot` `sword-swing` |
 | Footsteps | 12 | `step-grass` `step-stone` `step-wood` `step-metal` `step-snow` `step-water` |
 | Magic | 13 | `sparkle` `spell-cast` `fireball` `ice` `teleport` `harp` `lightning` |
 | Alerts | 13 | `alarm` `warning` `low-health` `heartbeat` `countdown` `radar-ping` |
@@ -71,7 +71,7 @@ The library pairs all 303 upstream PlinkFX definitions with **84 new Tower PSX s
 
 ## Engine export, CLI & code usage
 
-> **Note:** The upstream `plinkfx` npm package does **not** include OneMaker Wave's 84 extra sounds. To export or play all <!-- count -->387<!-- /count --> sounds from the CLI, MCP server, or TypeScript modules, build from this repository:
+> **Note:** The upstream `plinkfx` npm package does **not** include OneMaker Wave's 87 extra sounds. To export or play all <!-- count -->390<!-- /count --> sounds from the CLI, MCP server, or TypeScript modules, build from this repository:
 
 ```bash
 npm ci
@@ -110,7 +110,7 @@ Custom recipes are plain objects — tweak any sound in the gallery, open the **
 ### Local CLI & MCP server
 
 ```bash
-node dist/cli.js list                              # list all 387 sounds with descriptions
+node dist/cli.js list                              # list all 390 sounds with descriptions
 node dist/cli.js render tower-railgun-fire -o rail.wav
 node dist/cli.js render door-heavy --png door.png  # waveform + spectrogram PNG
 node dist/cli.js export public/sfx --sprite --format both

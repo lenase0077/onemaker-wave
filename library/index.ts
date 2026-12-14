@@ -8,7 +8,7 @@ import jump from "./jump.ts";
 import hit from "./hit.ts";
 import explosion from "./explosion.ts";
 import powerup from "./powerup.ts";
-import arsenal from "./arsenal.ts";
+import arsenal, { hitFeedback } from "./arsenal.ts";
 import shoot, { extras } from "./shoot.ts";
 import footstep from "./footstep.ts";
 import magic from "./magic.ts";
@@ -27,4 +27,4 @@ import scifi from "./scifi.ts";
 import puzzle from "./puzzle.ts";
 import sports from "./sports.ts";
 
-export const library: Entry[] = [...ui, ...pickup, ...jump, ...hit, ...explosion, ...powerup, ...arsenal, ...extras, ...shoot, ...footstep, ...magic, ...alert, ...jingle, ...mechanic, ...world, ...creature, ...tower, ...nature, ...card, ...vehicle, ...horror, ...farm, ...scifi, ...puzzle, ...sports];
+export const library: Entry[] = [...ui, ...pickup, ...jump, ...hit, ...hitFeedback, ...explosion, ...powerup, ...arsenal, ...extras, ...shoot, ...footstep, ...magic, ...alert, ...jingle, ...mechanic, ...world, ...creature, ...tower, ...nature, ...card, ...vehicle, ...horror, ...farm, ...scifi, ...puzzle, ...sports];
